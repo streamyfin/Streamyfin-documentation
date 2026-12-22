@@ -7,26 +7,31 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'Streamyfin',
   tagline: 'A modern Jellyfin client built with Expo for seamless streaming on iOS and Android',
-  favicon: '/static/img/favicon.ico',
+  favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
 
-  // Set the production url of your site here
-  url: 'https://docs.streamyfin.app',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/Streamyfin-documentation/',
+  // The deploy workflow reads both from the GitHub Pages settings, so the site
+  // keeps working when its custom domain changes. Locally it is served from '/'.
+  url: process.env.SITE_ORIGIN || 'https://docs.streamyfin.app',
+  baseUrl: `${process.env.SITE_BASE_PATH ?? ''}/`,
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'streamyfin', // Usually your GitHub org/user name.
   projectName: 'Streamyfin-documentation', // Usually your repo name.
 
- // onBrokenLinks: 'throw',
- // onBrokenMarkdownLinks: 'warn',
+  onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+      onBrokenMarkdownImages: 'throw',
+    },
+  },
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
@@ -41,12 +46,14 @@ const config: Config = {
       'classic',
       {
         docs: {
+          routeBasePath: '/',
           sidebarPath: './sidebars.ts',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
             'https://github.com/streamyfin/Streamyfin-documentation/blob/main/',
         },
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -55,8 +62,7 @@ const config: Config = {
   ],
 
   themeConfig: {
-    // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/web-app-manifest-512x512.png',
     navbar: {
       title: 'Streamyfin Documentation',
       logo: {
@@ -64,12 +70,6 @@ const config: Config = {
         src: 'img/logo.svg',
       },
       items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Browse',
-        },
         {
           href: 'https://github.com/streamyfin/streamyfin',
           label: 'GitHub',
@@ -81,45 +81,36 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'Documentation',
-          items: [
-            {
-              label: 'Getting Started',
-              to: '/docs/getting-started',
-            },
-          ],
-        },
-        {
           title: 'Community',
           items: [
             {
-              label: 'Github',
+              label: 'GitHub',
               href: 'https://github.com/streamyfin/streamyfin',
             },
             {
               label: 'Website',
-              href: 'https://www.streamyfin.app',
+              href: 'https://streamyfin.app',
             },
             {
               label: 'Discord',
-              href: 'https://discord.gg/aJvAYeycyY',
+              href: 'https://discord.streamyfin.app',
             },
           ],
         },
         {
-          title: 'Github',
+          title: 'GitHub',
           items: [
             {
               label: 'View Open Issues',
               href: 'https://github.com/streamyfin/streamyfin/issues',
             },
             {
-              label: 'Feature reques',
-              href: 'https://github.com/streamyfin/streamyfin/issues/new?template=feature_request.md',
+              label: 'Request a feature',
+              href: 'https://github.com/streamyfin/streamyfin/issues/new?template=feature_request.yml',
             },
             {
               label: 'Report a bug',
-              href: 'https://github.com/streamyfin/streamyfin/issues/new?template=bug_report.yml',
+              href: 'https://github.com/streamyfin/streamyfin/issues/new?template=issue_report.yml',
             },
           ],
         },
