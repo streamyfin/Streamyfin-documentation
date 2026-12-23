@@ -1,5 +1,7 @@
 import {expect, test} from 'bun:test';
+// @ts-expect-error This file of the plugin has no types
 import {buildIndex} from '../node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/buildIndex';
+// @ts-expect-error This file of the plugin has no types
 import {tokenize} from '../node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/tokenize';
 
 // patches/ makes the search plugin split words on apostrophes. A patch only

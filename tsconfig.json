@@ -1,8 +1,12 @@
 {
-  // This file is not used in compilation. It is here just for a nice editor experience.
+  // Used by the editor and by "bun run typecheck". Docusaurus does not read it.
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
-    "baseUrl": "."
+    // The shared config still sets baseUrl, which TypeScript 7 refuses
+    "baseUrl": null,
+    "paths": {
+      "@site/*": ["./*"]
+    }
   },
   "exclude": [".docusaurus", "build"]
 }
