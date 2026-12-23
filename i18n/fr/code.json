@@ -26,6 +26,15 @@
   "home.contribute.text": {
     "message": "Code, traductions, documentation (en anglais)"
   },
+  "home.start": {
+    "message": "Vous découvrez Streamyfin ? Commencez par {install}, puis {connect}."
+  },
+  "home.start.install": {
+    "message": "installer l'application"
+  },
+  "home.start.connect": {
+    "message": "connectez-vous à votre serveur"
+  },
   "home.rewrite": {
     "message": "Cette documentation est en cours de réécriture. Les pages pour ceux qui utilisent l'application arrivent en premier."
   },

@@ -1,18 +1,31 @@
 ---
-title: Utiliser l'application
-description: Ce qu'est Streamyfin et où le trouver, en attendant les guides en cours d'écriture.
+title: Qu'est-ce que Streamyfin ?
+description: Ce que fait Streamyfin, ce qu'il faut pour l'utiliser et sur quels appareils il fonctionne.
 ---
 
-Streamyfin est un client [Jellyfin](https://jellyfin.org) pour téléphones et téléviseurs. Pour l'utiliser, il vous faut un serveur Jellyfin et un compte sur ce serveur.
+Streamyfin est une application qui lit ce qui se trouve sur votre serveur [Jellyfin](https://jellyfin.org) : films, séries et musique. Elle ne fournit aucun contenu, et elle est faite par des bénévoles, à part du projet Jellyfin.
 
-:::info[Cette documentation est en cours de réécriture]
+## Ce qu'il vous faut
 
-Les guides pour ceux qui utilisent l'application arrivent en premier. Ils apparaîtront ici dès qu'ils seront prêts.
+- Un serveur Jellyfin, en version 10.10 ou plus récente, que votre appareil peut joindre. L'application refuse de se connecter à un serveur plus ancien.
+- Un compte sur ce serveur. Si quelqu'un d'autre s'en occupe, demandez-lui un compte : il se crée sur le serveur, pas dans l'application.
 
-:::
+Si vous gérez le serveur, vous pouvez aussi régler l'application pour tout le monde avec [le plugin Streamyfin](../plugin/index.md). Il est facultatif.
 
-## Obtenir l'application
+## Où elle fonctionne
 
-- [App Store](https://apps.apple.com/app/streamyfin/id6593660679)
-- [Google Play](https://play.google.com/store/apps/details?id=com.fredrikburmester.streamyfin)
-- [Versions publiées sur GitHub](https://github.com/streamyfin/streamyfin/releases/latest)
+- iPhone et iPad
+- Téléphones et tablettes Android
+- Apple TV
+- Android TV
+
+Les applications pour TV ont leurs propres écrans, pensés pour une télécommande, et n'ont pas toutes les fonctions des versions pour téléphone.
+
+## Gratuite et open source
+
+Streamyfin est gratuite. Son [code source](https://github.com/streamyfin/streamyfin) est sous [Mozilla Public License 2.0](https://github.com/streamyfin/streamyfin/blob/develop/LICENSE.txt).
+
+## Ensuite
+
+1. [Installer l'application](./install.md)
+2. [Se connecter à votre serveur](./connect.md)
