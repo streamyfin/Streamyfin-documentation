@@ -44,3 +44,10 @@ test('a develop branch that cannot be downloaded is only a warning', () => {
     'app: develop was not checked. no network',
   ]);
 });
+
+test('a develop file that no longer parses is only a warning', () => {
+  const broken = () => '{broken';
+  expect(
+    developWarnings('app', ['en.json#login'], () => {}, broken),
+  ).toEqual([expect.stringContaining('app: develop was not checked.')]);
+});

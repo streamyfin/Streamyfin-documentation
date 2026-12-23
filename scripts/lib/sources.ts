@@ -83,6 +83,10 @@ export function fixedParts(page: string): string[] {
     ...(page.match(fences) ?? []),
     ...[...text.matchAll(/\]\(([^)\s]+)/g)].map(([, target]) => target),
     ...[...text.matchAll(/<(https?:[^>]+)>/g)].map(([, target]) => target),
+    // Where reference links go: "[name]: target", but not "[^1]: footnote"
+    ...[...text.matchAll(/^[ \t]*\[(?!\^)[^\]]+\]:\s*([^\s<]\S*)/gm)].map(
+      ([, target]) => target,
+    ),
   ].sort();
 }
 
@@ -138,16 +142,17 @@ export function developWarnings(
   repo: RepoName,
   entries: string[],
   download = fetchRef,
+  read = reader(repo),
 ): string[] {
   if (entries.length === 0) return [];
   try {
     download(repo, 'develop');
+    return missing(read, 'develop', entries).map(
+      (entry) => `${repo}: ${entry} is no longer on develop`,
+    );
   } catch (error) {
     return [`${repo}: develop was not checked. ${(error as Error).message}`];
   }
-  return missing(reader(repo), 'develop', entries).map(
-    (entry) => `${repo}: ${entry} is no longer on develop`,
-  );
 }
 
 export function readVersions(): {app: string; plugin: string} {

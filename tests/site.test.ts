@@ -54,6 +54,12 @@ test('fixedParts sees a code block inside a list', () => {
   );
 });
 
+test('fixedParts sees where a reference link goes, but not a footnote', () => {
+  expect(
+    fixedParts('[Store][s]\n\n[s]: https://a.example\n[^1]: Some text\n'),
+  ).toEqual(['https://a.example']);
+});
+
 for (const locale of locales.slice(1)) {
   test(`every app and plugin page exists in ${locale}, and no other page`, () => {
     expect(listPages(translations(locale))).toEqual(
