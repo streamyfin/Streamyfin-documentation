@@ -86,6 +86,27 @@ export default function Home() {
           />
         </div>
         <p>
+          <Translate
+            id="home.start"
+            values={{
+              install: (
+                <Link to="/app/install">
+                  <Translate id="home.start.install">install the app</Translate>
+                </Link>
+              ),
+              connect: (
+                <Link to="/app/connect">
+                  <Translate id="home.start.connect">
+                    connect to your server
+                  </Translate>
+                </Link>
+              ),
+            }}
+          >
+            {'New to Streamyfin? First {install}, then {connect}.'}
+          </Translate>
+        </p>
+        <p>
           <Translate id="home.rewrite">
             This documentation is being rewritten. The pages for people who use
             the app come first.

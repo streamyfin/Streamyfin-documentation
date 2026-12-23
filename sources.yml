@@ -12,8 +12,63 @@
 #   people   confirmed by a maintainer, the code does not say
 
 app/index:
-  app: [README.md, app.json, LICENSE.txt]
+  app: [README.md, app.json, LICENSE.txt, utils/jellyfin/checkServer.ts]
   check: [code, stores]
+app/install:
+  app: [README.md, app.json, eas.json, .github/workflows/release.yml]
+  check: [code, stores, people]
+app/connect:
+  app:
+    - app/login.tsx
+    - app/(auth)/(tabs)/(home)/settings.tsx
+    - app/(auth)/(tabs)/(home)/settings/network/page.tsx
+    - components/login/Login.tsx
+    - components/login/QuickConnectCodeModal.tsx
+    - components/PreviousServersList.tsx
+    - components/AccountsSheet.tsx
+    - components/SaveAccountModal.tsx
+    - hooks/useJellyfinDiscovery.tsx
+    - providers/JellyfinProvider.tsx
+    - providers/ServerUrlProvider.tsx
+    - providers/WifiSsidProvider.tsx
+    - components/settings/QuickConnect.tsx
+    - components/settings/LocalNetworkSettings.tsx
+    - utils/jellyfin/checkServer.ts
+    - utils/jellyfin/quickConnect.ts
+    - translations/en.json#server
+    - translations/en.json#login
+    - translations/en.json#save_account
+    - translations/en.json#pin
+    - translations/en.json#home.settings.network
+    - translations/en.json#home.settings.quick_connect
+  check: [code, build]
+app/sign-in-on-tv:
+  app:
+    - components/login/TVLogin.tsx
+    - components/login/TVQRCodeDisplay.tsx
+    - components/companion/CompanionLoginScreen.tsx
+    - app/(auth)/(tabs)/(home)/companion-login.tsx
+    - app/(auth)/(tabs)/(home)/settings.tsx
+    - app/(auth)/(tabs)/(home)/settings.tv.tsx
+    - constants/QuickConnect.ts
+    - utils/quickConnectPairing.ts
+    - translations/en.json#companion_login
+    - translations/en.json#pairing
+  # Apple TV was not checked: Android TV only.
+  check: [code, build]
+app/behind-a-gateway:
+  app:
+    - docs/custom-headers.md
+    - components/PlayButton.tsx
+    - components/PreviousServersList.tsx
+    - components/settings/CustomHeadersSettings.tsx
+    - components/settings/CustomHeaderSelector.tsx
+    - components/tv/settings/TVCustomHeadersSection.tsx
+    - utils/customHeaders/normalize.ts
+    - utils/customHeaders/presets.ts
+    - utils/customHeaders/resolve.ts
+    - translations/en.json#custom_headers
+  check: [code, build]
 
 plugin/index:
   plugin: [README.md]
