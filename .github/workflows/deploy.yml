@@ -9,6 +9,11 @@ on:
   # Run it by hand after changing the custom domain
   workflow_dispatch:
 
+# GitHub Pages refuses a deployment while another one is running. The build waits
+# too, so the last run to deploy is always the newest. Pull requests do not wait.
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && github.run_id || 'pages' }}
+
 jobs:
   build:
     name: Build Docusaurus
@@ -59,9 +64,6 @@ jobs:
     name: Deploy to GitHub Pages
     needs: build
     if: github.event_name != 'pull_request'
-    # GitHub Pages refuses a deployment while another one is running
-    concurrency:
-      group: pages
 
     # Grant GITHUB_TOKEN the permissions required to make a Pages deployment
     permissions:
