@@ -3,7 +3,7 @@ import {join} from 'node:path';
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 import {Glob} from 'bun';
 import {parse} from 'yaml';
-import type {Reader} from './repos';
+import {fetchRef, reader, type Reader, type RepoName} from './repos';
 
 const CHECKS = ['code', 'build', 'tv', 'server', 'stores', 'people'] as const;
 const FIELDS = ['ref', 'app', 'plugin', 'check'];
@@ -77,7 +77,7 @@ export function isTranslated(id: string): boolean {
 
 /** What a translation must keep as it is: links, images and code blocks. */
 export function fixedParts(page: string): string[] {
-  const fences = /^(```+|~~~+)[\s\S]*?^\1/gm;
+  const fences = /^[ \t]*(```+|~~~+)[\s\S]*?^[ \t]*\1/gm;
   const text = page.replace(fences, '');
   return [
     ...(page.match(fences) ?? []),
@@ -131,6 +131,23 @@ export function readEntry(
 /** The entries that do not exist at a ref. */
 export function missing(read: Reader, ref: string, entries: string[]): string[] {
   return entries.filter((entry) => readEntry(read, ref, entry) === null);
+}
+
+/** What to look at in the sources that follow develop. It never throws. */
+export function developWarnings(
+  repo: RepoName,
+  entries: string[],
+  download = fetchRef,
+): string[] {
+  if (entries.length === 0) return [];
+  try {
+    download(repo, 'develop');
+  } catch (error) {
+    return [`${repo}: develop was not checked. ${(error as Error).message}`];
+  }
+  return missing(reader(repo), 'develop', entries).map(
+    (entry) => `${repo}: ${entry} is no longer on develop`,
+  );
 }
 
 export function readVersions(): {app: string; plugin: string} {

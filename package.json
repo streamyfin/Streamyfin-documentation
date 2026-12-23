@@ -48,5 +48,8 @@
   },
   "engines": {
     "node": ">=26.0"
+  },
+  "patchedDependencies": {
+    "@easyops-cn/docusaurus-search-local@0.55.3": "patches/@easyops-cn%2Fdocusaurus-search-local@0.55.3.patch"
   }
 }

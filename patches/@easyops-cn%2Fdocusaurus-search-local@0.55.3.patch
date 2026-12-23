@@ -1,0 +1,26 @@
+diff --git a/dist/client/client/utils/tokenize.js b/dist/client/client/utils/tokenize.js
+index e79541d6fc4ca48dd92b5f9ee833192d28030bf6..0d9dd8e856f07c0ed3fc2ba0a5695cc189261a83 100644
+--- a/dist/client/client/utils/tokenize.js
++++ b/dist/client/client/utils/tokenize.js
+@@ -14,7 +14,7 @@ export function tokenize(text, language) {
+             .tokenizer(text)
+             .map((token) => token.toString());
+     }
+-    let regExpMatchWords = /[^-\s]+/g;
++    let regExpMatchWords = /[^-\s'’]+/g;
+     // Especially optimization for `zh`.
+     if (language.includes("zh")) {
+         // Currently only works fine with letters in Latin alphabet and Chinese.
+diff --git a/dist/server/server/utils/buildIndex.js b/dist/server/server/utils/buildIndex.js
+index 821d58f030178eae5f332ae538be32d82040335b..fb323382a5e59e51d0d984b3f0382edccee7b6d3 100644
+--- a/dist/server/server/utils/buildIndex.js
++++ b/dist/server/server/utils/buildIndex.js
+@@ -5,6 +5,8 @@ const tslib_1 = require("tslib");
+ /* eslint @typescript-eslint/no-var-requires: 0 */
+ const lunr_1 = tslib_1.__importDefault(require("lunr"));
+ const constants_1 = require("../../shared/constants");
++// Split French elisions, the same way as the client: l'application
++lunr_1.default.tokenizer.separator = /[\s\-'’]+/;
+ let pluginInitialized = false;
+ let plugin;
+ function buildIndex(allDocuments, { language, removeDefaultStopWordFilter, removeDefaultStemmer, zhUserDict, zhUserDictPath, }) {

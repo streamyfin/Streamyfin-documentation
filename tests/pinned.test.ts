@@ -1,6 +1,11 @@
 import {expect, test} from 'bun:test';
-import {fetchRef, reader, type RepoName} from '../scripts/lib/repos';
-import {missing, readSources, readVersions} from '../scripts/lib/sources';
+import {reader, type RepoName} from '../scripts/lib/repos';
+import {
+  developWarnings,
+  missing,
+  readSources,
+  readVersions,
+} from '../scripts/lib/sources';
 
 // The first run downloads both repositories, about 80 MB
 const TIMEOUT = 120_000;
@@ -20,16 +25,22 @@ test.each(repos)(
   TIMEOUT,
 );
 
-// A rename on develop must not block an unrelated documentation change
+// The state of develop must not block a documentation change or a deployment
 test.each(repos)(
   'a source of the %s that left develop is only a warning',
   (repo) => {
-    const followed = entries(repo, 'develop');
-    if (followed.length === 0) return;
-    fetchRef(repo, 'develop');
-    for (const entry of missing(reader(repo), 'develop', followed)) {
-      console.warn(`${repo}: ${entry} is no longer on develop`);
+    for (const warning of developWarnings(repo, entries(repo, 'develop'))) {
+      console.warn(warning);
     }
   },
   TIMEOUT,
 );
+
+test('a develop branch that cannot be downloaded is only a warning', () => {
+  const offline = () => {
+    throw new Error('no network');
+  };
+  expect(developWarnings('app', ['README.md'], offline)).toEqual([
+    'app: develop was not checked. no network',
+  ]);
+});

@@ -46,6 +46,14 @@ test('fixedParts lists links, images and code blocks, whatever the order', () =>
   );
 });
 
+test('fixedParts sees a code block inside a list', () => {
+  const step = (command: string) =>
+    `1. Run:\n\n   \`\`\`bash\n   ${command}\n   \`\`\`\n`;
+  expect(fixedParts(step('bun install'))).not.toEqual(
+    fixedParts(step('bun remove')),
+  );
+});
+
 for (const locale of locales.slice(1)) {
   test(`every app and plugin page exists in ${locale}, and no other page`, () => {
     expect(listPages(translations(locale))).toEqual(
