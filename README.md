@@ -1,41 +1,13 @@
-# Website
+# Streamyfin documentation
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+The source of the [Streamyfin documentation](https://streamyfin.github.io/Streamyfin-documentation/), built with [Docusaurus](https://docusaurus.io/).
 
-## Installation
-
-```bash
-yarn
-```
-
-## Local Development
+You need [bun](https://bun.sh/) and the Node version in `.node-version`.
 
 ```bash
-yarn start
+bun install
+bun run start   # local site, reloads as you edit
+bun run build   # production build in build/, fails on a broken link
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Every merge to `main` puts the site online.
