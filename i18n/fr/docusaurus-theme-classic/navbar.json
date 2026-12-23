@@ -1,0 +1,26 @@
+{
+  "title": {
+    "message": "Documentation Streamyfin",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Streamyfin",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Use the app": {
+    "message": "Utiliser l'application",
+    "description": "Navbar item with label Use the app"
+  },
+  "item.label.Set up your server": {
+    "message": "Configurer votre serveur",
+    "description": "Navbar item with label Set up your server"
+  },
+  "item.label.Contribute": {
+    "message": "Contribuer",
+    "description": "Navbar item with label Contribute"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

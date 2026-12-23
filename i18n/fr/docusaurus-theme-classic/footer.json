@@ -1,0 +1,38 @@
+{
+  "link.title.Community": {
+    "message": "Communauté",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.title.GitHub": {
+    "message": "GitHub",
+    "description": "The title of the footer links column with title=GitHub in the footer"
+  },
+  "link.title.Documented versions": {
+    "message": "Versions décrites",
+    "description": "The title of the footer links column with title=Documented versions in the footer"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub",
+    "description": "The label of footer link with label=GitHub linking to https://github.com/streamyfin/streamyfin"
+  },
+  "link.item.label.Website": {
+    "message": "Site web",
+    "description": "The label of footer link with label=Website linking to https://streamyfin.app"
+  },
+  "link.item.label.Discord": {
+    "message": "Discord",
+    "description": "The label of footer link with label=Discord linking to https://discord.streamyfin.app"
+  },
+  "link.item.label.View Open Issues": {
+    "message": "Voir les tickets ouverts",
+    "description": "The label of footer link with label=View Open Issues linking to https://github.com/streamyfin/streamyfin/issues"
+  },
+  "link.item.label.Request a feature": {
+    "message": "Proposer une fonctionnalité",
+    "description": "The label of footer link with label=Request a feature linking to https://github.com/streamyfin/streamyfin/issues/new?template=feature_request.yml"
+  },
+  "link.item.label.Report a bug": {
+    "message": "Signaler un bug",
+    "description": "The label of footer link with label=Report a bug linking to https://github.com/streamyfin/streamyfin/issues/new?template=issue_report.yml"
+  }
+}

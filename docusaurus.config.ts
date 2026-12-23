@@ -1,8 +1,12 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import locales from './locales.json';
+import versions from './pinned-versions.json';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+
+const appVersion = versions.app.replace(/^v/, '');
 
 const config: Config = {
   title: 'Streamyfin',
@@ -27,19 +31,30 @@ const config: Config = {
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
   markdown: {
+    // .md is plain Markdown, only .mdx can run code
+    format: 'detect',
     hooks: {
       onBrokenMarkdownLinks: 'throw',
       onBrokenMarkdownImages: 'throw',
     },
   },
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales,
   },
+
+  themes: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        hashed: true,
+        docsRouteBasePath: '/',
+        indexBlog: false,
+        language: locales,
+      },
+    ],
+  ],
 
   presets: [
     [
@@ -48,10 +63,9 @@ const config: Config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
           editUrl:
             'https://github.com/streamyfin/Streamyfin-documentation/blob/main/',
+          editLocalizedFiles: true,
         },
         blog: false,
         theme: {
@@ -70,6 +84,10 @@ const config: Config = {
         src: 'img/logo.svg',
       },
       items: [
+        {type: 'docSidebar', sidebarId: 'app', label: 'Use the app'},
+        {type: 'docSidebar', sidebarId: 'plugin', label: 'Set up your server'},
+        {type: 'docSidebar', sidebarId: 'contribute', label: 'Contribute'},
+        {type: 'localeDropdown', position: 'right'},
         {
           href: 'https://github.com/streamyfin/streamyfin',
           label: 'GitHub',
@@ -111,6 +129,19 @@ const config: Config = {
             {
               label: 'Report a bug',
               href: 'https://github.com/streamyfin/streamyfin/issues/new?template=issue_report.yml',
+            },
+          ],
+        },
+        {
+          title: 'Documented versions',
+          items: [
+            {
+              label: `App ${appVersion}`,
+              href: `https://github.com/streamyfin/streamyfin/releases/tag/${versions.app}`,
+            },
+            {
+              label: `Plugin ${versions.plugin}`,
+              href: `https://github.com/streamyfin/jellyfin-plugin-streamyfin/releases/tag/${versions.plugin}`,
             },
           ],
         },
