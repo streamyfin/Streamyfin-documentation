@@ -4,13 +4,18 @@ on:
   push:
     branches:
       - main
-    # Review gh actions docs if you want to further define triggers, paths, etc
-    # https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#on
+  # Builds without deploying, to catch broken links before the merge
+  pull_request:
+  # Run it by hand after changing the custom domain
+  workflow_dispatch:
 
 jobs:
   build:
     name: Build Docusaurus
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read # to read the address of the site
     steps:
       - uses: actions/checkout@v4
         with:
@@ -20,12 +25,20 @@ jobs:
           node-version: 20
           cache: npm
 
+      - name: Read the Pages address
+        id: pages
+        uses: actions/configure-pages@v6
+
       - name: Install dependencies
         run: npm ci
       - name: Build website
         run: npm run build
+        env:
+          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
+          SITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
       - name: Upload Build Artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: build
@@ -33,6 +46,7 @@ jobs:
   deploy:
     name: Deploy to GitHub Pages
     needs: build
+    if: github.event_name != 'pull_request'
 
     # Grant GITHUB_TOKEN the permissions required to make a Pages deployment
     permissions:
