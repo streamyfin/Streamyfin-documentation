@@ -53,7 +53,7 @@ If your server has one address for home and another for outside, the app can swi
 3. Under **Local URL**, enter the home address, such as `http://192.168.1.100:8096`.
 4. While on your home Wi-Fi, tap the button that adds its name.
 
-On that Wi-Fi the app now uses the home address, and it goes back to the outside one when you leave. The change can take about ten seconds. **Active URL**, at the top of the same page, shows the address in use.
+On that Wi-Fi the app now uses the home address, and it goes back to the outside one when you leave. The change can take up to twenty seconds. **Active URL**, at the top of the same page, shows the address in use.
 
 The TV apps do not have this setting.
 

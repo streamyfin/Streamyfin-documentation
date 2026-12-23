@@ -53,7 +53,7 @@ Si votre serveur a une adresse pour la maison et une autre pour l'extérieur, l'
 3. Sous **URL locale**, saisissez l'adresse de la maison, par exemple `http://192.168.1.100:8096`.
 4. Connecté au Wi-Fi de la maison, appuyez sur le bouton qui ajoute son nom.
 
-Sur ce Wi-Fi, l'application utilise maintenant l'adresse de la maison, et elle reprend celle de l'extérieur quand vous partez. Le changement peut prendre une dizaine de secondes. **URL active**, en haut de la même page, montre l'adresse utilisée.
+Sur ce Wi-Fi, l'application utilise maintenant l'adresse de la maison, et elle reprend celle de l'extérieur quand vous partez. Le changement peut prendre jusqu'à vingt secondes. **URL active**, en haut de la même page, montre l'adresse utilisée.
 
 Les applications pour TV n'ont pas ce réglage.
 
