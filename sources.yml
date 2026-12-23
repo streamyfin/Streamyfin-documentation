@@ -1,0 +1,28 @@
+# Where the facts of each page come from: one entry per page, a test checks it.
+# app: files of streamyfin/streamyfin, at the tag in pinned-versions.json.
+# plugin: files of streamyfin/jellyfin-plugin-streamyfin, at the tag in pinned-versions.json.
+#   A path may end with #a.b.c to cite one part of a JSON file.
+# ref: develop, for the pages that follow that branch instead of the tag.
+# check: how the page was checked before it was merged.
+#   code     the sources were read
+#   build    done on the published app, or on this site for its own pages
+#   tv       same, on Apple TV and Android TV
+#   server   done on a Jellyfin dashboard with the plugin
+#   stores   App Store, Google Play and the files of the GitHub release
+#   people   confirmed by a maintainer, the code does not say
+
+app/index:
+  app: [README.md, app.json, LICENSE.txt]
+  check: [code, stores]
+
+plugin/index:
+  plugin: [README.md]
+  check: [code]
+
+contribute/index:
+  ref: develop
+  app: [CONTRIBUTING.md]
+  plugin: [README.md]
+  check: [code]
+contribute/documentation:
+  check: [build]
