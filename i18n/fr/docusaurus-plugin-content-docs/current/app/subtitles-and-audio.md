@@ -54,4 +54,4 @@ La recherche passe par votre serveur, qui doit être prêt :
 
 Des sous-titres trouvés ainsi sont enregistrés sur le serveur, pour tout le monde.
 
-Quand votre serveur n'a pas de tel fournisseur ou ne trouve rien, ou quand votre compte n'a pas le droit de chercher, l'application peut interroger OpenSubtitles elle-même. Créez une clé API gratuite sur [opensubtitles.com](https://www.opensubtitles.com/en/consumers) et saisissez-la en bas de **Audio et sous-titres**. Les sous-titres trouvés ainsi restent sur votre appareil.
+Quand votre serveur n'a pas de tel fournisseur ou ne trouve rien, ou quand votre compte n'a pas le droit de chercher, l'application peut interroger OpenSubtitles elle-même. Créez une clé API gratuite sur [opensubtitles.com](https://www.opensubtitles.com/en/consumers) et saisissez-la en bas de **Audio et sous-titres**. Les sous-titres trouvés ainsi ne sont pas enregistrés sur le serveur. Sur téléphone et tablette, ils ne durent que jusqu'à la fermeture de la vidéo : la fois suivante, refaites la recherche.

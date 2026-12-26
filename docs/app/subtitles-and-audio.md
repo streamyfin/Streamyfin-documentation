@@ -54,4 +54,4 @@ The search goes through your server, which has to be ready for it:
 
 A subtitle found this way is saved on the server, for everyone.
 
-When your server has no such provider or finds nothing, or when your account is not allowed to search, the app can ask OpenSubtitles itself. Create a free API key on [opensubtitles.com](https://www.opensubtitles.com/en/consumers) and enter it at the bottom of **Audio & subtitles**. Subtitles found this way stay on your device.
+When your server has no such provider or finds nothing, or when your account is not allowed to search, the app can ask OpenSubtitles itself. Create a free API key on [opensubtitles.com](https://www.opensubtitles.com/en/consumers) and enter it at the bottom of **Audio & subtitles**. Subtitles found this way are not saved on the server. On a phone or tablet, they only last until you close the video: next time, search again.
