@@ -35,9 +35,6 @@
   "home.start.connect": {
     "message": "connectez-vous à votre serveur"
   },
-  "home.rewrite": {
-    "message": "Cette documentation est en cours de réécriture. Les pages pour ceux qui utilisent l'application arrivent en premier."
-  },
   "notFound.title": {
     "message": "Page introuvable"
   },

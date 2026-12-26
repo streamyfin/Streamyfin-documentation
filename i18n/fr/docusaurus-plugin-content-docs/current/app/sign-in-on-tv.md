@@ -38,7 +38,7 @@ Sans Streamyfin sur votre téléphone :
 
 Les comptes enregistrés s'affichent quand vous ouvrez l'application sans être connecté. Une fois connecté, ouvrez **Réglages** et choisissez **Changer d'utilisateur sur ce serveur**. Ce bouton marche dès qu'un autre compte du même serveur est enregistré sur la TV.
 
-## Quand ça ne marche pas
+## Quand ça ne marche pas {#when-it-does-not-work}
 
 - « This code is not waiting on » suivi de votre serveur : le code a expiré, ou votre téléphone est connecté à un autre serveur que la TV. Dans le second cas, connectez-vous d'abord au serveur de la TV sur votre téléphone. Demandez ensuite un nouveau code sur la TV.
 - « This TV is connecting to another server » : connectez-vous à ce serveur sur votre téléphone, puis scannez à nouveau.

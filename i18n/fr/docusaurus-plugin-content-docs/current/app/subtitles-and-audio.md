@@ -40,7 +40,7 @@ Sous **Apparence des sous-titres**, un aperçu montre chaque changement : police
 
 Ces réglages valent pour les sous-titres en texte simple. Certains fichiers ont leur propre style, ou sont des images, comme sur un Blu-ray : ils peuvent en ignorer une partie.
 
-## Chercher des sous-titres en ligne
+## Chercher des sous-titres en ligne {#find-missing-subtitles-online}
 
 Quand une vidéo n'a pas de sous-titres dans votre langue, l'application peut en chercher. Cela marche dans le lecteur **Natif**, pas dans **Classique** :
 

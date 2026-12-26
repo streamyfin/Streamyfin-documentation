@@ -117,12 +117,6 @@ export default function Home() {
             {'Latest: {post}'}
           </Translate>
         </p>
-        <p>
-          <Translate id="home.rewrite">
-            This documentation is being rewritten. The pages for people who use
-            the app come first.
-          </Translate>
-        </p>
       </main>
     </Layout>
   );

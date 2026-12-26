@@ -28,7 +28,7 @@ Ouvrez le morceau en cours et appuyez sur le bouton Cast qui s'y trouve. La file
 
 Si votre Chromecast sait lire le H.265, activez **Enable H265 for Chromecast** dans **Paramètres**, puis **Lecture et commandes**. Votre serveur a moins à convertir.
 
-## Quand ça ne marche pas
+## Quand ça ne marche pas {#when-it-does-not-work}
 
 - Aucun appareil n'apparaît. Le bouton Cast ne trouve que les appareils Google Cast, pas les autres applications Jellyfin. Vérifiez que le téléphone et le Chromecast sont sur le même réseau, et pas sur un réseau invité. Sur un iPhone, l'application a aussi besoin de l'accès au réseau local, dans les réglages de l'iPhone.
 - La vidéo ne démarre pas. Le Chromecast va la chercher lui-même sur votre serveur, donc il doit pouvoir joindre l'adresse que vous utilisez dans l'application. Une adresse qui ne marche que sur votre téléphone, par un VPN par exemple, ne convient pas, et [une passerelle de connexion](./behind-a-gateway.md) non plus.

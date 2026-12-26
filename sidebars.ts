@@ -37,7 +37,12 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Settings and help',
-      items: ['app/settings'],
+      items: [
+        'app/settings',
+        'app/troubleshooting',
+        'app/privacy',
+        'app/faq',
+      ],
     },
   ],
   plugin: ['plugin/index'],

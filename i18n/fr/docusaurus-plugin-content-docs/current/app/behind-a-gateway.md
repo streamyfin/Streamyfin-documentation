@@ -44,7 +44,7 @@ Si ces services sont aussi derrière une passerelle, chacun a son propre choix *
 
 Sur une TV, ils sont tous dans **Réglages**, sous **En-têtes personnalisés**.
 
-## Ce qui ne marche pas
+## Ce qui ne marche pas {#what-does-not-work}
 
 - Une passerelle qui n'a qu'une page de connexion. L'application n'affiche jamais cette page.
 - L'en-tête `Authorization`. L'application s'en sert pour parler à Jellyfin, elle ignore donc le vôtre. Choisissez un autre nom d'en-tête sur votre proxy.

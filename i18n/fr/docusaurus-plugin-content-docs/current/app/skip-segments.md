@@ -18,7 +18,7 @@ Sur une TV, les mêmes choix sont dans l'onglet **Réglages**.
 
 Si une ligne est grisée, la personne qui gère le serveur l'a réglée pour tout le monde.
 
-## Quand le bouton n'apparaît pas
+## Quand le bouton n'apparaît pas {#when-the-button-does-not-appear}
 
 L'application ne détecte ni les intros ni les génériques. Elle lit seulement les passages que votre serveur a marqués, donc la réponse est le plus souvent sur le serveur :
 
