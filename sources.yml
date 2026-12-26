@@ -219,7 +219,7 @@ app/music:
     - translations/en.json#music
     - translations/en.json#home.settings.music
     - translations/en.json#home.settings.storage
-  check: [code]
+  check: [code, build]
 app/live-tv:
   app:
     - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/_layout.tsx
