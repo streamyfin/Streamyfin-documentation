@@ -7,7 +7,7 @@ Streamyfin is written by volunteers, and you do not have to be a developer to he
 
 ## Pick what suits you
 
-- **Translate.** Everything happens in your browser, and there is nothing to install: [translate Streamyfin](./translate.md).
+- **Translate.** The app and the plugin are translated in your browser, with nothing to install: [translate Streamyfin](./translate.md).
 - **Write documentation.** Fix a sentence on this site or add a page: [write documentation](./documentation.md).
 - **Write code.** [Work on the app](./app.md) if you know TypeScript and React, or [work on the plugin](./plugin.md) if you know C# and Jellyfin.
 

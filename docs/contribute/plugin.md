@@ -3,7 +3,7 @@ title: Work on the plugin
 description: Build and test the Streamyfin plugin for Jellyfin, try it on your server, and find the addresses it answers.
 ---
 
-The plugin is written in C#, with a few pages in JavaScript for the Jellyfin dashboard. The same code gives two builds: `jf12` for Jellyfin 12 and `jf11` for Jellyfin 10.11.
+The plugin is written in C#, with a few pages in JavaScript for the Jellyfin dashboard. The same code gives two builds: `jf12` for Jellyfin 12 and `jf11` for Jellyfin 10.11, from 10.11.9 on.
 
 ## What you need
 
@@ -42,7 +42,7 @@ Use a test server rather than the one your family watches. This script builds th
 ./local.sh
 ```
 
-The first time, it only creates a file named `env.local`. Set `PLUGIN_PATH` in it to the `plugins` folder of your Jellyfin server, and `JELLYFIN_TARGET` to its version. Run the script again, then restart Jellyfin.
+The first time, it only creates a file named `env.local`. Set `PLUGIN_PATH` in it to the `plugins` folder of your Jellyfin server, and `JELLYFIN_TARGET` to `jf12` or `jf11`, depending on its version. Run the script again, then restart Jellyfin.
 
 You can also open a draft pull request, which is built for both versions of Jellyfin. The files are at the bottom of the page of its Build run, in the Actions tab, for seven days.
 
@@ -70,7 +70,7 @@ They all start with `/streamyfin/v1/` on your Jellyfin server, and take the same
 
 For anyone who is signed in:
 
-- `GET config`: the whole configuration for an administrator, their own settings for anyone else. `GET config/yaml` gives the same in YAML.
+- `GET config`: the whole configuration for an administrator, their own settings for anyone else. `GET config/yaml` gives the same in YAML, as explained below.
 - `GET config/resolved`: the settings that apply to the caller, once those of their groups and their own are taken into account.
 - `GET config/default`: the settings of a new installation, in YAML.
 - `POST devices` and `DELETE devices/{deviceId}`: register a device for notifications, or remove it.
@@ -88,7 +88,7 @@ For a user about themselves. An API key is refused here, because it belongs to n
 
 For administrators:
 
-- `POST config/yaml`: replaces the configuration.
+- `POST config/yaml`: replaces the configuration, as explained below.
 - `GET backup` and `POST backup`: save everything an administrator set, or put it back.
 - `GET groups` and `POST groups`: list the groups of users, or create one.
 - `PUT groups/{id}` and `DELETE groups/{id}`: change or delete a group.
@@ -98,6 +98,8 @@ For administrators:
 - `POST notifications/seerr`: receives the webhook of Seerr.
 - `POST integrations/probe`: tries an address before it is saved.
 - `GET settings/form`, `GET texts`, `GET notifications/form`, `GET notifications/events` and `GET notifications/sentences`: what the pages of the dashboard show.
+
+The YAML does not travel alone: `GET config/yaml` and `GET config/default` answer in JSON, with the text in `Value`. For an administrator, `GET config/yaml` also gives a `Version`. Send both back to `POST config/yaml`: if somebody saved in between, it answers 409 and changes nothing.
 
 `GET config/schema` needs no sign-in. It describes the configuration, for an editor that checks YAML as you type.
 

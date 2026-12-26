@@ -48,4 +48,4 @@ A TV has no touch screen: everything must be reachable with the arrows of a remo
 
 - To change screen, use `useAppRouter`, never the router of Expo. Give it an object, as in `router.push({ pathname, params })`: it then keeps the offline mode from one screen to the next, which it cannot do with an address written as text.
 - For an image that comes from the server, use `Image` from `components/common/ServerImage`. It sends the [headers of the user's gateway](https://github.com/streamyfin/streamyfin/blob/develop/docs/custom-headers.md).
-- To talk to Jellyfin, use the functions of `@jellyfin/sdk` rather than a request written by hand.
+- To talk to Jellyfin, use the functions of `@jellyfin/sdk` rather than a request written by hand. They do not know the addresses of the Streamyfin plugin: for those, use `api.pluginGet` and the functions next to it, in `augmentations/api.ts`.

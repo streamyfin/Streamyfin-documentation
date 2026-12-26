@@ -94,6 +94,7 @@ contribute/app-code-map:
   app:
     - CLAUDE.md
     - app/(auth)/player/direct-player.tsx
+    - augmentations/api.ts
     - components/ItemContent.tsx
     - components/ItemContent.tv.tsx
     - components/common/ServerImage.tsx
