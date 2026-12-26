@@ -1,7 +1,7 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 
-// Docusaurus refuses an empty category, so the other two of the app menu
-// (Requests and add-ons, Settings and help) come with their first page.
+// Docusaurus refuses an empty category, so the last one of the app menu
+// (Settings and help) comes with its first page.
 const sidebars: SidebarsConfig = {
   app: [
     {
@@ -24,10 +24,17 @@ const sidebars: SidebarsConfig = {
         'app/player',
         'app/subtitles-and-audio',
         'app/skip-segments',
+        'app/music',
+        'app/live-tv',
         'app/downloads',
         'app/chromecast',
         'app/tv',
       ],
+    },
+    {
+      type: 'category',
+      label: 'Requests and add-ons',
+      items: ['app/seerr', 'app/integrations'],
     },
   ],
   plugin: ['plugin/index'],

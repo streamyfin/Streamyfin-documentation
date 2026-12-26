@@ -10,5 +10,9 @@
   "sidebar.app.category.Watch": {
     "message": "Regarder",
     "description": "The label for category 'Watch' in sidebar 'app'"
+  },
+  "sidebar.app.category.Requests and add-ons": {
+    "message": "Demandes et extensions",
+    "description": "The label for category 'Requests and add-ons' in sidebar 'app'"
   }
 }
