@@ -1,0 +1,50 @@
+import {expect, test} from 'bun:test';
+import {join} from 'node:path';
+import {boldTexts, readExceptions, uiStrings} from '../scripts/lib/bold';
+import {reader} from '../scripts/lib/repos';
+import {listPages, readPage, readVersions} from '../scripts/lib/sources';
+
+// The first run downloads the app
+const TIMEOUT = 120_000;
+const root = join(import.meta.dir, '..');
+const pages = [
+  {catalogue: 'en.json', dir: join(root, 'docs')},
+  {
+    catalogue: 'fr-FR.json',
+    dir: join(root, 'i18n/fr/docusaurus-plugin-content-docs/current'),
+  },
+];
+
+test('boldTexts reads bold, not code', () => {
+  expect(boldTexts('Tap **Settings**, then `**not this**`.')).toEqual([
+    'Settings',
+  ]);
+  expect(boldTexts('```md\n**nor this**\n```\n')).toEqual([]);
+});
+
+test('uiStrings flattens the catalogue', () => {
+  expect(uiStrings('{"a":{"b":"Settings"},"c":"Play"}')).toEqual(
+    new Set(['Settings', 'Play']),
+  );
+});
+
+// Bold is only for buttons and menus, written as the app shows them
+test.each(pages)(
+  'every bold text of an app page is a text of the app: $catalogue',
+  ({catalogue, dir}) => {
+    const read = (file: string) =>
+      uiStrings(reader('app')(readVersions().app, `translations/${file}`)!);
+    // The app shows English where a translation is missing
+    const known = new Set([...read(catalogue), ...read('en.json')]);
+    const allowed = readExceptions();
+    const unknown = listPages(dir)
+      .filter((page) => page.startsWith('app/'))
+      .flatMap((page) =>
+        boldTexts(readPage(page, dir))
+          .filter((text) => !known.has(text) && !allowed.has(text))
+          .map((text) => `${page}: ${text}`),
+      );
+    expect(unknown).toEqual([]);
+  },
+  TIMEOUT,
+);
