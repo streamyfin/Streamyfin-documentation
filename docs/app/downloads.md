@@ -13,6 +13,8 @@ You can keep movies and episodes on your phone or tablet and watch them without 
 
 For a whole show, use the arrow at the top of its page. For one season, use the arrow next to the name of the season. Turn on **Unwatched only** to leave out the episodes you have already seen. The audio and the subtitles then follow your settings.
 
+![The sheet that downloads a season, with its quality and the Unwatched only switch](/img/shots/app/downloads-1.webp)
+
 Videos download one at a time, and the others wait for their turn. You can use other apps in the meantime. A notification tells you when a download has finished or failed. An iPhone also shows the progress on its lock screen: **Live Activity**, in **Settings**, then **Appearance**, controls this.
 
 The app does not wait for Wi-Fi. On mobile data, a download counts against your plan.
@@ -28,7 +30,7 @@ Text subtitles come with the video. Some subtitles are pictures, as on a Blu-ray
 
 Without a connection, **Home** shows a **Go to Downloads** button. The rest of the time, the arrow at the top of **Home** opens the same list.
 
-If you are connected and play a video that you have downloaded, the app asks whether to play the downloaded file or to stream it.
+If you are connected and play a downloaded video from **Home** or your libraries, the app asks whether to play the downloaded file or to stream it. From **Downloads**, it always plays the file.
 
 The app remembers where you stopped and tells the server once you are back online. If you have watched the same video on another device since, the most recent position wins.
 
