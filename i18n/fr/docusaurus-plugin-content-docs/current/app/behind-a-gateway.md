@@ -17,7 +17,7 @@ Si vous ne gérez pas le serveur, demandez le nom et la valeur de ces en-têtes 
 
 Faites-le avant la première connexion, car même la première requête doit porter les en-têtes :
 
-1. Sur le premier écran, saisissez l'adresse de votre serveur.
+1. Sur le premier écran, saisissez l'adresse de votre serveur, en commençant par `https://`. Sans cela, l'application essaie `http` quand `https` échoue, et quelqu'un sur le réseau pourrait lire votre clé.
 2. Appuyez sur **Avancé : en-têtes personnalisés**.
 3. Appuyez sur **Ajouter un préréglage** et choisissez Cloudflare Zero Trust ou Pangolin. Les noms des en-têtes sont remplis. Pour une autre passerelle, appuyez sur **Ajouter un en-tête** et saisissez le nom vous-même.
 4. Saisissez les valeurs, puis appuyez sur **Terminé**.
@@ -27,18 +27,18 @@ Faites-le avant la première connexion, car même la première requête doit por
 
 Sur une TV, **Avancé : en-têtes personnalisés** se trouve sur l'écran où vous saisissez l'adresse.
 
-L'application envoie ces en-têtes avec tout ce qu'elle demande à votre serveur Jellyfin, images et vidéos comprises, et jamais à un autre site. Les valeurs sont gardées dans le stockage sécurisé de votre appareil.
+L'application envoie ces en-têtes avec tout ce qu'elle demande à votre serveur Jellyfin, images et vidéos comprises. Aucun autre site ne les reçoit, sauf si vous [les partagez avec Seerr, Streamystats ou Marlin](#seerr-streamystats-and-marlin). Les valeurs sont gardées dans le stockage sécurisé de votre appareil.
 
 ## La changer plus tard
 
 - Connecté : ouvrez **Paramètres**, puis **Réseau**. Les en-têtes sont sous **En-têtes personnalisés**. Sur une TV, ils sont dans **Réglages**, sous **En-têtes personnalisés**.
 - Déconnecté, par exemple parce que la clé a changé : sur le premier écran, glissez votre serveur vers la gauche sous **Serveurs précédents** et appuyez sur la clé.
 
-## Seerr, Streamystats et Marlin
+## Seerr, Streamystats et Marlin {#seerr-streamystats-and-marlin}
 
 Si ces services sont aussi derrière une passerelle, chacun a son propre choix **En-têtes personnalisés** sur sa page dans **Paramètres**, **Extensions** :
 
-- **Jellyfin** envoie les mêmes en-têtes que pour votre serveur.
+- **Jellyfin** envoie les mêmes en-têtes que pour votre serveur. Ne le choisissez que si le service est derrière la même passerelle.
 - **Personnalisé** envoie ses propres en-têtes.
 - **Aucun** n'envoie rien. C'est le choix par défaut.
 

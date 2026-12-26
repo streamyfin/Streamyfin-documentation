@@ -16,7 +16,7 @@ Without `https://` or `http://`, the app tries `https` first, then `http`.
 
 At home, you can tap **Search for local servers** instead and pick your server from the list. This finds servers on the same network that answer on port 8096. If yours is missing, type its address.
 
-If your server asks for a login page or an extra header before Jellyfin, read [A server behind a login gateway](./behind-a-gateway.md).
+If your server asks for a login page or an extra header before Jellyfin, read [A server behind a login gateway](./behind-a-gateway.md) before you connect, and type the address with `https://`.
 
 ## Sign in
 
