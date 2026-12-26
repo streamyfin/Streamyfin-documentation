@@ -50,7 +50,7 @@ const config: Config = {
       {
         hashed: true,
         docsRouteBasePath: '/',
-        indexBlog: false,
+        indexBlog: true,
         language: locales,
       },
     ],
@@ -67,7 +67,19 @@ const config: Config = {
             'https://github.com/streamyfin/Streamyfin-documentation/blob/main/',
           editLocalizedFiles: true,
         },
-        blog: false,
+        blog: {
+          routeBasePath: 'blog',
+          blogTitle: 'Streamyfin blog',
+          blogDescription: 'What is new in the Streamyfin app and plugin',
+          blogSidebarTitle: 'All posts',
+          blogSidebarCount: 'ALL',
+          showReadingTime: false,
+          onInlineAuthors: 'throw',
+          onUntruncatedBlogPosts: 'throw',
+          feedOptions: {type: ['rss', 'atom']},
+          editUrl:
+            'https://github.com/streamyfin/Streamyfin-documentation/blob/main/',
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -88,6 +100,7 @@ const config: Config = {
         {type: 'docSidebar', sidebarId: 'app', label: 'Use the app'},
         {type: 'docSidebar', sidebarId: 'plugin', label: 'Set up your server'},
         {type: 'docSidebar', sidebarId: 'contribute', label: 'Contribute'},
+        {to: '/blog', label: 'Blog'},
         {type: 'localeDropdown', position: 'right'},
         {
           href: 'https://github.com/streamyfin/streamyfin',

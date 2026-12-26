@@ -44,6 +44,19 @@ test('every page is in a sidebar', () => {
   expect(sidebarIds(sidebars).sort()).toEqual(listPages());
 });
 
+test('the home page links to the newest blog post, by its title', () => {
+  const newest = readdirSync(join(root, 'blog'))
+    .filter((name) => /^\d{4}-\d{2}-\d{2}-/.test(name))
+    .sort()
+    .at(-1);
+  const post = readFileSync(join(root, 'blog', String(newest), 'index.md'), 'utf8');
+  const field = (name: string) =>
+    post.match(new RegExp(`^${name}: (.+)$`, 'm'))?.[1];
+  expect(readFileSync(join(root, 'src/pages/index.tsx'), 'utf8')).toContain(
+    `<Link to="/blog/${field('slug')}">${field('title')}</Link>`,
+  );
+});
+
 test('fixedParts lists links, images and code blocks, whatever the order', () => {
   const page = (text: string) =>
     `${text}\n\n![alt](/img/a.webp) <https://b.example>\n\n\`\`\`bash\nls [x](y)\n\`\`\`\n`;
