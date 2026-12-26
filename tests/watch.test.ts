@@ -1,4 +1,5 @@
 import {expect, test} from 'bun:test';
+import {join} from 'node:path';
 import type {Reader} from '../scripts/lib/repos';
 import type {PageSources} from '../scripts/lib/sources';
 import {
@@ -57,6 +58,16 @@ test('broken links and timeouts are read from the lychee report', () => {
   expect(brokenLinks(report)).toEqual([
     {place: 'docs/app/a.md:7', url: 'https://a.test/', reason: '404 Not Found'},
     {place: 'blog/b.md:7', url: 'https://b.test/', reason: 'Timeout'},
+  ]);
+});
+
+test('a broken link without a position is still reported', () => {
+  const report = JSON.stringify({
+    error_map: {'a.md': [{url: 'https://a.test/', status: {text: '404'}}]},
+    timeout_map: {},
+  });
+  expect(brokenLinks(report)).toEqual([
+    {place: 'a.md', url: 'https://a.test/', reason: '404'},
   ]);
 });
 
@@ -137,4 +148,17 @@ test('nothing to review and no open issue changes nothing', () => {
   const {gh, done} = fakeGh();
   publish(null, gh);
   expect(done()).toEqual(['issue list']);
+});
+
+// Without the links, the issue would lose them, or be closed
+test('without a link report it only runs dry, and says so', () => {
+  for (const args of [[], ['--publish'], ['a.json', 'b.json']]) {
+    const {exitCode, stderr} = Bun.spawnSync([
+      process.execPath,
+      join(import.meta.dir, '../scripts/watch.ts'),
+      ...args,
+    ]);
+    expect(exitCode).toBe(2);
+    expect(stderr.toString()).toContain('bun run watch --dry-run');
+  }
 });

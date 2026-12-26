@@ -67,13 +67,13 @@ export function goneFromDevelop(
 export function brokenLinks(json: string): BrokenLink[] {
   type Links = Record<
     string,
-    {url: string; status: {text: string}; span: {line: number}}[]
+    {url: string; status: {text: string}; span?: {line: number}}[]
   >;
   const report = JSON.parse(json) as {error_map: Links; timeout_map: Links};
   return [report.error_map, report.timeout_map].flatMap((links) =>
     Object.entries(links).flatMap(([file, found]) =>
       found.map(({url, status, span}) => ({
-        place: `${file}:${span.line}`,
+        place: span ? `${file}:${span.line}` : file,
         url,
         reason: status.text,
       })),
@@ -170,9 +170,12 @@ const runGh: Gh = (args, input = '') => {
 
 if (import.meta.main) {
   const args = process.argv.slice(2);
+  const dryRun = args.includes('--dry-run');
   const [linkReport, ...rest] = args.filter((arg) => arg !== '--dry-run');
-  if (rest.length > 0 || linkReport?.startsWith('-')) {
-    console.error('Usage: bun run watch [--dry-run] [lychee report in JSON]');
+  // The issue is not touched without the links: it would lose them
+  if (rest.length > 0 || (linkReport ? linkReport.startsWith('-') : !dryRun)) {
+    console.error(`Usage: bun run watch --dry-run [lychee report in JSON]
+       bun run watch <lychee report in JSON>, to update the issue`);
     process.exit(2);
   }
   try {
@@ -199,11 +202,7 @@ if (import.meta.main) {
       report.developMissing.push(...goneFromDevelop(read, repo, sources));
     }
     const body = renderIssue(report);
-    console.log(
-      args.includes('--dry-run')
-        ? (body ?? 'Nothing to report')
-        : publish(body, runGh),
-    );
+    console.log(dryRun ? (body ?? 'Nothing to report') : publish(body, runGh));
   } catch (error) {
     console.error(error instanceof Error ? error.message : error);
     process.exit(1);
