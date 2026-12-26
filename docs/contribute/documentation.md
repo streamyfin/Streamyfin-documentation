@@ -91,7 +91,7 @@ This section of the site is in English only.
 
 - Only when it replaces a paragraph.
 - In English, taken on the published version. Both languages show the same image.
-- Nothing private: no server address, no account name, no poster of a film that is under copyright.
+- Nothing private: no server address, no account name, no poster of a film that is under copyright. When a free film shows, credit it below the picture.
 - WebP, 150 kB at most, in `static/img/shots/`, with a text that describes it: `![The sign-in screen](/img/shots/app/connect-1.webp)`.
 
 ## Keep addresses stable

@@ -90,6 +90,7 @@ app/home-and-libraries:
     - translations/en.json#watchlists
     - translations/en.json#custom_links
     - translations/en.json#home.settings.appearance
+  # iPhone and iPad were not checked: Android phone only.
   check: [code, build]
 app/player:
   app:
@@ -102,6 +103,10 @@ app/player:
     - components/video-player/controls/HeaderControls.tsx
     - components/video-player/controls/TechnicalInfoOverlay.tsx
     - components/video-player/controls/dropdown/DropdownView.tsx
+    - modules/mpv-player/ios/NativePlayer/Views/TechnicalInfoOverlay.swift
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/CenterControls.kt
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/TechnicalInfoOverlay.kt
+    - utils/jellyfin/playMethod.ts
     - modules/mpv-player/ios/NativePlayer/Views/PlayerControlsRootView.swift
     - modules/mpv-player/ios/NativePlayer/Views/PlayerTopBar.swift
     - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/GesturePlane.kt
@@ -115,6 +120,7 @@ app/player:
     - translations/en.json#chapters
     - translations/en.json#home.settings.gesture_controls
     - translations/en.json#home.settings.video_player
+  # iPhone and iPad were not checked: Android phone only.
   check: [code, build]
 app/subtitles-and-audio:
   app:
@@ -130,6 +136,7 @@ app/subtitles-and-audio:
     - utils/seriesTrackMemory.ts
     - translations/en.json#home.settings.subtitles
     - translations/en.json#home.settings.audio
+  # iPhone and iPad were not checked: Android phone only.
   check: [code, build]
 app/skip-segments:
   app:
@@ -139,6 +146,7 @@ app/skip-segments:
     - hooks/useMediaSegments.ts
     - hooks/useSegmentSkipper.ts
     - utils/segments.ts
+  # iPhone and iPad were not checked: Android phone only.
   check: [code, build]
 
 plugin/index:

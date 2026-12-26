@@ -7,7 +7,7 @@ description: Choose the subtitles and the language, keep your choice for the nex
 
 Tap the video, open the menu of the player and pick a track under **Subtitles** or **Audio**. You can also choose before you play, on the page of the movie or the episode.
 
-If the subtitles come too early or too late, use **Subtitle sync** in the same menu: a positive value shows them later. In [the **Native** player](./player.md), **Audio sync** does the same for the sound.
+If the subtitles come too early or too late, use **Subtitle sync** in the subtitles menu of [the **Native** player](./player.md): a positive value shows them later. In its audio menu, **Audio sync** does the same for the sound. **Classic** has neither.
 
 ## Choose once for every video
 
@@ -50,8 +50,8 @@ When a video has no subtitles in your language, the app can look for some. This 
 The search goes through your server, which has to be ready for it:
 
 - a subtitle provider is installed on the server, such as the Open Subtitles plugin of Jellyfin;
-- your account is allowed to manage subtitles. Jellyfin does not allow it at first, except for administrators.
+- your account is allowed to manage subtitles. Jellyfin does not allow it at first, except for administrators. Without this right, the app answers "Your account is not allowed to search for subtitles on this server".
 
 A subtitle found this way is saved on the server, for everyone.
 
-If your server cannot do it, the app can ask OpenSubtitles itself. Create a free API key on [opensubtitles.com](https://www.opensubtitles.com/en/consumers) and enter it at the bottom of **Audio & subtitles**. Subtitles found this way stay on your device.
+When your server has no such provider or finds nothing, or when your account is not allowed to search, the app can ask OpenSubtitles itself. Create a free API key on [opensubtitles.com](https://www.opensubtitles.com/en/consumers) and enter it at the bottom of **Audio & subtitles**. Subtitles found this way stay on your device.

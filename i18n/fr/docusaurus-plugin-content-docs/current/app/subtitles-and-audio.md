@@ -7,7 +7,7 @@ description: Choisir les sous-titres et la langue, garder son choix pour les vid
 
 Appuyez sur la vidéo, ouvrez le menu du lecteur et choisissez une piste sous **Sous-titres** ou **Audio**. Vous pouvez aussi choisir avant la lecture, sur la page du film ou de l'épisode.
 
-Si les sous-titres arrivent trop tôt ou trop tard, utilisez **Synchro des sous-titres** dans le même menu : une valeur positive les affiche plus tard. Dans [le lecteur **Natif**](./player.md), **Synchro audio** fait la même chose pour le son.
+Si les sous-titres arrivent trop tôt ou trop tard, utilisez **Synchro des sous-titres** dans le menu des sous-titres du [lecteur **Natif**](./player.md) : une valeur positive les affiche plus tard. Dans son menu audio, **Synchro audio** fait la même chose pour le son. **Classique** n'a ni l'un ni l'autre.
 
 ## Choisir une fois pour toutes les vidéos
 
@@ -50,8 +50,8 @@ Quand une vidéo n'a pas de sous-titres dans votre langue, l'application peut en
 La recherche passe par votre serveur, qui doit être prêt :
 
 - un fournisseur de sous-titres est installé sur le serveur, comme le plugin Open Subtitles de Jellyfin ;
-- votre compte a le droit de gérer les sous-titres. Jellyfin ne le donne pas au départ, sauf aux administrateurs.
+- votre compte a le droit de gérer les sous-titres. Jellyfin ne le donne pas au départ, sauf aux administrateurs. Sans ce droit, l'application répond « Votre compte n'est pas autorisé à rechercher des sous-titres sur ce serveur ».
 
 Des sous-titres trouvés ainsi sont enregistrés sur le serveur, pour tout le monde.
 
-Si votre serveur ne peut pas le faire, l'application peut interroger OpenSubtitles elle-même. Créez une clé API gratuite sur [opensubtitles.com](https://www.opensubtitles.com/en/consumers) et saisissez-la en bas de **Audio et sous-titres**. Les sous-titres trouvés ainsi restent sur votre appareil.
+Quand votre serveur n'a pas de tel fournisseur ou ne trouve rien, ou quand votre compte n'a pas le droit de chercher, l'application peut interroger OpenSubtitles elle-même. Créez une clé API gratuite sur [opensubtitles.com](https://www.opensubtitles.com/en/consumers) et saisissez-la en bas de **Audio et sous-titres**. Les sous-titres trouvés ainsi restent sur votre appareil.
