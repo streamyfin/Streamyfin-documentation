@@ -67,6 +67,14 @@ bun run impact app v0.55.2
 
 Replace `v0.55.2` with the new tag, and `app` with `plugin` for the plugin. Review those pages, then change `pinned-versions.json`.
 
+Every Monday, a workflow looks for a new version of both, for cited files that left `develop`, and for links that no longer answer. It keeps one issue up to date with what it finds, under the label `watch`. This shows the text without touching the issue:
+
+```bash
+bun run watch --dry-run
+```
+
+It needs the [GitHub CLI](https://cli.github.com/), signed in. The links are only checked by the workflow.
+
 ## Translate into French
 
 Pages about the app and the plugin exist in English and in French. The French page has the same path under `i18n/fr/docusaurus-plugin-content-docs/current/`, and it changes in the same pull request as the English one. `bun test` checks that it is there, with the same links, images and code blocks.

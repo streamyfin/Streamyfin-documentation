@@ -41,7 +41,14 @@ const sidebars: SidebarsConfig = {
     },
   ],
   plugin: ['plugin/index'],
-  contribute: ['contribute/index', 'contribute/documentation'],
+  contribute: [
+    'contribute/index',
+    'contribute/app',
+    'contribute/app-code-map',
+    'contribute/plugin',
+    'contribute/translate',
+    'contribute/documentation',
+  ],
 };
 
 export default sidebars;
