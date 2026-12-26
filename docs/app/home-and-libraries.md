@@ -46,7 +46,7 @@ Tap the heart on the page of a movie, a show or an episode to add it to **Favori
 
 ## More tabs {#more-tabs}
 
-- **Watchlists** needs Streamystats, a separate service that the person who runs the server installs. The tab appears once its address is set in the app.
+- **Watchlists** needs Streamystats, a separate service that the person who runs the server installs. The tab appears once its address is set in the app, unless **Hide watchlists tab** is on in the settings of Streamystats.
 - **Custom links** shows the links that the server adds to the menu of the Jellyfin web page. Turn on **Show custom menu links** in **Settings**, then **Appearance**. On a TV, the links are listed but do not open.
 
 On a TV, **Settings** is a tab too.

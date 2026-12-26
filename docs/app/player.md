@@ -59,7 +59,7 @@ A skip goes 30 seconds forward or 10 seconds back. To change that, use **Forward
 
 ## Quality
 
-**Quality** limits how much data the video uses. With **Max**, the app asks for the file as it is. With a lower value, the server converts the video as you watch, which uses less data but makes the server work more.
+**Quality** limits how much data the video uses. With **Max**, there is no limit: you get the file as it is, unless your device cannot play it. With a lower value, the server converts the videos that go over it as you watch, which uses less data but makes the server work more.
 
 You can choose before playing, on the page of the movie or the episode, or while you watch. **Default quality**, in **Settings**, then **Playback & controls**, sets where every video starts. A downloaded video has no quality menu.
 
