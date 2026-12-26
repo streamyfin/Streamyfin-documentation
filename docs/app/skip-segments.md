@@ -14,6 +14,8 @@ When a video reaches its intro or its credits, the app can show a button to skip
    - **Skip**: the app skips it by itself and shows a short message.
    - **None**: nothing happens.
 
+The credits are called **Skip outro** in this list, and **Skip credits** on the button.
+
 On a TV, the same choices are in the **Settings** tab.
 
 If a line is grayed out, the person who runs the server has set it for everyone.
