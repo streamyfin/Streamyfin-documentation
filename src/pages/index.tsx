@@ -106,6 +106,17 @@ export default function Home() {
             {'New to Streamyfin? First {install}, then {connect}.'}
           </Translate>
         </p>
+        {/* Each new post changes this line */}
+        <p>
+          <Translate
+            id="home.latest"
+            values={{
+              post: <Link to="/blog/plugin-0-71">Streamyfin plugin 0.71</Link>,
+            }}
+          >
+            {'Latest: {post}'}
+          </Translate>
+        </p>
         <p>
           <Translate id="home.rewrite">
             This documentation is being rewritten. The pages for people who use

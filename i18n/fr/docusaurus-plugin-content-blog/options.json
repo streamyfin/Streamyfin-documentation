@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Blog de Streamyfin",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Les nouveautés de l'application Streamyfin et de son plugin, en anglais",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Tous les articles",
+    "description": "The label for the left sidebar"
+  }
+}

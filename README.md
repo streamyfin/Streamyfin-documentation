@@ -20,6 +20,7 @@ The site is built with [Docusaurus](https://docusaurus.io/), in English and Fren
 | Path | What it holds |
 | --- | --- |
 | `docs/` | The pages in English: the app, the plugin, and how to contribute |
+| `blog/` | One post per big release of the app or the plugin, in English |
 | `i18n/fr/` | The French pages, menus and home page |
 | `sources.yml` | The files of the app or the plugin that each page was written from |
 | `src/` | The home page, the theme and the colors |
