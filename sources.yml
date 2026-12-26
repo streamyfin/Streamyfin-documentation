@@ -336,8 +336,54 @@ plugin/index:
 
 contribute/index:
   ref: develop
-  app: [CONTRIBUTING.md]
+  app: [CONTRIBUTING.md, SECURITY.md, .github/ISSUE_TEMPLATE/issue_report.yml]
   plugin: [README.md]
+  check: [code]
+contribute/app:
+  ref: develop
+  app:
+    - CONTRIBUTING.md
+    - package.json#scripts
+    - docs/conventions/contributing-flow.md
+    - docs/conventions/testing.md
+    - docs/conventions/tv.md
+    - .github/pull_request_template.md
+  check: [code]
+contribute/app-code-map:
+  ref: develop
+  app:
+    - CLAUDE.md
+    - app/(auth)/player/direct-player.tsx
+    - augmentations/api.ts
+    - components/ItemContent.tsx
+    - components/ItemContent.tv.tsx
+    - components/common/ServerImage.tsx
+    - components/login/Login.test.tsx
+    - docs/conventions/settings.md
+    - docs/conventions/tv.md
+    - docs/custom-headers.md
+    - hooks/useAppRouter.ts
+    - providers/JellyfinProvider.tsx
+    - providers/SyncPlayProvider.tsx
+    - utils/settings/registry.ts
+  check: [code]
+contribute/plugin:
+  ref: develop
+  plugin:
+    - README.md
+    - Makefile
+    - Directory.Build.props
+    - local.sh
+    - package.json#scripts.test
+    - scripts/trial/routes.json
+    - Jellyfin.Plugin.Streamyfin/Api/StreamyfinController.cs
+    - Jellyfin.Plugin.Streamyfin/Compat/README.md
+    - Jellyfin.Plugin.Streamyfin.Tests/ApiSurfaceTests.cs
+  check: [code]
+contribute/translate:
+  ref: develop
+  app: [crowdin.yml, .github/workflows/crowdin.yml, translations/en.json]
+  plugin: [crowdin.yml, .github/workflows/crowdin.yml, README.md]
   check: [code]
 contribute/documentation:
   check: [build]
