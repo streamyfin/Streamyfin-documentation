@@ -73,6 +73,7 @@ app/home-and-libraries:
   app:
     - app/(auth)/(tabs)/_layout.tsx
     - app/(auth)/(tabs)/(home)/_layout.tsx
+    - app/(auth)/(tabs)/(home)/settings/plugins/streamystats/page.tsx
     - components/home/Home.tsx
     - components/home/HomeHeroCarousel.tsx
     - components/library/Libraries.tsx
@@ -90,6 +91,7 @@ app/home-and-libraries:
     - translations/en.json#watchlists
     - translations/en.json#custom_links
     - translations/en.json#home.settings.appearance
+    - translations/en.json#home.settings.plugins.streamystats
   # iPhone and iPad were not checked: Android phone only.
   check: [code, build]
 app/player:
@@ -126,6 +128,7 @@ app/subtitles-and-audio:
   app:
     - components/MediaSourceButton.tsx
     - components/settings/SubtitleToggles.tsx
+    - components/settings/PluginSettings.tsx
     - components/settings/SubtitlePreview.tsx
     - components/video-player/controls/hooks/useAutoSubtitlesOnMute.ts
     - hooks/useRemoteSubtitles.ts
@@ -135,6 +138,7 @@ app/subtitles-and-audio:
     - utils/opensubtitles/api.ts
     - utils/seriesTrackMemory.ts
     - translations/en.json#home.settings.subtitles
+    - translations/en.json#home.settings.plugins
     - translations/en.json#home.settings.audio
   # iPhone and iPad were not checked: Android phone only.
   check: [code, build]

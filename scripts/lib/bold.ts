@@ -4,9 +4,13 @@ import {join} from 'node:path';
 /** The bold texts of a page. Code is ignored. */
 export function boldTexts(markdown: string): string[] {
   const text = markdown
-    .replace(/^[ \t]*(```+|~~~+)[\s\S]*?^[ \t]*\1/gm, '')
+    .replace(/^[ \t]*(```+|~~~+)[\s\S]*?^[ \t]*\1[`~]*[ \t]*$/gm, '')
     .replace(/(`+)[\s\S]*?\1/g, '');
-  return [...text.matchAll(/\*\*(.+?)\*\*/g)].map(([, bold]) => bold);
+  // Bold may be cut by a line break, never by an empty line
+  const bold = /(\*\*|__)((?:(?!\n\s*\n)[\s\S])+?)\1/g;
+  return [...text.matchAll(bold)].map(([, , label]) =>
+    label.replace(/\s+/g, ' '),
+  );
 }
 
 /** Every text of a translation catalogue, whatever its key. */
