@@ -21,7 +21,7 @@
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #8a23ef;
+  --ifm-color-primary: #c084fc;
   --ifm-color-primary-dark: #b266ee;
   --ifm-color-primary-darker: #a754ec;
   --ifm-color-primary-darkest: #9334e9;
@@ -38,5 +38,5 @@
 
 .footer {
   background-color: #0a0a0a !important;
-  color: #9334e9;
+  color: #c084fc;
 }

@@ -10,7 +10,7 @@ const appVersion = versions.app.replace(/^v/, '');
 
 const config: Config = {
   title: 'Streamyfin',
-  tagline: 'A modern Jellyfin client built with Expo for seamless streaming on iOS and Android',
+  tagline: 'Your Jellyfin library, beautifully at home on every screen',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -76,12 +76,13 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'img/web-app-manifest-512x512.png',
+    image: 'img/social-card.png',
     navbar: {
-      title: 'Streamyfin Documentation',
+      // No title: the logo carries the name
       logo: {
         alt: 'Streamyfin',
         src: 'img/logo.svg',
+        srcDark: 'img/logo-dark.svg',
       },
       items: [
         {type: 'docSidebar', sidebarId: 'app', label: 'Use the app'},

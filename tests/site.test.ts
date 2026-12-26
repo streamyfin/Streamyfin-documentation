@@ -1,6 +1,8 @@
 import {expect, test} from 'bun:test';
-import {readdirSync, readFileSync} from 'node:fs';
+import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import {join} from 'node:path';
+import type {ThemeConfig} from '@docusaurus/preset-classic';
+import config from '../docusaurus.config';
 import locales from '../locales.json';
 import {
   fixedParts,
@@ -25,6 +27,17 @@ test('pinned-versions.json pins two tags', () => {
 test('locales.json starts with en and repeats nothing', () => {
   expect(locales[0]).toBe('en');
   expect(new Set(locales).size).toBe(locales.length);
+});
+
+// The build does not check these, and a missing share image goes unnoticed
+test('the images named in docusaurus.config.ts exist', () => {
+  const {image, navbar} = config.themeConfig as ThemeConfig;
+  const images = [config.favicon, image, navbar?.logo?.src, navbar?.logo?.srcDark];
+  for (const file of images) {
+    expect({file, exists: existsSync(join(root, 'static', String(file)))}).toEqual(
+      {file, exists: true},
+    );
+  }
 });
 
 test('every page is in a sidebar', () => {
