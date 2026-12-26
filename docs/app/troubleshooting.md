@@ -34,7 +34,7 @@ On a phone or a tablet:
 
 The file contains what the list shows, so leave every **Level** selected. To take a single entry, tap it, then tap **Copy**. Only the entries with more details open.
 
-Read the file before you share it. The app removes the access keys, but the address and the name of your server are still in it.
+Read the file before you share it. The app removes the access keys, but the addresses stay in it: the one of your server, and those of other services, such as Seerr or Streamystats, when your server gives them to the app. The name of your server can be there too.
 
 On an iPhone or an iPad, the logs also contain the messages of the player. On Android they do not, so a playback problem needs the [technical details](./player.md#technical-details) too. The TV apps have no page for the logs.
 

@@ -303,7 +303,7 @@ app/troubleshooting:
     - translations/en.json#home.settings.logs
     - translations/en.json#home.settings.user_info
     - translations/en.json#server
-  check: [code]
+  check: [code, build]
 app/privacy:
   app:
     - SECURITY.md

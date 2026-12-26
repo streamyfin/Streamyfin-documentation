@@ -34,7 +34,7 @@ Sur un téléphone ou une tablette :
 
 Le fichier contient ce que montre la liste, donc laissez tous les choix de **Niveau** sélectionnés. Pour prendre une seule entrée, appuyez dessus, puis sur **Copier**. Seules les entrées qui ont plus de détails s'ouvrent.
 
-Lisez le fichier avant de le partager. L'application retire les clés d'accès, mais l'adresse et le nom de votre serveur y sont encore.
+Lisez le fichier avant de le partager. L'application retire les clés d'accès, mais les adresses y restent : celle de votre serveur, et celles d'autres services, comme Seerr ou Streamystats, quand votre serveur les donne à l'application. Le nom de votre serveur peut y être aussi.
 
 Sur un iPhone ou un iPad, les journaux contiennent aussi les messages du lecteur. Sur Android, non : pour un problème de lecture, il faut aussi les [informations techniques](./player.md#technical-details). Les applications pour TV n'ont pas de page pour les journaux.
 
