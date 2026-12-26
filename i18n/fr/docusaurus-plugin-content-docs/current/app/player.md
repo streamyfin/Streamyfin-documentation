@@ -59,7 +59,7 @@ Un saut avance de 30 secondes ou recule de 10 secondes. Pour changer ces durées
 
 ## Qualité
 
-**Qualité** limite la quantité de données que la vidéo utilise. Avec **Max**, l'application demande le fichier tel quel. Avec une valeur plus basse, le serveur convertit la vidéo pendant la lecture : moins de données, mais plus de travail pour le serveur.
+**Qualité** limite la quantité de données que la vidéo utilise. Avec **Max**, il n'y a pas de limite : vous recevez le fichier tel quel, sauf si votre appareil ne peut pas le lire. Avec une valeur plus basse, le serveur convertit pendant la lecture les vidéos qui la dépassent : moins de données, mais plus de travail pour le serveur.
 
 Vous pouvez choisir avant la lecture, sur la page du film ou de l'épisode, ou pendant la lecture. **Qualité par défaut**, dans **Paramètres**, puis **Lecture et commandes**, fixe le point de départ de toutes les vidéos. Une vidéo téléchargée n'a pas de menu de qualité.
 

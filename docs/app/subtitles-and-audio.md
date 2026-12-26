@@ -19,14 +19,14 @@ Open **Settings**, then **Audio & subtitles**:
 | Mode | Subtitles |
 | --- | --- |
 | **Default** | Your language if there is one, otherwise what the server suggests |
-| **Smart** | Only when the audio is not in your subtitle language |
+| **Smart** | Only when the audio is not in your subtitle language. If you have not chosen a **Subtitle language**, they always come on |
 | **Always** | Always, in your language if there is one |
 | **Only forced** | Only the forced ones, such as the translation of a sign or a foreign line |
 | **None** | Never |
 
 ## Keep a choice from one episode to the next
 
-A track you pick in the player is kept for the other episodes of the show, by language. Turning subtitles off is kept too. This is what **Set audio track from previous item** and **Set subtitle track from previous item** do. Both are on at first. Turn them off if you want the languages of your settings every time.
+A track you pick in the player is kept for the other episodes of the show, by language. Turning subtitles off is kept too. For that show, your choice comes before the subtitle mode, even **None**. This is what **Set audio track from previous item** and **Set subtitle track from previous item** do. Both are on at first. Turn them off if you want the languages of your settings every time.
 
 ## When the sound is off
 
@@ -54,4 +54,4 @@ The search goes through your server, which has to be ready for it:
 
 A subtitle found this way is saved on the server, for everyone.
 
-When your server has no such provider or finds nothing, or when your account is not allowed to search, the app can ask OpenSubtitles itself. Create a free API key on [opensubtitles.com](https://www.opensubtitles.com/en/consumers) and enter it at the bottom of **Audio & subtitles**. Subtitles found this way are not saved on the server. On a phone or tablet, they only last until you close the video: next time, search again.
+When your server has no such provider or finds nothing, or when your account is not allowed to search, the app can ask OpenSubtitles itself. Create a free API key on [opensubtitles.com](https://www.opensubtitles.com/en/consumers) and enter it at the bottom of **Audio & subtitles**. **Search OpenSubtitles**, in **Settings**, then **Plugins**, must stay on, as it is at first. Subtitles found this way are not saved on the server. On a phone or tablet, they only last until you close the video: next time, search again.

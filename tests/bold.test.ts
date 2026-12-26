@@ -22,6 +22,20 @@ test('boldTexts reads bold, not code', () => {
   expect(boldTexts('```md\n**nor this**\n```\n')).toEqual([]);
 });
 
+test('a fence with text after it does not close a code block', () => {
+  expect(
+    boldTexts('~~~md\n~~~still code\n**not this**\n~~~\n**Play**\n'),
+  ).toEqual(['Play']);
+});
+
+test('boldTexts reads underscores and bold cut by a line break', () => {
+  expect(boldTexts('Tap __Settings__, then **Playback &\ncontrols**.')).toEqual(
+    ['Settings', 'Playback & controls'],
+  );
+  // Two stars alone in two paragraphs are not bold
+  expect(boldTexts('2 ** 3\n\n4 ** 5')).toEqual([]);
+});
+
 test('uiStrings flattens the catalogue', () => {
   expect(uiStrings('{"a":{"b":"Settings"},"c":"Play"}')).toEqual(
     new Set(['Settings', 'Play']),
