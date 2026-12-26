@@ -1,1 +1,4 @@
 # Bold texts of the app pages that are not texts of the app, with the reason
+Max # A quality of the player, written in components/BitrateSelector.tsx and not in the catalogue
+Native # Short for "Native (recommended)", one of the two players
+Natif # The same in French

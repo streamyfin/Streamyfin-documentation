@@ -69,6 +69,77 @@ app/behind-a-gateway:
     - utils/customHeaders/resolve.ts
     - translations/en.json#custom_headers
   check: [code, build]
+app/home-and-libraries:
+  app:
+    - app/(auth)/(tabs)/_layout.tsx
+    - app/(auth)/(tabs)/(home)/_layout.tsx
+    - components/home/Home.tsx
+    - components/home/HomeHeroCarousel.tsx
+    - components/library/Libraries.tsx
+    - components/settings/AppearanceSettings.tsx
+    - app/(auth)/(tabs)/(libraries)/_layout.tsx
+    - app/(auth)/(tabs)/(libraries)/[libraryId].tsx
+    - app/(auth)/(tabs)/(search)/index.tsx
+    - app/(auth)/(tabs)/(favorites)/index.tsx
+    - app/(auth)/(tabs)/(watchlists)/index.tsx
+    - app/(auth)/(tabs)/(custom-links)/index.tsx
+    - translations/en.json#tabs
+    - translations/en.json#search
+    - translations/en.json#library
+    - translations/en.json#favorites
+    - translations/en.json#watchlists
+    - translations/en.json#custom_links
+    - translations/en.json#home.settings.appearance
+  check: [code, build]
+app/player:
+  app:
+    - app/(auth)/player/direct-player.tsx
+    - components/BitrateSelector.tsx
+    - components/PlaybackSpeedSelector.tsx
+    - components/video-player/controls/BottomControls.tsx
+    - components/video-player/controls/Controls.tsx
+    - components/video-player/controls/GestureOverlay.tsx
+    - components/video-player/controls/HeaderControls.tsx
+    - components/video-player/controls/TechnicalInfoOverlay.tsx
+    - components/video-player/controls/dropdown/DropdownView.tsx
+    - modules/mpv-player/ios/NativePlayer/Views/PlayerControlsRootView.swift
+    - modules/mpv-player/ios/NativePlayer/Views/PlayerTopBar.swift
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/GesturePlane.kt
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/PlayerTopBar.kt
+    - components/settings/GestureControls.tsx
+    - components/settings/MediaToggles.tsx
+    - components/settings/VideoPlayerSelector.tsx
+    - components/settings/PlaybackControlsSettings.tsx
+    - utils/atoms/settings.ts
+    - translations/en.json#player
+    - translations/en.json#chapters
+    - translations/en.json#home.settings.gesture_controls
+    - translations/en.json#home.settings.video_player
+  check: [code, build]
+app/subtitles-and-audio:
+  app:
+    - components/MediaSourceButton.tsx
+    - components/settings/SubtitleToggles.tsx
+    - components/settings/SubtitlePreview.tsx
+    - components/video-player/controls/hooks/useAutoSubtitlesOnMute.ts
+    - hooks/useRemoteSubtitles.ts
+    - utils/jellyfin/getDefaultPlaySettings.ts
+    - utils/jellyfin/serverVersion.ts
+    - utils/jellyfin/subtitleSearchAccess.ts
+    - utils/opensubtitles/api.ts
+    - utils/seriesTrackMemory.ts
+    - translations/en.json#home.settings.subtitles
+    - translations/en.json#home.settings.audio
+  check: [code, build]
+app/skip-segments:
+  app:
+    - app/(auth)/(tabs)/(home)/settings/segment-skip/page.tsx
+    - components/video-player/controls/Controls.tsx
+    - components/video-player/controls/SkipSegmentOverlay.tsx
+    - hooks/useMediaSegments.ts
+    - hooks/useSegmentSkipper.ts
+    - utils/segments.ts
+  check: [code, build]
 
 plugin/index:
   plugin: [README.md]

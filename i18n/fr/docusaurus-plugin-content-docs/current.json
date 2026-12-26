@@ -6,5 +6,9 @@
   "sidebar.app.category.Get started": {
     "message": "Démarrer",
     "description": "The label for category 'Get started' in sidebar 'app'"
+  },
+  "sidebar.app.category.Watch": {
+    "message": "Regarder",
+    "description": "The label for category 'Watch' in sidebar 'app'"
   }
 }
