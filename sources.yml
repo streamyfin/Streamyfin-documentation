@@ -132,6 +132,7 @@ app/subtitles-and-audio:
     - components/settings/SubtitlePreview.tsx
     - components/video-player/controls/hooks/useAutoSubtitlesOnMute.ts
     - hooks/useRemoteSubtitles.ts
+    - utils/autoSubtitleOnMute.ts
     - utils/jellyfin/getDefaultPlaySettings.ts
     - utils/jellyfin/serverVersion.ts
     - utils/jellyfin/subtitleSearchAccess.ts
@@ -146,6 +147,7 @@ app/skip-segments:
   app:
     - app/(auth)/(tabs)/(home)/settings/segment-skip/page.tsx
     - components/video-player/controls/Controls.tsx
+    - components/video-player/controls/Controls.tv.tsx
     - components/video-player/controls/SkipSegmentOverlay.tsx
     - hooks/useMediaSegments.ts
     - hooks/useSegmentSkipper.ts

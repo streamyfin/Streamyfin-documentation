@@ -5,7 +5,7 @@ import {join} from 'node:path';
 export function boldTexts(markdown: string): string[] {
   const text = markdown
     .replace(/^[ \t]*(```+|~~~+)[\s\S]*?^[ \t]*\1[`~]*[ \t]*$/gm, '')
-    .replace(/(`+)[\s\S]*?\1/g, '');
+    .replace(/(`+)(?:(?!\n\s*\n)[\s\S])*?\1/g, '');
   // Bold may be cut by a line break, never by an empty line
   const bold = /(\*\*|__)((?:(?!\n\s*\n)[\s\S])+?)\1/g;
   return [...text.matchAll(bold)].map(([, , label]) =>

@@ -28,6 +28,12 @@ test('a fence with text after it does not close a code block', () => {
   ).toEqual(['Play']);
 });
 
+test('a backtick alone in its paragraph does not start code', () => {
+  expect(
+    boldTexts('Type a ` here.\n\nTap **Play**.\n\nThen another ` here.'),
+  ).toEqual(['Play']);
+});
+
 test('boldTexts reads underscores and bold cut by a line break', () => {
   expect(boldTexts('Tap __Settings__, then **Playback &\ncontrols**.')).toEqual(
     ['Settings', 'Playback & controls'],

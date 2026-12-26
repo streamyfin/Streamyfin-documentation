@@ -26,4 +26,4 @@ L'application ne détecte ni les intros ni les génériques. Elle lit seulement 
 - Le passage est réglé sur **Aucune**. Vérifiez **Paramètres de saut des segments** : chaque sorte de passage a son propre choix.
 - La vidéo a été téléchargée avant d'être analysée. Un téléchargement garde les passages connus ce jour-là. Téléchargez-la de nouveau.
 
-À la fin d'un épisode, **Épisode suivant** peut prendre la place de **Passer le générique** quand rien ne suit le générique.
+À la fin d'un épisode, **Épisode suivant** peut prendre la place de **Passer le générique** quand rien ne suit le générique. Avec le lecteur par défaut d'Android TV, il n'apparaît que dans les dix dernières secondes : avant, il n'y a aucun bouton.
