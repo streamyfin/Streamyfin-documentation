@@ -169,7 +169,9 @@ app/downloads:
     - translations/en.json#home.downloads
     - translations/en.json#home.settings.storage
     - translations/en.json#item_card.download
-  check: [code]
+  # iPhone and iPad were not checked: Android phone only.
+  # The offline position was replayed on the API of Jellyfin 10.11 and 12.4.
+  check: [code, build]
 app/chromecast:
   app:
     - app.config.ts
