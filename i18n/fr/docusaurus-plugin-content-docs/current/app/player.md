@@ -75,7 +75,7 @@ Quand le fichier a des chapitres, de petites marques les montrent sur la barre d
 
 ## L'épisode suivant
 
-Vers la fin d'un épisode, **Épisode suivant** apparaît et le suivant démarre tout seul. Après trois épisodes d'affilée, l'application demande si vous êtes toujours là.
+Vers la fin d'un épisode, **Épisode suivant** apparaît et le suivant démarre tout seul. Après trois épisodes démarrés tout seuls, l'application s'arrête à la fin du suivant et demande si vous êtes toujours là.
 
 Les deux se règlent dans **Paramètres**, puis **Lecture et commandes** : **Lecture automatique de l'épisode suivant** et **Nombre max d'épisodes en lecture automatique**.
 

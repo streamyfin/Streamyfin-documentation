@@ -28,4 +28,4 @@ The app does not detect intros or credits. It only reads the passages that your 
 - The passage is set to **None**. Check **Segment skip settings**: each kind has its own choice.
 - The video was downloaded before it was analyzed. A download keeps the passages known on that day. Download it again.
 
-At the end of an episode, **Next episode** can take the place of **Skip credits** when nothing follows the credits.
+At the end of an episode, **Next episode** can take the place of **Skip credits** when nothing follows the credits. With the default player of Android TV, it only appears in the last ten seconds, so there is no button before that.

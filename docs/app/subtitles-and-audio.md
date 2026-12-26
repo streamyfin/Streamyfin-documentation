@@ -19,7 +19,7 @@ Open **Settings**, then **Audio & subtitles**:
 | Mode | Subtitles |
 | --- | --- |
 | **Default** | Your language if there is one, otherwise what the server suggests |
-| **Smart** | Only when the audio is not in your subtitle language. If you have not chosen a **Subtitle language**, they always come on |
+| **Smart** | Only when the audio is not in your subtitle language, or when its language is not known. If you have not chosen a **Subtitle language**, they always come on |
 | **Always** | Always, in your language if there is one |
 | **Only forced** | Only the forced ones, such as the translation of a sign or a foreign line |
 | **None** | Never |
@@ -30,7 +30,7 @@ A track you pick in the player is kept for the other episodes of the show, by la
 
 ## When the sound is off
 
-If you mute the phone during a video, the app turns subtitles on, and off again when the sound returns. **Subtitles when muted** controls this.
+If you mute the phone during a video that shows no subtitles, the app turns them on, and off again when the sound returns. **Subtitles when muted** controls this.
 
 Some subtitles cannot come on without restarting playback. The app then leaves them off, unless you turn on **Allow restarting playback**.
 

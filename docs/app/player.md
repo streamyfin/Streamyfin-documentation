@@ -75,7 +75,7 @@ When the file has chapters, small marks show them on the timeline. In **Classic*
 
 ## The next episode
 
-Near the end of an episode, **Next episode** appears and the next one starts by itself. After three episodes in a row, the app asks whether you are still watching.
+Near the end of an episode, **Next episode** appears and the next one starts by itself. After three episodes that started by themselves, the app waits at the end of the next one and asks whether you are still watching.
 
 Both are in **Settings**, then **Playback & controls**: **Auto-play next episode** and **Max auto-play episode count**.
 
