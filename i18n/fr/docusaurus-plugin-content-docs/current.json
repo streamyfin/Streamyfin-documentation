@@ -14,5 +14,9 @@
   "sidebar.app.category.Requests and add-ons": {
     "message": "Demandes et extensions",
     "description": "The label for category 'Requests and add-ons' in sidebar 'app'"
+  },
+  "sidebar.app.category.Settings and help": {
+    "message": "Réglages et aide",
+    "description": "The label for category 'Settings and help' in sidebar 'app'"
   }
 }
