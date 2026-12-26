@@ -13,7 +13,8 @@
     "write-translations": "docusaurus write-translations",
     "typecheck": "tsc",
     "test": "bun test",
-    "impact": "bun scripts/impact.ts"
+    "impact": "bun scripts/impact.ts",
+    "watch": "bun scripts/watch.ts"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",
