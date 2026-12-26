@@ -46,7 +46,7 @@ Appuyez sur le cœur, sur la page d'un film, d'une série ou d'un épisode, pour
 
 ## D'autres onglets {#more-tabs}
 
-- **Listes de suivi** a besoin de Streamystats, un service à part qu'installe la personne qui gère le serveur. L'onglet apparaît une fois son adresse réglée dans l'application.
+- **Listes de suivi** a besoin de Streamystats, un service à part qu'installe la personne qui gère le serveur. L'onglet apparaît une fois son adresse réglée dans l'application, sauf si **Masquer l'onglet des listes de suivi** est activé dans les réglages de Streamystats.
 - **Liens personnalisés** affiche les liens que le serveur ajoute au menu de la page web de Jellyfin. Activez **Afficher les liens personnalisés** dans **Paramètres**, puis **Apparence**. Sur une TV, les liens sont listés mais ne s'ouvrent pas.
 
 Sur une TV, **Réglages** est aussi un onglet.

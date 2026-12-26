@@ -19,14 +19,14 @@ Ouvrez **Paramètres**, puis **Audio et sous-titres** :
 | Mode | Sous-titres |
 | --- | --- |
 | **Par défaut** | Votre langue si elle existe, sinon ce que propose le serveur |
-| **Intelligent** | Seulement si l'audio n'est pas dans la langue de vos sous-titres |
+| **Intelligent** | Seulement si l'audio n'est pas dans la langue de vos sous-titres. Si vous n'avez pas choisi de **Langue des sous-titres**, ils s'affichent toujours |
 | **Toujours** | Toujours, dans votre langue si elle existe |
 | **Forcés seulement** | Seulement les sous-titres forcés, comme la traduction d'un panneau ou d'une réplique étrangère |
 | **Aucun** | Jamais |
 
 ## Garder un choix d'un épisode à l'autre
 
-Une piste choisie dans le lecteur est gardée pour les autres épisodes de la série, par langue. Désactiver les sous-titres est gardé aussi. C'est le rôle de **Piste audio de l'élément précédent** et de **Piste de sous-titres de l'élément précédent**. Les deux sont activés au départ. Désactivez-les si vous voulez toujours les langues de vos réglages.
+Une piste choisie dans le lecteur est gardée pour les autres épisodes de la série, par langue. Désactiver les sous-titres est gardé aussi. Pour cette série, votre choix passe avant le mode des sous-titres, même **Aucun**. C'est le rôle de **Piste audio de l'élément précédent** et de **Piste de sous-titres de l'élément précédent**. Les deux sont activés au départ. Désactivez-les si vous voulez toujours les langues de vos réglages.
 
 ## Quand le son est coupé
 
@@ -54,4 +54,4 @@ La recherche passe par votre serveur, qui doit être prêt :
 
 Des sous-titres trouvés ainsi sont enregistrés sur le serveur, pour tout le monde.
 
-Quand votre serveur n'a pas de tel fournisseur ou ne trouve rien, ou quand votre compte n'a pas le droit de chercher, l'application peut interroger OpenSubtitles elle-même. Créez une clé API gratuite sur [opensubtitles.com](https://www.opensubtitles.com/en/consumers) et saisissez-la en bas de **Audio et sous-titres**. Les sous-titres trouvés ainsi ne sont pas enregistrés sur le serveur. Sur téléphone et tablette, ils ne durent que jusqu'à la fermeture de la vidéo : la fois suivante, refaites la recherche.
+Quand votre serveur n'a pas de tel fournisseur ou ne trouve rien, ou quand votre compte n'a pas le droit de chercher, l'application peut interroger OpenSubtitles elle-même. Créez une clé API gratuite sur [opensubtitles.com](https://www.opensubtitles.com/en/consumers) et saisissez-la en bas de **Audio et sous-titres**. **Rechercher sur OpenSubtitles**, dans **Paramètres**, puis **Extensions**, doit rester activé, comme au départ. Les sous-titres trouvés ainsi ne sont pas enregistrés sur le serveur. Sur téléphone et tablette, ils ne durent que jusqu'à la fermeture de la vidéo : la fois suivante, refaites la recherche.
