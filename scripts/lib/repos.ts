@@ -6,9 +6,9 @@ export type RepoName = 'app' | 'plugin';
 /** The text of a file at a tag or branch, null when it is not there. */
 export type Reader = (ref: string, path: string) => string | null;
 
-const URLS: Record<RepoName, string> = {
-  app: 'https://github.com/streamyfin/streamyfin.git',
-  plugin: 'https://github.com/streamyfin/jellyfin-plugin-streamyfin.git',
+export const SLUGS: Record<RepoName, string> = {
+  app: 'streamyfin/streamyfin',
+  plugin: 'streamyfin/jellyfin-plugin-streamyfin',
 };
 const CACHE = join(import.meta.dir, '../../.cache/sources');
 
@@ -25,6 +25,7 @@ const cached = (ref: string) => `refs/docs/${ref}`;
 
 /** Downloads one tag or branch, without its history, into .cache/sources. */
 export function fetchRef(repo: RepoName, ref: string): void {
+  const url = `https://github.com/${SLUGS[repo]}.git`;
   mkdirSync(CACHE, {recursive: true});
   git(repo, 'init', '--quiet', '--bare');
   const {ok, err} = git(
@@ -33,12 +34,12 @@ export function fetchRef(repo: RepoName, ref: string): void {
     '--quiet',
     '--no-tags',
     '--depth=1',
-    URLS[repo],
+    url,
     `+${ref}:${cached(ref)}`,
   );
   if (!ok) {
     throw new Error(
-      `Could not download ${ref} from ${URLS[repo]}. This needs the network, and a tag or branch that exists.\n${err.trim()}`,
+      `Could not download ${ref} from ${url}. This needs the network, and a tag or branch that exists.\n${err.trim()}`,
     );
   }
 }
