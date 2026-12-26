@@ -19,7 +19,7 @@ Ouvrez **Paramètres**, puis **Audio et sous-titres** :
 | Mode | Sous-titres |
 | --- | --- |
 | **Par défaut** | Votre langue si elle existe, sinon ce que propose le serveur |
-| **Intelligent** | Seulement si l'audio n'est pas dans la langue de vos sous-titres. Si vous n'avez pas choisi de **Langue des sous-titres**, ils s'affichent toujours |
+| **Intelligent** | Seulement si l'audio n'est pas dans la langue de vos sous-titres, ou si sa langue n'est pas connue. Si vous n'avez pas choisi de **Langue des sous-titres**, ils s'affichent toujours |
 | **Toujours** | Toujours, dans votre langue si elle existe |
 | **Forcés seulement** | Seulement les sous-titres forcés, comme la traduction d'un panneau ou d'une réplique étrangère |
 | **Aucun** | Jamais |
@@ -30,7 +30,7 @@ Une piste choisie dans le lecteur est gardée pour les autres épisodes de la s�
 
 ## Quand le son est coupé
 
-Si vous coupez le son du téléphone pendant une vidéo, l'application active les sous-titres, puis les désactive au retour du son. **Activer les sous-titres en sourdine** contrôle ce comportement.
+Si vous coupez le son du téléphone pendant une vidéo sans sous-titres affichés, l'application les active, puis les désactive au retour du son. **Activer les sous-titres en sourdine** contrôle ce comportement.
 
 Certains sous-titres ne peuvent pas s'activer sans relancer la lecture. L'application les laisse alors désactivés, sauf si vous activez **Autoriser le redémarrage de la lecture**.
 
