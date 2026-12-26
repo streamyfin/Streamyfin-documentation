@@ -14,6 +14,16 @@ L'application a deux lecteurs. Ils lisent les mêmes fichiers avec le même mote
 
 Pour changer, ouvrez **Paramètres**, puis **Lecture et commandes**, et choisissez sous **Lecteur vidéo**. Si la lecture se passe mal, essayer l'autre est un bon premier geste.
 
+**Classique** a ses trois points en haut à gauche :
+
+![Le lecteur Classique, avec un seul menu en haut à gauche](/img/shots/app/player-1.webp)
+
+**Natif** a une rangée de boutons en haut à droite :
+
+![Le lecteur Natif, avec ses boutons en haut à droite](/img/shots/app/player-2.webp)
+
+Images tirées de [Tears of Steel](https://mango.blender.org/), (CC) Blender Foundation, sous licence [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
 ## Les boutons
 
 Appuyez sur la vidéo pour afficher les commandes, et encore une fois pour les masquer. Au milieu : lecture ou pause, et saut en arrière ou en avant. En bas : la barre de progression, que vous pouvez faire glisser.
@@ -22,14 +32,15 @@ Autour, les deux lecteurs ont un bouton pour l'image dans l'image, un pour rempl
 
 Les autres choix sont dans des menus :
 
-- Dans **Classique**, un seul bouton à trois points les réunit : **Qualité**, **Sous-titres**, **Échelle des sous-titres**, **Synchro des sous-titres**, **Audio** et **Vitesse**.
-- Dans **Natif**, la vitesse, l'audio et les sous-titres ont chacun leur bouton, et le bouton à trois points contient le reste.
+- Dans **Classique**, un seul bouton à trois points les réunit : **Qualité**, **Sous-titres**, **Échelle des sous-titres**, **Audio** et **Vitesse**.
+- Dans **Natif**, la vitesse, l'audio et les sous-titres ont chacun leur bouton, et le bouton à trois points contient le reste. Quand vous tenez le téléphone debout, le bouton de vitesse disparaît. Sur iPhone, **Vitesse** est alors dans le menu à trois points. Sur Android, tournez le téléphone pour le retrouver.
 
 **Natif** a aussi quelques options que **Classique** n'a pas :
 
 - **Minuteur d'arrêt** ferme le lecteur après la durée choisie.
 - **Verrouiller les contrôles** ignore les appuis jusqu'au déverrouillage.
 - **Amplification du volume**, **Amplification des dialogues** et **Audio mono**, dans le menu audio.
+- **Synchro des sous-titres** et **Synchro audio**, pour [des sous-titres ou un son qui arrivent trop tôt ou trop tard](./subtitles-and-audio.md).
 
 ## Les gestes
 
@@ -42,9 +53,9 @@ Les autres choix sont dans des menus :
 | Pincer | | Remplir l'écran, ou voir toute l'image |
 | Double appui sur un côté | | Saut en arrière ou en avant, une fois activé |
 
-Les choix sont dans **Paramètres**, puis **Lecture et commandes**, sous **Commandes gestuelles**. **Vitesse de l'appui long** règle la vitesse de l'appui long, le double de la normale au départ. **Double appui pour naviguer** est désactivé au départ. Désactiver le geste de balayage, de luminosité ou de volume n'a d'effet que dans **Classique**.
+Les choix sont dans **Paramètres**, puis **Lecture et commandes**, sous **Commandes gestuelles**. **Vitesse de l'appui long** règle la vitesse de l'appui long, le double de la normale au départ. **Pincer pour zoomer** et **Double appui pour naviguer** n'apparaissent que si **Natif** est votre lecteur, et le double appui est désactivé au départ. Désactiver le geste de balayage, de luminosité ou de volume n'a d'effet que dans **Classique**.
 
-Un saut avance de 30 secondes ou recule de 10 secondes. Pour changer ces durées, utilisez **Durée de saut en avant** et **Durée de retour en arrière** sur la même page.
+Un saut avance de 30 secondes ou recule de 10 secondes. Pour changer ces durées, utilisez **Durée de saut en avant** et **Durée de retour en arrière** sur la même page. Sur Android, les boutons de **Natif** affichent toujours 10, mais ils suivent votre choix.
 
 ## Qualité {#quality}
 
@@ -70,4 +81,6 @@ Les deux se règlent dans **Paramètres**, puis **Lecture et commandes** : **Lec
 
 ## Informations techniques {#technical-details}
 
-**Afficher les infos techniques**, à la fin du menu, montre ce qui est lu : les formats vidéo et audio, le débit, la mémoire tampon, les images perdues, et si le serveur envoie le fichier tel quel (« Direct Play ») ou le convertit (« Transcoding »), avec la raison. Joignez-les quand vous signalez un problème de lecture.
+**Afficher les infos techniques**, à la fin du menu, montre ce qui est lu : les formats vidéo et audio, le débit, la mémoire tampon et les images perdues. Joignez-les quand vous signalez un problème de lecture.
+
+Dans **Classique**, la première ligne dit si le serveur envoie le fichier tel quel (« Direct Play » ou « Direct Stream ») ou le convertit (« Transcoding »), avec la raison. **Natif** le dit sur iPhone et iPad, mais pas sur Android : passez à **Classique** pour le savoir.

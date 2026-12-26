@@ -14,6 +14,16 @@ The app has two players. They read the same files with the same engine, MPV, and
 
 To change, open **Settings**, then **Playback & controls**, and choose under **Video player**. If something goes wrong during playback, trying the other one is a good first step.
 
+**Classic** has its three dots at the top left:
+
+![The Classic player, with one menu at the top left](/img/shots/app/player-1.webp)
+
+**Native** has a row of buttons at the top right:
+
+![The Native player, with its buttons at the top right](/img/shots/app/player-2.webp)
+
+Pictures from [Tears of Steel](https://mango.blender.org/), (CC) Blender Foundation, under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
 ## Buttons
 
 Tap the video to show the controls, and tap again to hide them. In the middle: play or pause, and skip backward or forward. At the bottom: the timeline, which you can drag.
@@ -22,14 +32,15 @@ Around them, both players have buttons for picture in picture, for filling the s
 
 The other choices are in menus:
 
-- In **Classic**, one button with three dots holds them all: **Quality**, **Subtitles**, **Subtitle scale**, **Subtitle sync**, **Audio** and **Speed**.
-- In **Native**, speed, audio and subtitles have a button each, and the button with three dots holds the rest.
+- In **Classic**, one button with three dots holds them all: **Quality**, **Subtitles**, **Subtitle scale**, **Audio** and **Speed**.
+- In **Native**, speed, audio and subtitles have a button each, and the button with three dots holds the rest. When you hold the phone upright, the speed button disappears. On iPhone, **Speed** is then in the menu with three dots. On Android, turn the phone sideways to get it back.
 
 **Native** also has a few options that **Classic** does not:
 
 - **Sleep timer** closes the player after the time you choose.
 - **Lock controls** ignores touches until you unlock.
 - **Volume boost**, **Dialogue boost** and **Mono audio**, in the audio menu.
+- **Subtitle sync** and **Audio sync**, for [subtitles or sound that come too early or too late](./subtitles-and-audio.md).
 
 ## Gestures
 
@@ -42,9 +53,9 @@ The other choices are in menus:
 | Pinch | | Fill the screen, or fit the whole picture |
 | Double tap on a side | | Skip backward or forward, once turned on |
 
-The choices are in **Settings**, then **Playback & controls**, under **Gesture controls**. **Hold speed** sets how fast the long press plays, twice the normal speed at first. **Double tap to seek** is off at first. Turning off the swipe, the brightness or the volume gesture only works in **Classic**.
+The choices are in **Settings**, then **Playback & controls**, under **Gesture controls**. **Hold speed** sets how fast the long press plays, twice the normal speed at first. **Pinch to zoom** and **Double tap to seek** are listed only when **Native** is your player, and the double tap is off at first. Turning off the swipe, the brightness or the volume gesture only works in **Classic**.
 
-A skip goes 30 seconds forward or 10 seconds back. To change that, use **Forward skip length** and **Rewind length** on the same page.
+A skip goes 30 seconds forward or 10 seconds back. To change that, use **Forward skip length** and **Rewind length** on the same page. On Android, the buttons of **Native** always show 10, but they follow your choice.
 
 ## Quality
 
@@ -70,4 +81,6 @@ Both are in **Settings**, then **Playback & controls**: **Auto-play next episode
 
 ## Technical details
 
-**Show technical info**, at the end of the menu, displays what is being played: the video and audio formats, the bitrate, the buffer, the dropped frames, and whether the server sends the file as it is ("Direct Play") or converts it ("Transcoding"), with the reason. Include it when you report a playback problem.
+**Show technical info**, at the end of the menu, displays what is being played: the video and audio formats, the bitrate, the buffer and the dropped frames. Include it when you report a playback problem.
+
+In **Classic**, the first line says whether the server sends the file as it is ("Direct Play" or "Direct Stream") or converts it ("Transcoding"), with the reason. **Native** says it on iPhone and iPad, but not on Android: switch to **Classic** to find out.
