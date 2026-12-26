@@ -13,6 +13,8 @@ Vous pouvez garder des films et des épisodes sur votre téléphone ou votre tab
 
 Pour une série entière, utilisez la flèche en haut de sa page. Pour une saison, utilisez la flèche à côté du nom de la saison. Activez **Non visionné uniquement** pour laisser de côté les épisodes déjà vus. L'audio et les sous-titres suivent alors vos réglages.
 
+![La feuille qui télécharge une saison, avec sa qualité et l'interrupteur Unwatched only](/img/shots/app/downloads-1.webp)
+
 Les vidéos se téléchargent une par une, et les autres attendent leur tour. Vous pouvez utiliser d'autres applications pendant ce temps. Une notification vous dit quand un téléchargement est terminé ou a échoué. Un iPhone affiche aussi la progression sur son écran de verrouillage : **Activité en direct**, dans **Paramètres**, puis **Apparence**, règle cela.
 
 L'application n'attend pas le Wi-Fi. En données mobiles, un téléchargement compte dans votre forfait.
@@ -28,7 +30,7 @@ Les sous-titres en texte viennent avec la vidéo. Certains sous-titres sont des 
 
 Sans connexion, **Accueil** affiche un bouton **Accédez aux téléchargements**. Le reste du temps, la flèche en haut de **Accueil** ouvre la même liste.
 
-Si vous êtes connecté et lancez une vidéo que vous avez téléchargée, l'application demande si elle doit lire le fichier téléchargé ou passer par le serveur.
+Si vous êtes connecté et lancez une vidéo téléchargée depuis **Accueil** ou vos bibliothèques, l'application demande si elle doit lire le fichier téléchargé ou passer par le serveur. Depuis **Téléchargements**, elle lit toujours le fichier.
 
 L'application retient où vous vous êtes arrêté et le dit au serveur une fois la connexion revenue. Si vous avez regardé la même vidéo sur un autre appareil depuis, la position la plus récente l'emporte.
 
