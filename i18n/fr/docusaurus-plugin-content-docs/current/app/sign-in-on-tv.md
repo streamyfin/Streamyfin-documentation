@@ -36,11 +36,11 @@ Sans Streamyfin sur votre téléphone :
 
 ## Utiliser plusieurs comptes sur la TV
 
-Les comptes enregistrés s'affichent quand vous ouvrez l'application sans être connecté. Une fois connecté, ouvrez **Réglages** et choisissez **Changer d'utilisateur sur ce serveur**. Ce bouton demande au moins deux comptes enregistrés.
+Les comptes enregistrés s'affichent quand vous ouvrez l'application sans être connecté. Une fois connecté, ouvrez **Réglages** et choisissez **Changer d'utilisateur sur ce serveur**. Ce bouton marche dès qu'un autre compte du même serveur est enregistré sur la TV.
 
 ## Quand ça ne marche pas
 
-- « This code is not waiting on » suivi de votre serveur : la TV et le téléphone utilisent des serveurs différents, ou le code a expiré. Demandez un nouveau code sur la TV.
+- « This code is not waiting on » suivi de votre serveur : le code a expiré, ou votre téléphone est connecté à un autre serveur que la TV. Dans le second cas, connectez-vous d'abord au serveur de la TV sur votre téléphone. Demandez ensuite un nouveau code sur la TV.
 - « This TV is connecting to another server » : connectez-vous à ce serveur sur votre téléphone, puis scannez à nouveau.
 - « Quick Connect is turned off » : la personne qui gère le serveur peut l'activer dans le tableau de bord de Jellyfin. En attendant, connectez-vous sur la TV avec votre nom d'utilisateur et votre mot de passe.
 - « This TV runs an older version of Streamyfin » : mettez l'application à jour sur la TV.

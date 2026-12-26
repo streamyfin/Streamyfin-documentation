@@ -17,7 +17,7 @@ If you do not run the server, ask the person who does for the names and values o
 
 Do this before you connect for the first time, because even the first request has to carry the headers:
 
-1. On the first screen, type the address of your server.
+1. On the first screen, type the address of your server, starting with `https://`. Without it, the app tries `http` when `https` fails, and someone on the network could read your key.
 2. Tap **Advanced: custom headers**.
 3. Tap **Add preset** and choose Cloudflare Zero Trust or Pangolin. The header names are filled in. For another gateway, tap **Add header** and type the name yourself.
 4. Enter the values, then tap **Done**.
@@ -27,7 +27,7 @@ Do this before you connect for the first time, because even the first request ha
 
 On a TV, **Advanced: custom headers** is on the screen where you type the address.
 
-The app sends these headers with everything it asks your Jellyfin server, images and videos included, and never to another site. The values are kept in the secure storage of your device.
+The app sends these headers with everything it asks your Jellyfin server, images and videos included. No other site gets them, unless you [share them with Seerr, Streamystats or Marlin](#seerr-streamystats-and-marlin). The values are kept in the secure storage of your device.
 
 ## Change it later
 
@@ -38,7 +38,7 @@ The app sends these headers with everything it asks your Jellyfin server, images
 
 If these services are behind a gateway too, each has its own **Custom headers** choice on its page in **Settings**, **Plugins**:
 
-- **Jellyfin** sends the same headers as for your server.
+- **Jellyfin** sends the same headers as for your server. Choose it only when the service is behind the same gateway.
 - **Custom** sends headers of its own.
 - **None** sends nothing. This is the default.
 

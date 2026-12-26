@@ -16,7 +16,7 @@ Sans `https://` ni `http://`, l'application essaie `https`, puis `http`.
 
 Chez vous, vous pouvez aussi appuyer sur **Rechercher des serveurs locaux** et choisir votre serveur dans la liste. La recherche trouve les serveurs du même réseau qui répondent sur le port 8096. Si le vôtre n'y est pas, saisissez son adresse.
 
-Si votre serveur demande une page de connexion ou un en-tête en plus avant Jellyfin, lisez [Un serveur derrière une passerelle](./behind-a-gateway.md).
+Si votre serveur demande une page de connexion ou un en-tête en plus avant Jellyfin, lisez [Un serveur derrière une passerelle](./behind-a-gateway.md) avant de vous connecter, et saisissez l'adresse avec `https://`.
 
 ## Se connecter {#sign-in}
 

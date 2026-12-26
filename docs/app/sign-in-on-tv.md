@@ -36,11 +36,11 @@ Without Streamyfin on your phone:
 
 ## Use several accounts on the TV
 
-Saved accounts appear when you open the app signed out. When you are signed in, open **Settings** and choose **Switch user on this server**. This button needs at least two saved accounts.
+Saved accounts appear when you open the app signed out. When you are signed in, open **Settings** and choose **Switch user on this server**. This button works once another account of the same server is saved on the TV.
 
 ## When it does not work
 
-- "This code is not waiting on" your server: the TV and the phone use different servers, or the code has expired. Get a new code on the TV.
+- "This code is not waiting on" your server: the code has expired, or your phone is signed in to another server than the TV. In the second case, first sign in to the TV's server on your phone. Then get a new code on the TV.
 - "This TV is connecting to another server": sign in to that server on your phone, then scan again.
 - "Quick Connect is turned off": the person who runs the server can turn it on in the Jellyfin dashboard. Until then, sign in on the TV with your username and password.
 - "This TV runs an older version of Streamyfin": update the app on the TV.
