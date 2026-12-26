@@ -44,7 +44,7 @@ Use a test server rather than the one your family watches. This script builds th
 
 The first time, it only creates a file named `env.local`. Set `PLUGIN_PATH` in it to the `plugins` folder of your Jellyfin server, and `JELLYFIN_TARGET` to its version. Run the script again, then restart Jellyfin.
 
-You can also open a draft pull request: each one is built for both versions of Jellyfin, and a comment gives the links to the files.
+You can also open a draft pull request, which is built for both versions of Jellyfin. The files are at the bottom of the page of its Build run, in the Actions tab, for seven days.
 
 ## Find the right place
 
@@ -74,14 +74,14 @@ For anyone who is signed in:
 - `GET config/resolved`: the settings that apply to the caller, once those of their groups and their own are taken into account.
 - `GET config/default`: the settings of a new installation, in YAML.
 - `POST devices` and `DELETE devices/{deviceId}`: register a device for notifications, or remove it.
-- `GET my-media`: the libraries they can open, as a row.
-- `GET for-you`: recommendations from what they watched.
 - `GET integrations/health`: whether the integrations answer.
 
-For a user about their own notifications. An API key is refused here, because it is nobody's:
+For a user about themselves. An API key is refused here, because it belongs to nobody:
 
-- `GET notifications/mine` and `PUT notifications/mine`: what they chose to receive.
-- `POST notifications/mine/pause` and `DELETE notifications/mine/pause`: pause everything, or start again.
+- `GET my-media`: the libraries they can open, as a row.
+- `GET for-you`: recommendations from what they watched.
+- `GET notifications/mine` and `PUT notifications/mine`: which notifications they receive.
+- `POST notifications/mine/pause` and `DELETE notifications/mine/pause`: pause them all, or start again.
 - `POST notifications/mine/shows/{seriesId}/mute` and `DELETE notifications/mine/shows/{seriesId}/mute`: mute a series, or hear about it again.
 - `GET notifications/mine/awaited` and `POST notifications/mine/awaited`: the titles they wait for.
 - `DELETE notifications/mine/awaited/{mediaType}/{tmdbId}`: stop waiting for one.
