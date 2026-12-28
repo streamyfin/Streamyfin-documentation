@@ -1,15 +1,15 @@
 <p align="center">
-  <a href="https://streamyfin.github.io/Streamyfin-documentation/"><img src="https://raw.githubusercontent.com/streamyfin/.github/refs/heads/main/streamyfin-github-banner.png" alt="Streamyfin" width="100%"></a>
+  <a href="https://streamyfin.github.io/streamyfin-documentation/"><img src="https://raw.githubusercontent.com/streamyfin/.github/refs/heads/main/streamyfin-github-banner.png" alt="Streamyfin" width="100%"></a>
 </p>
 
 <h1 align="center">Documentation</h1>
 
 <p align="center">
-  The source of the <a href="https://streamyfin.github.io/Streamyfin-documentation/">Streamyfin documentation</a>, for people who use the app, run the plugin or contribute.
+  The source of the <a href="https://streamyfin.github.io/streamyfin-documentation/">Streamyfin documentation</a>, for people who use the app, run the plugin or contribute.
 </p>
 
 <p align="center">
-  <a href="https://streamyfin.github.io/Streamyfin-documentation/"><img alt="Read the documentation" src="https://img.shields.io/badge/Documentation-read-9334E9?style=flat-square"></a>
+  <a href="https://streamyfin.github.io/streamyfin-documentation/"><img alt="Read the documentation" src="https://img.shields.io/badge/Documentation-read-9334E9?style=flat-square"></a>
   <a href="https://discord.streamyfin.app"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
 </p>
 
@@ -49,10 +49,10 @@ The site opens in your browser and reloads as you edit.
 
 ## Contribute
 
-[Write documentation](https://streamyfin.github.io/Streamyfin-documentation/contribute/documentation) explains how to add a page, note its sources and translate it.
+[Write documentation](https://streamyfin.github.io/streamyfin-documentation/contribute/documentation) explains how to add a page, note its sources and translate it.
 
 Every merge to `main` puts the site online.
 
 ## Questions and bugs
 
-[Open an issue](https://github.com/streamyfin/Streamyfin-documentation/issues) here for the documentation. For the app, use the [Streamyfin repository](https://github.com/streamyfin/streamyfin/issues).
+[Open an issue](https://github.com/streamyfin/streamyfin-documentation/issues) here for the documentation. For the app, use the [Streamyfin repository](https://github.com/streamyfin/streamyfin/issues).
