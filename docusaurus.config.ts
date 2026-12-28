@@ -26,7 +26,7 @@ const config: Config = {
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'streamyfin', // Usually your GitHub org/user name.
-  projectName: 'Streamyfin-documentation', // Usually your repo name.
+  projectName: 'streamyfin-documentation', // Usually your repo name.
 
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
@@ -64,7 +64,7 @@ const config: Config = {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
           editUrl:
-            'https://github.com/streamyfin/Streamyfin-documentation/blob/main/',
+            'https://github.com/streamyfin/streamyfin-documentation/blob/main/',
           editLocalizedFiles: true,
         },
         blog: {
@@ -78,7 +78,7 @@ const config: Config = {
           onUntruncatedBlogPosts: 'throw',
           feedOptions: {type: ['rss', 'atom']},
           editUrl:
-            'https://github.com/streamyfin/Streamyfin-documentation/blob/main/',
+            'https://github.com/streamyfin/streamyfin-documentation/blob/main/',
         },
         theme: {
           customCss: './src/css/custom.css',
