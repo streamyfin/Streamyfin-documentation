@@ -26,6 +26,8 @@ When someone is in two groups that both set the same thing, the group with the h
 5. Choose the value, then **Suggested** or **Locked**. They mean the same as [for everyone](./app-settings.md).
 6. Choose **Save changes**.
 
+![A setting locked on 15 for the group, with what everyone gets under it](/img/shots/plugin/targeting-1.webp)
+
 A setting that is not in the list of the group follows what you chose for everyone.
 
 To free a setting for the group when it is locked for everyone, add it and leave it on **Suggested**. **Chromecast quality** only has **Locked**: give the group another value instead.

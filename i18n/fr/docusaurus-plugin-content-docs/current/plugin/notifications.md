@@ -33,7 +33,7 @@ Chacun choisit dans l'application [ce qu'il veut recevoir](../app/notifications.
 ## Les nouveaux films et épisodes
 
 - **Enabled libraries** limite les messages à certaines médiathèques. Laissez-le vide pour toutes.
-- Plusieurs épisodes d'une saison qui arrivent ensemble font un seul message.
+- Un message part une minute après l'arrivée du titre. Plusieurs épisodes d'une saison qui arrivent pendant cette minute font un seul message.
 - Un fichier remplacé par un meilleur est annoncé comme mis à jour, pas comme ajouté.
 - **Copies of a title within** évite un deuxième message quand le même film arrive dans une autre médiathèque, en 4K par exemple. La durée est d'une heure au départ.
 - **Wait for the title's id** peut retarder un message, de dix minutes au plus au départ. Cela n'arrive que si quelqu'un attend un titre, ou vient d'être prévenu de l'arrivée d'un titre, pour qu'il ne reçoive pas deux messages à son sujet. Avec `0`, rien n'attend.
@@ -50,7 +50,7 @@ Chaque appareil reçoit ses messages dans sa propre langue. Le plugin est tradui
 
 1. Sous **Wording**, choisissez la phrase dans la liste, puis **Write it differently**.
 2. Entrez le code d'une langue, comme `fr`, ou laissez vide pour toutes.
-3. Écrivez la vôtre, et gardez les marques entre accolades, comme `{0}` : le plugin y met le nom du film ou de la personne.
+3. Écrivez la vôtre dans une autre fenêtre, puis collez-la à la place de l'ancienne : dans la version 0.71, le champ perd le curseur après chaque lettre. Gardez les marques entre accolades, comme `{0}` : le plugin y met le nom du film ou de la personne.
 4. Choisissez **Save changes**.
 
 ## Quand rien n'arrive {#when-nothing-arrives}

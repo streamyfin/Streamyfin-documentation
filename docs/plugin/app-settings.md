@@ -12,6 +12,8 @@ The **Application** tab of the plugin has the settings of the app. What you choo
 3. Choose **Suggested** or **Locked**, then the value.
 4. Choose **Save changes**.
 
+![One setting on Suggested, in blue, and one on Locked, in orange](/img/shots/plugin/app-settings-1.webp)
+
 | State | What people get |
 | --- | --- |
 | **Free** | You decide nothing. Each person chooses, starting from the value of the app. |

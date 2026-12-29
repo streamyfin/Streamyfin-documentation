@@ -20,7 +20,7 @@ Il vous faut Jellyfin 10.11.9 ou plus récent, ou Jellyfin 12, et un compte admi
 6. Choisissez **Installer**, puis confirmez. Jellyfin affiche un avertissement, comme pour toute extension qui n'est pas de lui.
 7. Redémarrez Jellyfin.
 
-**Streamyfin** est maintenant dans le menu du tableau de bord, sous **Extensions**.
+**Streamyfin** est maintenant dans le menu du tableau de bord, sous **Extensions**. Si vous ne le voyez pas, attendez une minute et rechargez la page.
 
 La même adresse sert pour Jellyfin 10.11 et pour Jellyfin 12 : votre serveur prend la version faite pour lui. Vous n'avez rien à changer en passant de l'un à l'autre.
 
@@ -51,8 +51,10 @@ Pour arrêter, retirez ce dépôt. Vous gardez la version de test jusqu'à la pr
 1. Si l'onglet **Home** du plugin a une rangée d'épisodes à venir, retirez-la d'abord. Une version antérieure à la 0.71 ne peut pas enregistrer un écran d'accueil qui en a une.
 2. Si vous aviez ajouté l'adresse des versions de test, retirez-la.
 3. Dans **Extensions**, ouvrez **Streamyfin**, choisissez **Désinstaller**, puis redémarrez Jellyfin.
-4. Rouvrez **Streamyfin**, sous **Disponible**. Dans **Historique des révisions**, ouvrez la version voulue et choisissez **Installer**.
+4. Rouvrez **Streamyfin**, sous **Disponible**. Dans **Historique des révisions**, ouvrez la version voulue et choisissez **Installer**. Les versions récentes y sont deux fois, une par version de Jellyfin : prenez l'une ou l'autre, votre serveur installe la bonne.
 5. Dans le dossier `plugins` de Jellyfin, ouvrez celui de cette version, puis `meta.json`, et mettez `"autoUpdate": false`. Sans cela, Jellyfin réinstalle la version la plus récente dès son démarrage.
 6. Redémarrez Jellyfin.
 
-Pour savoir ce que vous gardez en revenant à la 0.68, lisez [les instructions du plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810), en anglais.
+Cette version reste en place jusqu'à ce que vous en installiez une autre vous-même, depuis la même page.
+
+Revenir à la 0.70 garde vos réglages et vos groupes. Pour savoir ce que vous gardez en revenant à la 0.68, lisez [les instructions du plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810), en anglais.

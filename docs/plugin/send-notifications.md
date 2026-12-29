@@ -62,7 +62,7 @@ The plugin understands the messages of Seerr and sends each one to the right per
 
 The person must sign in to Seerr with their Jellyfin account. An account that exists only in Seerr receives nothing.
 
-The types about issues are not sent by this address. For them, add a second webhook with the address `https://jellyfin.example.com/Streamyfin/v1/notifications`, and write the **JSON Payload** yourself:
+The types about issues are not sent by this address. Seerr has only one webhook, so you have to choose. To receive the issues, enter the address `https://jellyfin.example.com/Streamyfin/v1/notifications` instead, and replace the **JSON Payload** with this one. Every message then goes to the administrators, and the person who made a request is no longer told.
 
 ```json
 [

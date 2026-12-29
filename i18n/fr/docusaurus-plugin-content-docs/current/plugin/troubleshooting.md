@@ -60,7 +60,9 @@ Commencez par [les raisons habituelles](./notifications.md#when-nothing-arrives)
 
 | Dans le journal | Ce que cela veut dire |
 | --- | --- |
-| `Nobody is to be told about` | L'événement est désactivé, aucune des personnes concernées n'a ouvert l'application sur un téléphone ou une tablette, ou elles l'ont désactivé. |
+| `currently disabled`, ou `are off` | L'événement est désactivé dans le plugin. Quand **Item added** l'est, le journal ne dit rien. |
+| `currently not enabled for notifications` | Le nouveau titre est dans une médiathèque que vous n'avez pas choisie. |
+| `Nobody is to be told about` | Aucune des personnes concernées n'a ouvert l'application sur un téléphone ou une tablette, ou elles ont désactivé cet événement. |
 | `Sending 1 notification(s) to 1 device(s)` | Le message a quitté votre serveur. S'il n'y a pas d'erreur après, regardez les réglages du téléphone. |
 | `Expo refused the request` | Le service qui livre les messages ne l'a pas pris. La fin de la ligne dit pourquoi. |
 

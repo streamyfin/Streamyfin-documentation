@@ -20,7 +20,7 @@ You need Jellyfin 10.11.9 or later, or Jellyfin 12, and an administrator account
 6. Choose **Install**, and confirm. Jellyfin warns you, as it does for every plugin that is not its own.
 7. Restart Jellyfin.
 
-**Streamyfin** is now in the menu of the dashboard, under **Plugins**.
+**Streamyfin** is now in the menu of the dashboard, under **Plugins**. If you do not see it, wait a minute and reload the page.
 
 The same address works for Jellyfin 10.11 and for Jellyfin 12: your server takes the version made for it. You have nothing to change when you move from one to the other.
 
@@ -51,8 +51,10 @@ To stop, remove that repository. You keep the test version until the next real o
 1. If **Home** in the plugin has a row of upcoming episodes, remove it first. A version older than 0.71 cannot save a home screen that has one.
 2. If you added the address of the test versions, remove it.
 3. In **Plugins**, open **Streamyfin**, choose **Uninstall**, and restart Jellyfin.
-4. Open **Streamyfin** again, under **Available**. In **Revision History**, open the version you want and choose **Install**.
+4. Open **Streamyfin** again, under **Available**. In **Revision History**, open the version you want and choose **Install**. Recent versions are there twice, once for each version of Jellyfin: take either one, your server installs the right one.
 5. In the `plugins` folder of Jellyfin, open the one of that version, then `meta.json`, and set `"autoUpdate": false`. Without this, Jellyfin installs the newest version again as soon as it starts.
 6. Restart Jellyfin.
 
-To know what you keep when you go back to 0.68, read [the instructions of the plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810).
+This version stays until you install another one yourself, from the same page.
+
+Going back to 0.70 keeps your settings and your groups. To know what you keep when you go back to 0.68, read [the instructions of the plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810).

@@ -33,7 +33,7 @@ Each person chooses in the app [what they want to receive](../app/notifications.
 ## New movies and episodes
 
 - **Enabled libraries** limits the messages to some libraries. Leave it empty for all of them.
-- Several episodes of a season that arrive together make one message.
+- A message leaves one minute after the title arrives. Several episodes of a season that arrive within that minute make one message.
 - A file replaced by a better one is announced as updated, not as added.
 - **Copies of a title within** avoids a second message when the same movie arrives in another library, in 4K for example. It is one hour at first.
 - **Wait for the title's id** can delay a message, by ten minutes at most at first. It only happens when someone is waiting for a title, or was told about one recently, so that they do not receive two messages about it. With `0`, nothing waits.
@@ -50,7 +50,7 @@ Each device receives its messages in its own language. The plugin is translated 
 
 1. Under **Wording**, choose the sentence in the list, then **Write it differently**.
 2. Enter the code of a language, such as `fr`, or leave it empty for all of them.
-3. Write yours, and keep the marks in braces, such as `{0}`: the plugin puts the name of the movie or the person there.
+3. Write yours in another window, then paste it over the old one: in version 0.71, the field loses the cursor after each letter. Keep the marks in braces, such as `{0}`: the plugin puts the name of the movie or the person there.
 4. Choose **Save changes**.
 
 ## When nothing arrives

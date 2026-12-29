@@ -14,6 +14,8 @@ Your rows replace those of the app. If you still want **Continue watching** and 
 3. Change what you want. **How the app draws it** shows the result.
 4. Choose **Save changes**. Nothing reaches the app before that.
 
+![The rows of the Libraries first example, with How the app draws it on the right](/img/shots/plugin/home-screen-1.webp)
+
 | Example | Its rows |
 | --- | --- |
 | **Watching, then new** | What people have started, the next episodes, the latest movies, the latest episodes |

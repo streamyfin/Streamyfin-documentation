@@ -26,6 +26,8 @@ Quand quelqu'un est dans deux groupes qui règlent la même chose, le groupe don
 5. Choisissez la valeur, puis **Suggested** ou **Locked**. Ils ont le même sens que [pour tout le monde](./app-settings.md).
 6. Choisissez **Save changes**.
 
+![Un réglage verrouillé sur 15 pour le groupe, avec en dessous ce que tout le monde reçoit](/img/shots/plugin/targeting-1.webp)
+
 Un réglage absent de la liste du groupe suit ce que vous avez choisi pour tout le monde.
 
 Pour libérer dans un groupe un réglage verrouillé pour tous, ajoutez-le et laissez-le sur **Suggested**. **Chromecast quality** n'a que **Locked** : donnez plutôt une autre valeur au groupe.

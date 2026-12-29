@@ -14,6 +14,8 @@ Vos rangées remplacent celles de l'application. Si vous voulez garder **Continu
 3. Changez ce que vous voulez. **How the app draws it** montre le résultat.
 4. Choisissez **Save changes**. Rien n'arrive dans l'application avant.
 
+![Les rangées de l'exemple Libraries first, avec How the app draws it à droite](/img/shots/plugin/home-screen-1.webp)
+
 | Exemple | Ses rangées |
 | --- | --- |
 | **Watching, then new** | Ce que les gens ont commencé, les prochains épisodes, les derniers films, les derniers épisodes |

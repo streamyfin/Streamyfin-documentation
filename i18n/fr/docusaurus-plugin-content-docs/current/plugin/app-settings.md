@@ -12,6 +12,8 @@ L'onglet **Application** du plugin contient les réglages de l'application. Ce q
 3. Choisissez **Suggested** (proposé) ou **Locked** (verrouillé), puis la valeur.
 4. Choisissez **Save changes**.
 
+![Un réglage sur Suggested, en bleu, et un autre sur Locked, en orange](/img/shots/plugin/app-settings-1.webp)
+
 | État | Ce que les gens reçoivent |
 | --- | --- |
 | **Free** | Vous ne décidez rien. Chacun choisit, en partant de la valeur de l'application. |
