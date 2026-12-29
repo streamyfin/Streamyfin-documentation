@@ -2,3 +2,6 @@
 Max # A quality of the player, written in components/BitrateSelector.tsx and not in the catalogue
 Native # Short for "Native (recommended)", one of the two players
 Natif # The same in French
+Chromecast # Choice of the play button, written in components/PlayButton.tsx and not in the catalogue
+Device # The other choice of the same menu
+Enable H265 for Chromecast # Written in components/settings/ChromecastSettings.tsx and not in the catalogue

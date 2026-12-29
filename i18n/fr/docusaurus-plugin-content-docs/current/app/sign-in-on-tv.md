@@ -34,7 +34,7 @@ Sans Streamyfin sur votre téléphone :
 - Saisissez les six chiffres dans la page Quick Connect de n'importe quelle application ou page web Jellyfin où vous êtes connecté.
 - Si l'adresse de votre serveur commence par `https://`, vous pouvez aussi scanner le QR code avec l'appareil photo du téléphone. Il ouvre la page Quick Connect de votre serveur, avec le code déjà rempli.
 
-## Utiliser plusieurs comptes sur la TV
+## Utiliser plusieurs comptes sur la TV {#use-several-accounts-on-the-tv}
 
 Les comptes enregistrés s'affichent quand vous ouvrez l'application sans être connecté. Une fois connecté, ouvrez **Réglages** et choisissez **Changer d'utilisateur sur ce serveur**. Ce bouton marche dès qu'un autre compte du même serveur est enregistré sur la TV.
 
