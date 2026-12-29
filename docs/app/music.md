@@ -5,7 +5,7 @@ description: Play the music of your Jellyfin server on your phone or tablet, man
 
 If your server has a music library, open it from **Library**. Music is in the apps for phones and tablets, not in the TV apps.
 
-The library has four tabs: **Suggestions**, **Albums**, **Artists** and **Playlists**. To find a song, an album or an artist by name, use **Search**.
+The library has four tabs: **Suggestions**, **Albums**, **Artists** and **Playlists**. To find a song, an album or an artist by name, use **Search**. A song you find there opens its album.
 
 ## Listen
 
@@ -28,7 +28,7 @@ In the player, open the queue next to **Now playing**:
 - Press and hold a song, then drag it to move it.
 - Tap the cross to remove it.
 
-To add a song, press and hold it anywhere in the app, or tap its three dots. **Play next** puts it right after the current song, **Add to queue** puts it at the end.
+To add a song, press and hold it in **Suggestions**, an album, a playlist or the page of an artist, or tap its three dots. **Play next** puts it right after the current song, **Add to queue** puts it at the end.
 
 The app remembers the queue when you close it.
 

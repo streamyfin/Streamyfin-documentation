@@ -216,8 +216,10 @@ app/music:
     - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/album/[albumId].tsx
     - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/artist/[artistId].tsx
     - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/playlist/[playlistId].tsx
+    - app/(auth)/(tabs)/(search)/index.tsx
     - app/(auth)/now-playing.tsx
     - app/(auth)/(tabs)/(home)/settings/music/page.tsx
+    - components/common/TouchableItemRouter.tsx
     - components/library/TVLibraries.tsx
     - components/music/MiniPlayerBar.tsx
     - components/music/MusicTrackItem.tsx
