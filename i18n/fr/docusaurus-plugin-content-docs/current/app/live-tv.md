@@ -5,6 +5,14 @@ description: Regarder les chaînes de TV de votre serveur Jellyfin, lire le guid
 
 Si votre serveur a la TV en direct, ouvrez-la depuis **Bibliothèque**, comme les autres bibliothèques. Les chaînes viennent de votre serveur : Streamyfin n'en fournit aucune. Si vous ne voyez pas la TV en direct, la personne qui gère le serveur ne l'a pas installée, ou votre compte n'y a pas accès.
 
+:::warning[Beaucoup de chaînes ne se lisent pas pour l'instant]
+
+La vidéo charge sans fin, ou s'arrête sur une erreur, même si la chaîne marche dans d'autres applications Jellyfin. C'est [un problème connu](https://github.com/streamyfin/streamyfin/issues/2794), et la prochaine version de l'application le corrige.
+
+En attendant, ouvrez la page d'un programme et choisissez une qualité plus basse avant de le lancer. Quand votre serveur convertit la chaîne, elle peut se lire.
+
+:::
+
 ## Sur un téléphone ou une tablette
 
 Le premier onglet montre ce qui passe **En ce moment**, puis les prochaines émissions, les films, le sport, les programmes pour enfants et les informations. Appuyez sur un programme pour ouvrir sa page, puis lancez-le.
