@@ -22,7 +22,7 @@ The code works for ten minutes. After that, choose **Get a new code**.
 
 With Streamyfin on your phone:
 
-1. On **Home**, open the settings with the gear, then tap **Pair with phone**.
+1. Open the **More** tab, then **Settings**, tap your name at the top, then **Pair with TV**.
 2. Scan the QR code. If you would rather not use the camera, tap **Enter code manually** and type the six digits.
 3. Check the account name: the TV signs in with that account, the one your phone uses.
 4. Tap **Authorize**.
@@ -36,7 +36,7 @@ Without Streamyfin on your phone:
 
 ## Use several accounts on the TV
 
-Saved accounts appear when you open the app signed out. When you are signed in, open **Settings** and choose **Switch user on this server**. This button works once another account of the same server is saved on the TV.
+Saved accounts appear when you open the app signed out. When you are signed in, open **Settings**, choose **Account**, the first line, then **Switch user**. This line works once another account of the same server is saved on the TV.
 
 ## When it does not work
 

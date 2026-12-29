@@ -17,7 +17,7 @@ If you do not run the server, ask the person who does for the names and values o
 
 Do this before you connect for the first time, because even the first request has to carry the headers:
 
-1. On the first screen, type the address of your server, starting with `https://`. Without it, the app tries `http` when `https` fails, and someone on the network could read your key.
+1. On the first screen, type the address of your server, starting with `https://`. Without it, the app tries `http` when `https` does not answer, and someone on the network could read your key.
 2. Tap **Advanced: custom headers**.
 3. Tap **Add preset** and choose Cloudflare Zero Trust or Pangolin. The header names are filled in. For another gateway, tap **Add header** and type the name yourself.
 4. Enter the values, then tap **Done**.
@@ -31,22 +31,21 @@ The app sends these headers with everything it asks your Jellyfin server, images
 
 ## Change it later
 
-- Signed in: open **Settings**, then **Network**. The headers are under **Custom headers**. On a TV, they are in **Settings**, under **Custom headers**.
+- Signed in: open **Settings**, then **Network**. The headers are under **Custom headers**, on a phone as on a TV.
 - Signed out, for example because the key has changed: on the first screen, swipe your server to the left under **Previous servers** and tap the key.
 
 ## Seerr, Streamystats and Marlin
 
-If these services are behind a gateway too, each has its own **Custom headers** choice on its page in **Settings**, **Plugins**:
+If these services are behind a gateway too, each has its own **Custom headers** choice in **Settings**, then **Integrations**, on a phone as on a TV:
 
 - **Jellyfin** sends the same headers as for your server. Choose it only when the service is behind the same gateway.
 - **Custom** sends headers of its own.
 - **None** sends nothing. This is the default.
 
-On a TV, all of them are in **Settings**, under **Custom headers**.
-
 ## What does not work
 
 - A gateway that only offers a login page. The app never shows that page.
+- **Log in with SSO / Passkey**. It opens your server in the browser, which does not send your headers. If the gateway has no login page to let the browser through, use your password, or [approve a Quick Connect code](./connect.md#with-quick-connect) on a device that is already signed in.
 - The `Authorization` header. The app uses it to talk to Jellyfin, so it ignores yours. Pick another header name on your proxy.
 - Chromecast. It fetches the video from your server by itself, without your headers, so the gateway stops it.
 
