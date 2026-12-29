@@ -9,7 +9,7 @@ Streamyfin has no accounts and no server of its own. It talks to your Jellyfin s
 
 Your server receives your username and your password when you sign in, the name of your device, the version of the app, what you play and where you stop. The person who runs the server can see what you play.
 
-When you log out, the app also asks your server to end the session, so its key stops working. It keeps the session only for an account saved with **No protection** or with a **PIN code**, to sign you in again with it.
+When you log out, the app also asks your server to end the session, so its key stops working. If your server does not answer at that moment, the key stays valid there. The app keeps the session only for an account saved with **No protection** or with a **PIN code**, to sign you in again with it.
 
 ## The services you add
 

@@ -61,4 +61,4 @@ No app reads **Episodes to keep**, **Download over** and **Delete any watched do
 
 ## When two administrators change something
 
-If someone else saved while your page was open, your save is refused and nothing is lost. The page shows what the other person changed and keeps your own changes. Choose **Save changes** again to store both.
+If someone else saved while your page was open, your save is refused. The page shows what the other person changed and keeps your own changes. Choose **Save changes** again to store both. If you both changed the same setting, yours replaces theirs.

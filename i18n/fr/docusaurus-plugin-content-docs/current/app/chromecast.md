@@ -32,7 +32,7 @@ La TV prend 100 morceaux à la fois. Si la file est plus longue, ouvrez l'applic
 ## À quoi s'attendre {#what-to-expect}
 
 - L'endroit où vous vous arrêtez est enregistré, comme sur votre téléphone. Vous retrouvez la vidéo dans **Continuer à regarder** sur tous vos appareils.
-- L'épisode suivant démarre tout seul si [**Lecture automatique de l'épisode suivant**](./settings.md#autoPlayNextEpisode) est activé.
+- L'épisode suivant démarre tout seul si [**Lecture automatique de l'épisode suivant**](./settings.md#autoPlayNextEpisode) est activé. La TV ne peut pas demander **Êtes-vous toujours là ?**, alors elle s'arrête là où [l'application l'aurait demandé](./settings.md#stillWatchingPreset) : lancez vous-même l'épisode suivant.
 - La qualité est sur **Auto** : elle suit le débit que votre téléphone mesure avec votre serveur. Sur une clé Chromecast, elle ne dépasse pas 7 Mb/s, car la clé se fige sur les vidéos plus lourdes. Pour la choisir vous-même, pour toutes les Chromecast ou pour une seule, ouvrez **Réglages**, **Qualité**, puis [**Qualité de lecture à distance**](./settings.md#remotePlaybackQuality). La qualité choisie sur la page d'un film ne vaut que pour votre téléphone.
 - Streamyfin demande à la Chromecast ce qu'elle sait lire. Votre serveur convertit le reste, et un fichier MKV est toujours converti ou remis dans un autre format. Le son est en stéréo, sauf le Dolby Digital quand votre appareil l'accepte.
 - Une vidéo téléchargée est lue sur votre téléphone. Pour la caster, ouvrez sa page en étant connecté à votre serveur.

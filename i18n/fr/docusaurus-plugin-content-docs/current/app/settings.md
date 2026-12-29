@@ -10,7 +10,7 @@ Ici, chaque entrée se termine par trois choses : la valeur à l'installation, l
 
 La clé sert aux administrateurs. Avec le [plugin Streamyfin](../plugin/app-settings.md), la personne qui gère le serveur peut choisir la valeur d'un réglage pour tout le monde, ou le verrouiller. Une ligne verrouillée indique **Désactivé par l'administrateur**.
 
-Pour retrouver les valeurs d'origine, utilisez **Reset the settings on this page**, en bas d'une page, ou **Reset all settings**, en bas des **Réglages** : ces deux boutons ne sont pas encore traduits. Le second demande confirmation, car il efface aussi les adresses et les clés de Seerr, Streamystats, Marlin et OpenSubtitles. Ce que votre administrateur a verrouillé, vos comptes et vos téléchargements ne changent pas.
+Pour retrouver les valeurs d'origine, ou celles que propose votre administrateur, utilisez **Reset the settings on this page**, en bas d'une page, ou **Reset all settings**, en bas des **Réglages** : ces deux boutons ne sont pas encore traduits. Le second demande confirmation, car il efface aussi les adresses et les clés de Seerr, Streamystats, Marlin et OpenSubtitles. Ce que votre administrateur a verrouillé, vos comptes et vos téléchargements ne changent pas.
 
 ## Lecture
 
