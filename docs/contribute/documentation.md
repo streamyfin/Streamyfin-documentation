@@ -79,6 +79,8 @@ It needs the [GitHub CLI](https://cli.github.com/), signed in. The links are onl
 
 Pages about the app and the plugin exist in English and in French. The French page has the same path under `i18n/fr/docusaurus-plugin-content-docs/current/`, and it changes in the same pull request as the English one. `bun test` checks that it is there, with the same links, images and code blocks.
 
+In French, type a normal space before `:`, `;`, `!` and `?`, and inside « ». The site keeps the two together at the end of a line.
+
 The home page, the menus and the footer are translated in the JSON files of `i18n/fr/`. After changing one of those texts, add the new entries, then translate them:
 
 ```bash

@@ -1,7 +1,5 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 
-// Docusaurus refuses an empty category, so the last one of the app menu
-// (Settings and help) comes with its first page.
 const sidebars: SidebarsConfig = {
   app: [
     {
@@ -35,6 +33,11 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Requests and add-ons',
       items: ['app/seerr', 'app/integrations'],
+    },
+    {
+      type: 'category',
+      label: 'Settings and help',
+      items: ['app/settings'],
     },
   ],
   plugin: ['plugin/index'],

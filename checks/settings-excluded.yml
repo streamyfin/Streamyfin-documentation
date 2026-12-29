@@ -1,0 +1,11 @@
+# Settings of the app that docs/app/settings.md leaves out, with the reason.
+# A setting that a screen of the app shows is never left out.
+home: The home screen an administrator builds with the plugin. No screen of the app sets it.
+deviceProfile: Nothing in the app reads it.
+mediaListCollectionIds: Nothing in the app reads it.
+downloadQuality: Nothing in the app reads it. The quality is chosen for each download.
+showHomeTitles: Nothing in the app reads it.
+usePopularPlugin: Nothing in the app reads it.
+autoPlayEpisodeCount: A counter the app keeps, compared with maxAutoPlayEpisodeCount.
+playbackSpeedPerMedia: The app reads it, but the speed menus always write defaultPlaybackSpeed.
+playbackSpeedPerShow: Same.
