@@ -32,7 +32,7 @@ There is no password to type, but you need another device that is already signed
 2. On the other device, approve the code. In Streamyfin, open the **More** tab, then **Settings**, tap your name at the top, then **Authorize Quick Connect**, and enter it. In the Jellyfin web page, open your user menu, then Quick Connect.
 3. The app signs in by itself, with the account that approved the code.
 
-An administrator who approves a code in Streamyfin can sign in someone else: **User**, above the code, sets whose account it is.
+An administrator who approves a code in Streamyfin can sign in someone else: **User**, above the code, sets whose account it is. The code then does not go by itself: tap **Authorize**.
 
 Quick Connect is a setting of the server. If it is turned off, ask the person who runs the server to turn it on.
 
@@ -80,10 +80,12 @@ The TV apps do not have this setting.
 If you run the server, you can spare people from typing its address. Send them a link like this one, with your own address after `server=`:
 
 ```text
-streamyfin://login?server=jellyfin.example.com
+streamyfin://login?server=https://jellyfin.example.com
 ```
 
 On a device where the app is installed, the link opens it, connects to your server and leaves only the sign-in. It changes nothing for someone who is already signed in.
+
+If your address starts with `https://`, keep it in the link. Without it, the app falls back to `http://`, which is not encrypted, when `https://` fails.
 
 ## When it does not connect
 

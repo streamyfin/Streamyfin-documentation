@@ -16,7 +16,7 @@ La personne qui gère le serveur décide de ce qu'il peut annoncer. L'applicatio
 
 Ouvrez l'onglet **Plus**, puis **Réglages**, puis **Notifications**. Vos choix sont enregistrés aussitôt et suivent votre compte sur tous vos appareils.
 
-- **Nouveaux films et épisodes** annonce ce qui arrive sur le serveur. En dessous, chaque bibliothèque a son interrupteur.
+- **Nouveaux films et épisodes** annonce ce qui arrive sur le serveur. En dessous, chaque bibliothèque que le serveur annonce et que vous pouvez ouvrir a son interrupteur.
 - **Vos séries favorites** et **Séries commencées** annoncent les nouveaux épisodes de ces séries. Un seul épisode entamé suffit pour qu'une série compte comme commencée.
 - **Vos demandes** vous prévient quand une demande faite dans [Seerr](./seerr.md) est approuvée, refusée ou disponible.
 - **Un titre que vous attendez arrive** concerne les titres que vous avez choisis sur [leur page Seerr](./seerr.md#know-when-a-title-arrives). Leur liste est plus bas dans **Notifications**, où **Ne plus attendre** en retire un.

@@ -19,13 +19,13 @@ L'écran d'accueil affiche, de haut en bas :
 
 Tirez l'écran vers le bas pour l'actualiser. La personne qui gère le serveur peut remplacer ces rangées par d'autres, avec [le plugin Streamyfin](../plugin/index.md).
 
-En haut de l'écran, la flèche ouvre [vos téléchargements](./downloads.md). De l'autre côté, un bouton [lit sur un autre appareil](./chromecast.md), et le bouton **SyncPlay** crée ou rejoint un groupe qui [regarde en même temps](./syncplay.md). La personne qui gère le serveur décide quels comptes peuvent utiliser SyncPlay.
+Sur un téléphone ou une tablette, la flèche en haut de l'écran ouvre [vos téléchargements](./downloads.md). De l'autre côté, un bouton [lit sur un autre appareil](./chromecast.md), et le bouton **SyncPlay** crée ou rejoint un groupe qui [regarde en même temps](./syncplay.md). La personne qui gère le serveur décide quels comptes peuvent utiliser SyncPlay.
 
 ### Changer ce qu'il affiche {#change-what-it-shows}
 
-Ouvrez l'onglet **Plus**, puis **Réglages**, puis **Accueil** :
+Sur un téléphone ou une tablette, ouvrez l'onglet **Plus**, puis **Réglages**, puis **Accueil**. Sur une TV, ouvrez **Réglages**, puis **Accueil**.
 
-- **Carrousel principal** affiche ou masque le grand carrousel. Les deux lignes en dessous en retirent certaines rangées, ou bien les films ou les séries.
+- **Carrousel principal** affiche ou masque le grand carrousel. Sur un téléphone ou une tablette, les deux lignes en dessous en retirent certaines rangées, ou bien les films ou les séries.
 - **Fusionner « Continuer à regarder » et « À suivre »** réunit les deux rangées en une seule.
 - **Épisodes à venir sur l'accueil** ajoute une rangée avec les épisodes sur le point d'être diffusés. Elle est désactivée au départ.
 
@@ -43,7 +43,7 @@ Les boutons au-dessus des affiches trient et filtrent la bibliothèque :
 
 - Le premier indique l'ordre de la liste. Appuyez dessus pour en choisir un autre. Appuyez encore sur le même ordre pour l'inverser.
 - **Genres**, **Années**, **Étiquettes** et **Classifications parentales** acceptent plusieurs choix à la fois.
-- **Langues audio** et **Langues des sous-titres** n'apparaissent qu'avec Jellyfin 12.
+- **Langues audio** et **Langues des sous-titres** n'apparaissent qu'avec Jellyfin 12 ou plus récent.
 - **Filtrer par** garde par exemple ce que vous n'avez pas vu, ou vos favoris.
 
 La croix qui apparaît à côté retire les filtres.
@@ -58,7 +58,7 @@ Dans une bibliothèque de séries, **À venir** liste les épisodes sur le point
 
 ### Collections et playlists {#collections-and-playlists}
 
-Avec Jellyfin 12, une bibliothèque qui a des collections ou des playlists les montre dans des onglets au-dessus des affiches.
+Avec Jellyfin 12 ou plus récent, une bibliothèque qui a des collections ou des playlists les montre dans des onglets au-dessus des affiches.
 
 ### Un onglet pour une bibliothèque {#a-tab-for-one-library}
 

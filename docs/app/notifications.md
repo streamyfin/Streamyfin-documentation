@@ -16,7 +16,7 @@ The person who runs the server decides what it can announce. The app only shows 
 
 Open the **More** tab, then **Settings**, then **Notifications**. Your choices are saved at once and follow your account on all your devices.
 
-- **New movies and episodes** tells you what arrives on the server. Under it, each library has its own switch.
+- **New movies and episodes** tells you what arrives on the server. Under it, each library that the server announces and that you can open has its own switch.
 - **Your favorite shows** and **Shows you started** tell you about new episodes of these shows. One episode that you have begun is enough for a show to count as started.
 - **Your requests** tells you when a request you made in [Seerr](./seerr.md) is approved, declined or available.
 - **A title you're waiting for arrives** is for the titles you chose on [their Seerr page](./seerr.md#know-when-a-title-arrives). They are listed further down in **Notifications**, where **Stop waiting** removes one.

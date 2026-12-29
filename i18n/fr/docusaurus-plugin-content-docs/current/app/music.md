@@ -42,7 +42,7 @@ Dans le lecteur, touchez la lune et choisissez une durée, de 5 à 90 minutes, o
 Dans le lecteur, touchez le bouton de liste pour ouvrir la file d'attente. Elle montre le morceau en cours et ceux qui suivent :
 
 - Appuyez sur un morceau pour y passer.
-- Maintenez les trois lignes d'un morceau, puis faites-le glisser pour le déplacer.
+- Maintenez les traits au bout d'un morceau, puis faites-le glisser pour le déplacer.
 - Touchez la croix pour le retirer.
 
 Pour ajouter un morceau, appuyez longuement dessus dans une liste, ou touchez ses trois points. **Lire ensuite** le place juste après le morceau en cours, **Ajouter à la file d'attente** le place à la fin.

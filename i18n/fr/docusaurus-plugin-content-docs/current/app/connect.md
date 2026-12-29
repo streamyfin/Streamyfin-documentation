@@ -32,7 +32,7 @@ Avec Connexion rapide (Quick Connect), il n'y a pas de mot de passe à saisir, m
 2. Sur l'autre appareil, approuvez le code. Dans Streamyfin, ouvrez l'onglet **Plus**, puis **Réglages**, appuyez sur votre nom en haut, puis sur **Autoriser une connexion rapide**, et saisissez-le. Sur la page web de Jellyfin, ouvrez votre menu utilisateur, puis Quick Connect.
 3. L'application se connecte toute seule, avec le compte qui a approuvé le code.
 
-Un administrateur qui approuve un code dans Streamyfin peut connecter quelqu'un d'autre : **Utilisateur**, au-dessus du code, indique de quel compte il s'agit.
+Un administrateur qui approuve un code dans Streamyfin peut connecter quelqu'un d'autre : **Utilisateur**, au-dessus du code, indique de quel compte il s'agit. Le code ne part alors pas tout seul : appuyez sur **Autoriser**.
 
 Connexion rapide est un réglage du serveur. Si elle est désactivée, demandez à la personne qui gère le serveur de l'activer.
 
@@ -80,10 +80,12 @@ Les applications pour TV n'ont pas ce réglage.
 Si vous gérez le serveur, vous pouvez éviter aux autres de saisir son adresse. Envoyez-leur un lien comme celui-ci, avec votre adresse après `server=` :
 
 ```text
-streamyfin://login?server=jellyfin.example.com
+streamyfin://login?server=https://jellyfin.example.com
 ```
 
 Sur un appareil où l'application est installée, le lien l'ouvre, la connecte à votre serveur, et il ne reste qu'à s'identifier. Il ne change rien pour quelqu'un qui est déjà connecté.
+
+Si votre adresse commence par `https://`, gardez-le dans le lien. Sans lui, l'application se rabat sur `http://`, qui n'est pas chiffré, quand `https://` échoue.
 
 ## Quand la connexion échoue {#when-it-does-not-connect}
 
