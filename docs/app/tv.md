@@ -52,7 +52,7 @@ The list is updated when you open **Home** in Streamyfin.
 ## Share the TV
 
 - **Switch user on this server**, in **Settings**, changes account without signing in again. It works once [another account is saved](./sign-in-on-tv.md#use-several-accounts-on-the-tv) on the TV. If that account is protected, the app asks for its PIN or password.
-- **Inactivity timeout**, under **Security**, signs you out when nobody has used the remote for the time you choose. A video that is playing does not count as inactivity. It is off at first.
+- **Inactivity timeout**, under **Security**, signs you out when nobody has used the remote for the time you choose. It is off at first. With **Native player (experimental)** on, the time also runs while a video plays, so choose **4 hours** to finish a movie. With that player off, a video that is playing does not count.
 
 ## What the TV apps do not have
 

@@ -52,7 +52,7 @@ La liste se met à jour quand vous ouvrez **Accueil** dans Streamyfin.
 ## Partager la TV
 
 - **Changer d'utilisateur sur ce serveur**, dans **Réglages**, change de compte sans se reconnecter. Il marche dès qu'[un autre compte est enregistré](./sign-in-on-tv.md#use-several-accounts-on-the-tv) sur la TV. Si ce compte est protégé, l'application demande son code PIN ou son mot de passe.
-- **Délai d'inactivité**, sous **Sécurité**, vous déconnecte quand personne n'a touché à la télécommande pendant la durée choisie. Une vidéo en cours ne compte pas comme de l'inactivité. Il est désactivé au départ.
+- **Délai d'inactivité**, sous **Sécurité**, vous déconnecte quand personne n'a touché à la télécommande pendant la durée choisie. Il est désactivé au départ. Avec **Lecteur natif (expérimental)**, le temps court aussi pendant une vidéo : choisissez **4 heures** pour finir un film. Sans ce lecteur, une vidéo en cours ne compte pas.
 
 ## Ce que les applications pour TV n'ont pas
 
