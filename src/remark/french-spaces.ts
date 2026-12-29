@@ -14,6 +14,7 @@ function fix(node: Node): void {
 
 export default function frenchSpaces() {
   return (tree: Node, file: {path?: string}): void => {
-    if (file.path?.includes('/i18n/fr/')) fix(tree);
+    // Windows gives the path with backslashes.
+    if (file.path && /[\\/]i18n[\\/]fr[\\/]/.test(file.path)) fix(tree);
   };
 }
