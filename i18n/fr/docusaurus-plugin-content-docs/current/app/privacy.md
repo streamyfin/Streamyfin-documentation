@@ -28,8 +28,9 @@ Quand l'application plante ou rencontre une erreur, elle envoie un rapport à se
 - l'erreur, et les derniers messages techniques de l'application
 - le modèle de votre appareil, la version de son système et celle de l'application
 - parfois, l'identifiant que votre serveur donne à une vidéo
+- si vous venez d'ouvrir une notification, son titre, où certains serveurs mettent le nom du film ou de la série
 
-L'application retire l'adresse de votre serveur, les clés d'accès et les noms des fichiers vidéo, audio et image. Elle n'enregistre ni votre écran ni ce que vous touchez.
+L'application retire l'adresse de votre serveur, les clés d'accès et les noms des fichiers vidéo, audio et image. Elle n'enregistre ni votre écran ni les boutons que vous touchez.
 
 Sentry reçoit aussi un signal quand vous utilisez l'application, qui dit si elle a planté. Il sert aux développeurs à savoir combien d'utilisations se passent bien.
 
@@ -47,7 +48,7 @@ Sur un téléphone ou une tablette, si vous acceptez les notifications, l'applic
 
 Si votre serveur a [le plugin Streamyfin](../plugin/index.md), ses notifications passent par Expo, puis par Apple ou Google. Leur texte peut contenir le titre d'un film ou le nom d'un compte.
 
-Pour arrêter, refusez les notifications de Streamyfin dans les réglages de votre téléphone. Quand vous vous déconnectez, l'application demande aussi à votre serveur d'oublier l'adresse.
+Pour arrêter, refusez les notifications de Streamyfin dans les réglages de votre téléphone. Si vous les aviez acceptées avant, cela ne fait que les masquer : votre serveur garde l'adresse et peut encore envoyer leur texte à Expo. Pour faire retirer aussi l'adresse, fermez complètement l'application, rouvrez-la et déconnectez-vous. L'application demande alors à votre serveur de l'oublier, ce qui ne marche que si le serveur répond à ce moment-là. Vous pouvez vous reconnecter ensuite.
 
 ### OpenSubtitles
 

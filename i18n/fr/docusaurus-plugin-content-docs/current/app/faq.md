@@ -5,7 +5,7 @@ description: Des réponses courtes sur le prix, les serveurs, les appareils, la 
 
 ## Est-ce gratuit ?
 
-Oui. L'application n'a ni publicité ni achat, et son code est ouvert. Seules les versions bêta sont réservées aux membres du Patreon. Voyez [Essayer la bêta](./install.md#try-the-beta).
+Oui. L'application n'a ni publicité ni achat, et son code est ouvert. Seules les versions bêta sont réservées aux membres du Patreon et à ceux qui contribuent au code. Voyez [Essayer la bêta](./install.md#try-the-beta).
 
 ## Faut-il un serveur ?
 
@@ -37,7 +37,7 @@ Elle est masquée dans l'application, ou votre compte n'y a pas accès. Voyez [B
 
 ## Puis-je utiliser plusieurs comptes ou plusieurs serveurs ?
 
-Oui. L'application les garde, et vous choisissez au moment de vous connecter. Voyez [Garder plusieurs comptes](./connect.md#keep-several-accounts).
+Oui. Activez **Enregistrer ce compte** avant de vous connecter, et vous pourrez choisir ce compte à nouveau plus tard. Voyez [Garder plusieurs comptes](./connect.md#keep-several-accounts).
 
 ## Puis-je recevoir des notifications ?
 

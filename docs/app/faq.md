@@ -5,7 +5,7 @@ description: Short answers about the price, the servers, the devices, music, not
 
 ## Is it free?
 
-Yes. The app has no ads and nothing to buy, and its code is open. Only the beta versions are for members of the Patreon. See [Try the beta](./install.md#try-the-beta).
+Yes. The app has no ads and nothing to buy, and its code is open. Only the beta versions are for members of the Patreon and people who contribute code. See [Try the beta](./install.md#try-the-beta).
 
 ## Do I need a server?
 
@@ -37,7 +37,7 @@ It is hidden in the app, or your account has no access to it. See [Libraries](./
 
 ## Can I use several accounts or several servers?
 
-Yes. The app keeps them, and you choose one when you sign in. See [Keep several accounts](./connect.md#keep-several-accounts).
+Yes. Turn on **Save this account** before you sign in, and you can choose the account again later. See [Keep several accounts](./connect.md#keep-several-accounts).
 
 ## Can I get notifications?
 

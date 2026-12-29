@@ -28,8 +28,9 @@ When the app crashes or meets an error, it sends a report to its developers thro
 - the error, and the last technical messages of the app
 - the model of your device, the version of its system and the version of the app
 - sometimes, the identifier that your server gives to a video
+- if you opened a notification just before, its title, where some servers put the name of the movie or the show
 
-The app takes out the address of your server, the access keys and the names of media files. It does not record your screen or what you tap.
+The app takes out the address of your server, the access keys and the names of media files. It does not record your screen or the buttons you tap.
 
 Sentry also receives a signal when you use the app, which says whether it crashed. The developers use it to know how many sessions go well.
 
@@ -47,7 +48,7 @@ On a phone or a tablet, if you allow notifications, the app asks [Expo](https://
 
 If your server has [the Streamyfin plugin](../plugin/index.md), its notifications go through Expo, then through Apple or Google. Their text can contain the title of a movie or the name of an account.
 
-To stop, refuse notifications for Streamyfin in the settings of your phone. When you sign out, the app also asks your server to forget the address.
+To stop, refuse notifications for Streamyfin in the settings of your phone. If you had allowed them before, this only hides them: your server keeps the address and can still send their text to Expo. To have the address removed too, close the app completely, open it again and sign out. The app then asks your server to forget it, which works only if the server answers at that moment. You can sign in again afterwards.
 
 ### OpenSubtitles
 
