@@ -17,12 +17,16 @@ L'onglet **Recherche** de l'application ne cherche pas dans les livres audio.
 
 Ouvrez un livre et appuyez sur **Lecture**, ou sur un de ses **Chapitres** pour commencer à cet endroit. Le livre continue quand vous quittez l'application, et vous pouvez le commander depuis l'écran de verrouillage. Dans l'application, appuyez sur la petite barre en bas de l'écran pour ouvrir le lecteur.
 
+![La page d'un livre, avec Lecture, la flèche qui le télécharge et ses chapitres](/img/shots/app/audiobooks-1.webp)
+
 Dans le lecteur :
 
 - La ligne montre le chapitre en cours. Deux boutons passent au précédent ou au suivant.
 - Deux autres reculent de 15 secondes ou avancent de 30. Vous pouvez choisir [d'autres valeurs](./settings.md#audiobookSkipBackSeconds).
 - La vitesse va de 0.5x à 3x, et reste la même pour vos prochains livres.
 - La lune arrête le livre après un temps, de 5 à 90 minutes, ou à la **Fin du chapitre**. Le son baisse pendant les dernières secondes.
+
+![Le lecteur de livres audio, avec le chapitre, la vitesse, la lune et le bouton du panneau](/img/shots/app/audiobooks-2.webp)
 
 Après une pause d'une minute ou plus, le livre reprend quelques secondes plus tôt, pour que vous retrouviez le fil. Pour arrêter cela, désactivez [**Reculer à la reprise**](./settings.md#audiobookAutoRewind).
 

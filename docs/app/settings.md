@@ -204,7 +204,7 @@ In **Settings**, then **Audio & subtitles**. Both languages, **Play default audi
 
 ### Audio language {#defaultAudioLanguage}
 
-The audio language to look for first. With Jellyfin 12, the original language of the video is one of the choices.
+The audio language to look for first. With Jellyfin 12 or later, the original language of the video is one of the choices.
 
 Default: none. Phone and TV. Key: `defaultAudioLanguage`
 

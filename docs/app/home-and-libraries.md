@@ -19,13 +19,13 @@ The home screen shows, from top to bottom:
 
 Pull the screen down to refresh it. The person who runs the server can replace these rows with others, with [the Streamyfin plugin](../plugin/index.md).
 
-At the top of the screen, the arrow opens [your downloads](./downloads.md). On the other side, one button [plays on another device](./chromecast.md), and the **SyncPlay** button starts or joins a group that [watches together](./syncplay.md). The person who runs the server decides which accounts can use SyncPlay.
+On a phone or a tablet, the arrow at the top of the screen opens [your downloads](./downloads.md). On the other side, one button [plays on another device](./chromecast.md), and the **SyncPlay** button starts or joins a group that [watches together](./syncplay.md). The person who runs the server decides which accounts can use SyncPlay.
 
 ### Change what it shows
 
-Open the **More** tab, then **Settings**, then **Home**:
+On a phone or a tablet, open the **More** tab, then **Settings**, then **Home**. On a TV, open **Settings**, then **Home**.
 
-- **Hero carousel** shows or hides the large carousel. The two lines below it leave out some rows, or movies or TV shows.
+- **Hero carousel** shows or hides the large carousel. On a phone or a tablet, the two lines below it leave out some rows, or movies or TV shows.
 - **Merge Continue watching & Next up** makes one row out of the two.
 - **Upcoming episodes on home** adds a row with the episodes about to air. It is off at first.
 
@@ -43,7 +43,7 @@ The buttons above the posters sort and filter the library:
 
 - The first one shows how the list is sorted. Tap it to choose another order. Tap the same order again to reverse it.
 - **Genres**, **Years**, **Tags** and **Official ratings** accept several choices at once.
-- **Audio languages** and **Subtitle languages** only appear with Jellyfin 12.
+- **Audio languages** and **Subtitle languages** only appear with Jellyfin 12 or later.
 - **Filter by** keeps what you have not watched, or your favorites, for example.
 
 The cross that appears next to them removes the filters.
@@ -58,7 +58,7 @@ In a library of TV shows, **Upcoming** lists the episodes about to air.
 
 ### Collections and playlists
 
-With Jellyfin 12, a library that has collections or playlists shows them in tabs above the posters.
+With Jellyfin 12 or later, a library that has collections or playlists shows them in tabs above the posters.
 
 ### A tab for one library {#a-tab-for-one-library}
 

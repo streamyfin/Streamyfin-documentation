@@ -21,6 +21,10 @@ On a phone or a tablet, the **SyncPlay** button shows two people. It is at the t
 2. Tap **New group**. The video goes in the queue of the group, or all the episodes if you are on the page of a show. Nothing plays yet.
 3. When everyone has joined, tap **Play for everyone**.
 
+![The window of a group, with Play for everyone and the shared queue](/img/shots/app/syncplay-1.webp)
+
+Poster from [Tears of Steel](https://mango.blender.org/), (CC) Blender Foundation, under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
 On a TV, the same button is next to the play buttons, on the page of a movie or an episode.
 
 ## Join a group
@@ -38,7 +42,7 @@ Open SyncPlay. **Groups on this server** shows each group with the people in it.
 
 On a phone or a tablet, once you are in a group, the page of a movie or an episode has a button with a list and a plus sign. Seasons have it too. Tap it, then choose **Play next** or **Add to queue**.
 
-To see the **Shared queue**, open SyncPlay again. Drag a video to move it, tap it to play it, or tap its cross to remove it. **Repeat** and **Shuffle** are below. While a video plays, the button with two people in the player opens the queue too.
+To see the **Shared queue**, open SyncPlay again. Drag a video to move it, tap it to play it, or tap its cross to remove it. **Repeat** and **Shuffle** are below. While a video plays, a button in the player opens the queue too. It shows two people on an iPhone or iPad, and a list on Android.
 
 On a TV, you cannot add to the queue: **Play** replaces it. The queue is in the player, not in the SyncPlay window.
 
