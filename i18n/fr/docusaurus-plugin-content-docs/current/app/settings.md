@@ -10,7 +10,7 @@ Ici, chaque entrée se termine par trois choses : la valeur à l'installation, l
 
 La clé sert aux administrateurs. Avec le [plugin Streamyfin](../plugin/app-settings.md), la personne qui gère le serveur peut choisir la valeur d'un réglage pour tout le monde, ou le verrouiller. Une ligne verrouillée indique **Désactivé par l'administrateur**.
 
-Pour retrouver les valeurs d'origine, ou celles que propose votre administrateur, utilisez **Reset the settings on this page**, en bas d'une page, ou **Reset all settings**, en bas des **Réglages** : ces deux boutons ne sont pas encore traduits. Le second demande confirmation, car il efface aussi les adresses et les clés de Seerr, Streamystats, Marlin et OpenSubtitles. Ce que votre administrateur a verrouillé, vos comptes et vos téléchargements ne changent pas.
+Pour retrouver les valeurs d'origine, ou celles que propose votre administrateur, utilisez **Reset the settings on this page**, en bas d'une page, ou **Reset all settings**, en bas des **Réglages** : ces deux boutons ne sont pas encore traduits. Chaque réglage prend la valeur que donne votre serveur, ou celle de l'application s'il n'en donne pas. Les adresses et les clés que vous avez saisies pour Seerr, Streamystats, Marlin et OpenSubtitles partent aussi : l'application demande d'abord confirmation, et vous devrez peut-être vous reconnecter à Seerr. Ce que votre administrateur a verrouillé, le réglage des rapports de plantage, vos comptes, en-têtes personnalisés, réseau local et téléchargements ne changent pas.
 
 ## Lecture
 
@@ -24,7 +24,7 @@ Par défaut : activé. Téléphone et TV. Clé : `autoPlayNextEpisode`
 
 ### Demander « Êtes-vous toujours là ? » {#stillWatchingPreset}
 
-Après un moment sans signe de votre part, demande si vous êtes toujours là au lieu de lancer l'épisode suivant. **Court** demande après 1 heure et 2 épisodes, **Par défaut** après 1 heure 30 et 3 épisodes, **Long** après 2 heures 30 et 5 épisodes, **Très long** après 4 heures et 8 épisodes. **Désactivé** ne demande jamais. Sur une TV, le réglage ne sert qu'avec le lecteur natif.
+Quand des épisodes se suivent tout seuls depuis un moment, demande si vous êtes toujours là au lieu de lancer le suivant. **Court** demande quand vous regardez depuis 1 heure et que 2 épisodes se sont lancés tout seuls, **Par défaut** 1 heure 30 et 3 épisodes, **Long** 2 heures 30 et 5 épisodes, **Très long** 4 heures et 8 épisodes. Le compte repart de zéro quand vous lancez une vidéo vous-même. Avec le lecteur Classique, la même durée sans toucher l'écran suffit, quel que soit le nombre d'épisodes. **Désactivé** ne demande jamais. Sur une TV, le réglage ne sert qu'avec le lecteur natif.
 
 Par défaut : Par défaut. Téléphone et TV. Clé : `stillWatchingPreset`
 
@@ -182,7 +182,7 @@ Par défaut : 140 Mb/s. Téléphone et TV. Clé : `autoBitrateInNetworkMin`
 
 ### Adapter pendant la lecture {#autoBitrateAdapt}
 
-Permet à Auto de baisser la qualité quand la vidéo se bloque, puis de la remonter dès que la connexion le permet.
+Permet à Auto de baisser la qualité quand la vidéo se bloque, puis de la remonter dès que la connexion le permet. Cela ne marche que dans le lecteur natif.
 
 Par défaut : activé. Téléphone et TV. Clé : `autoBitrateAdapt`
 

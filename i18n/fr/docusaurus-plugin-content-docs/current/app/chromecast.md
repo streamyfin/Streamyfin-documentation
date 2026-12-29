@@ -42,7 +42,7 @@ La TV prend 100 morceaux à la fois. Si la file est plus longue, ouvrez l'applic
 
 ## Essayer la bêta du récepteur {#try-the-beta-of-the-receiver}
 
-Ce qui tourne sur la TV est une petite application Streamyfin, le récepteur. Sa version bêta ajoute la modification de la file d'attente sur la TV, la vitesse de lecture de la musique et une minuterie de sommeil qui continue sans le téléphone. Elle reçoit chaque changement en premier et peut ne pas fonctionner. Pour l'utiliser, ouvrez **Réglages**, **Qualité**, puis choisissez **Bêta** dans [**Récepteur Cast**](./settings.md#castReceiverChannel).
+Ce qui tourne sur la TV est une petite application Streamyfin, le récepteur. Sa version bêta ajoute la modification de la file d'attente sur la TV, la vitesse de lecture des livres audio et une minuterie de sommeil qui continue sans le téléphone. Elle reçoit chaque changement en premier et peut ne pas fonctionner. Pour l'utiliser, ouvrez **Réglages**, **Qualité**, puis choisissez **Bêta** dans [**Récepteur Cast**](./settings.md#castReceiverChannel).
 
 ## Quand ça ne marche pas {#when-it-does-not-work}
 

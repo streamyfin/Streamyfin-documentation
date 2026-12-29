@@ -74,7 +74,7 @@ app/connect:
   app-version: v0.56.0
 ```
 
-The tests then read the sources of that page at that tag, and `bun run impact` no longer lists it. The last pull request changes `pinned-versions.json` and removes every `app-version`.
+The tests then read the app sources of that page at that tag, and `bun run impact app v0.56.0` no longer lists it. The plugin sources stay at the version in `pinned-versions.json`. The last pull request changes `pinned-versions.json` and removes every `app-version`.
 
 Every Monday, a workflow looks for a new version of both, for cited files that left `develop`, and for links that no longer answer. It keeps one issue up to date with what it finds, under the label `watch`. This shows the text without touching the issue:
 
