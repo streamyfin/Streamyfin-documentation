@@ -29,7 +29,7 @@ Vous pouvez laisser **Seerr API key** vide. Cette clé donne le contrôle comple
 
 Depuis la version 0.70, le plugin ne l'envoie qu'aux administrateurs. Elle les connecte à Seerr sans mot de passe, et ne change rien pour les autres. Le texte à côté du champ dit que tous les utilisateurs peuvent lire la clé : c'était vrai avant la 0.70.
 
-Si vous l'aviez remplie avec une version plus ancienne, les appareils de vos utilisateurs l'ont peut-être gardée. Créez une nouvelle clé dans Seerr, sous **Paramètres**, puis **Général**.
+Si vous l'aviez remplie avec une version plus ancienne, les appareils de vos utilisateurs l'ont peut-être gardée. Créez une nouvelle clé dans Seerr, sous **Paramètres**, puis **Général**. Entrez-la ensuite dans **Seerr API key**, ou videz ce champ.
 
 Pour envoyer les messages de Seerr à l'application, voir [Envoyer vos propres notifications](./send-notifications.md#seerr).
 

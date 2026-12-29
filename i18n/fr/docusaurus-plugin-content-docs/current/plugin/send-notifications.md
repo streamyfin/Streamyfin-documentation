@@ -9,12 +9,12 @@ Un script ou un autre service peut envoyer un message aux téléphones et aux ta
 
 Créez une clé API : ouvrez le tableau de bord de Jellyfin, puis **Clés API**, et ajoutez-en une. Donnez une clé à chaque service, pour pouvoir en retirer une sans couper les autres.
 
-Cette clé donne le contrôle complet de votre serveur Jellyfin. Ne la partagez pas, et utilisez une adresse en `https` quand le service n'est pas dans votre réseau.
+Cette clé donne le contrôle complet de votre serveur Jellyfin. Ne la partagez pas, et utilisez une adresse en `https` : en `http`, quiconque peut observer le réseau peut lire la clé, chez vous aussi.
 
 ## Envoyer un message {#send-a-message}
 
 ```bash
-curl -X POST "https://jellyfin.example.com/Streamyfin/notification" \
+curl -X POST "https://jellyfin.example.com/Streamyfin/v1/notifications" \
   -H 'Authorization: MediaBrowser Token="YOUR_API_KEY"' \
   -H "Content-Type: application/json" \
   -d '[{"title": "Maintenance", "body": "The server restarts at 10 pm."}]'
@@ -62,7 +62,7 @@ Le plugin comprend les messages de Seerr et envoie chacun à la bonne personne.
 
 La personne doit se connecter à Seerr avec son compte Jellyfin. Un compte qui n'existe que dans Seerr ne reçoit rien.
 
-Les types qui parlent de problèmes ne passent pas par cette adresse. Pour eux, ajoutez un deuxième webhook avec la première adresse de cette page, et écrivez vous-même les **Données utiles JSON** :
+Les types qui parlent de problèmes ne passent pas par cette adresse. Pour eux, ajoutez un deuxième webhook avec l'adresse `https://jellyfin.example.com/Streamyfin/v1/notifications`, et écrivez vous-même les **Données utiles JSON** :
 
 ```json
 [
@@ -76,4 +76,4 @@ Les types qui parlent de problèmes ne passent pas par cette adresse. Pour eux, 
 
 ## Le plugin Webhook de Jellyfin
 
-Pour un événement que [le plugin n'annonce pas](./notifications.md), le [plugin Webhook](https://github.com/jellyfin/jellyfin-plugin-webhook) de Jellyfin peut appeler l'adresse de cette page. Ajoutez une destination générique, avec les deux mêmes en-têtes et un modèle qui écrit la liste.
+Pour un événement que [le plugin n'annonce pas](./notifications.md), le [plugin Webhook](https://github.com/jellyfin/jellyfin-plugin-webhook) de Jellyfin peut appeler la même adresse que [vos propres messages](#send-a-message). Ajoutez une destination générique, avec les deux mêmes en-têtes et un modèle qui écrit la liste.

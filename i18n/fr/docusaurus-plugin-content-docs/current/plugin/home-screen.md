@@ -43,7 +43,7 @@ Le plugin a deux rangées que Jellyfin n'a pas. Ajoutez **An endpoint**, puis ta
 - `/streamyfin/v1/my-media` montre les médiathèques que la personne peut ouvrir.
 - `/streamyfin/v1/for-you` suggère des films et des séries proches de ce que la personne a regardé récemment. Si vous avez [Streamystats](./integrations.md#streamystats), prenez plutôt ses suggestions : elles tiennent compte de tout ce que la personne a regardé.
 
-« For you » part des 12 derniers titres regardés. Pour changer ce nombre, ouvrez [**Yaml Editor**](/plugin/yaml-reference.mdx) et ajoutez `seeds` à la rangée :
+« For you » part des 12 derniers titres regardés. Pour changer ce nombre, enregistrez la rangée, puis ouvrez [**Yaml Editor**](/plugin/yaml-reference.mdx). Trouvez la rangée sous `home`, puis `sections`, et ajoutez-y `query` et `seeds`. Laissez les autres rangées comme elles sont. La rangée ressemble alors à ceci :
 
 ```yaml
 - title: For you
@@ -58,7 +58,7 @@ Le plugin a deux rangées que Jellyfin n'a pas. Ajoutez **An endpoint**, puis ta
 
 Tout le monde reçoit les mêmes rangées, remplies pour son propre compte.
 
-Si vous choisissez une médiathèque dans **Library**, la rangée ne montre que ce qui en vient, et ceux qui ne peuvent pas l'ouvrir ne voient pas la rangée. Pour **Next up** et **Recently added**, le plugin dit que l'application ne limite pas la rangée : la 0.56.0 le fait.
+Si vous choisissez une médiathèque dans **Library**, la rangée ne montre que ce qui en vient, et ceux qui ne peuvent pas l'ouvrir ne voient pas la rangée. **Next up** et **Recently added** suivent ce choix à partir de la version 0.56.0 de l'application, même si le plugin dit le contraire. Une application plus ancienne montre ce qui vient de toutes les médiathèques.
 
 Personne ne peut changer vos rangées dans l'application. Trois choses peuvent encore les entourer :
 

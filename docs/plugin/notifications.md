@@ -36,6 +36,7 @@ Each person chooses in the app [what they want to receive](../app/notifications.
 - Several episodes of a season that arrive together make one message.
 - A file replaced by a better one is announced as updated, not as added.
 - **Copies of a title within** avoids a second message when the same movie arrives in another library, in 4K for example. It is one hour at first.
+- **Wait for the title's id** can delay a message, by ten minutes at most at first. It only happens when someone is waiting for a title, or was told about one recently, so that they do not receive two messages about it. With `0`, nothing waits.
 
 ## Too many messages
 

@@ -29,7 +29,7 @@ You can leave **Seerr API key** empty. This key gives full control over Seerr.
 
 Since version 0.70, the plugin sends it to administrators only. It signs them in to Seerr without a password, and changes nothing for the others. The text next to the field says that every user can read the key: that was true before 0.70.
 
-If you filled it in with an older version, the devices of your users may have kept it. Create a new key in Seerr, under **Settings**, then **General**.
+If you filled it in with an older version, the devices of your users may have kept it. Create a new key in Seerr, under **Settings**, then **General**. Then enter it in **Seerr API key**, or empty that field.
 
 To send the messages of Seerr to the app, see [Send your own notifications](./send-notifications.md#seerr).
 

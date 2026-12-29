@@ -9,12 +9,12 @@ A script or another service can send a message to the phones and tablets that us
 
 Create an API key: open the Jellyfin dashboard, then **API Keys**, and add one. Give each service its own key, so you can remove one without breaking the others.
 
-This key gives full control over your Jellyfin server. Do not share it, and use an `https` address when the service is not in your network.
+This key gives full control over your Jellyfin server. Do not share it, and use an `https` address: with `http`, anyone who can watch the network can read the key, at home too.
 
 ## Send a message
 
 ```bash
-curl -X POST "https://jellyfin.example.com/Streamyfin/notification" \
+curl -X POST "https://jellyfin.example.com/Streamyfin/v1/notifications" \
   -H 'Authorization: MediaBrowser Token="YOUR_API_KEY"' \
   -H "Content-Type: application/json" \
   -d '[{"title": "Maintenance", "body": "The server restarts at 10 pm."}]'
@@ -62,7 +62,7 @@ The plugin understands the messages of Seerr and sends each one to the right per
 
 The person must sign in to Seerr with their Jellyfin account. An account that exists only in Seerr receives nothing.
 
-The types about issues are not sent by this address. For them, add a second webhook with the first address of this page, and write the **JSON Payload** yourself:
+The types about issues are not sent by this address. For them, add a second webhook with the address `https://jellyfin.example.com/Streamyfin/v1/notifications`, and write the **JSON Payload** yourself:
 
 ```json
 [
@@ -76,4 +76,4 @@ The types about issues are not sent by this address. For them, add a second webh
 
 ## The Webhook plugin of Jellyfin
 
-For an event that [the plugin does not announce](./notifications.md), the [Webhook plugin](https://github.com/jellyfin/jellyfin-plugin-webhook) of Jellyfin can call the address of this page. Add a generic destination, with the same two headers and a template that writes the list.
+For an event that [the plugin does not announce](./notifications.md), the [Webhook plugin](https://github.com/jellyfin/jellyfin-plugin-webhook) of Jellyfin can call the same address as [your own messages](#send-a-message). Add a generic destination, with the same two headers and a template that writes the list.

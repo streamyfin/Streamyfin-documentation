@@ -36,6 +36,8 @@ A restore replaces what is there, and does not mix the two. If you may want to c
 
 The server checks the whole file before it changes anything. If it refuses the file, the page says why, and your settings stay as they were.
 
+A backup made by an older version may not have what each person chose for their notifications, or the titles they are waiting for. The server then keeps the ones it has.
+
 ## On another server
 
 Install the plugin there, then restore the file.

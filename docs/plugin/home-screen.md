@@ -43,7 +43,7 @@ The plugin has two rows that Jellyfin does not have. Add **An endpoint**, then t
 - `/streamyfin/v1/my-media` shows the libraries that the person can open.
 - `/streamyfin/v1/for-you` suggests movies and shows close to what the person watched lately. If you have [Streamystats](./integrations.md#streamystats), use its suggestions instead: they look at everything the person has watched.
 
-"For you" starts from the last 12 things watched. To change that, open [**Yaml Editor**](/plugin/yaml-reference.mdx) and add `seeds` to the row:
+"For you" starts from the last 12 things watched. To change that, save the row, then open [**Yaml Editor**](/plugin/yaml-reference.mdx). Find the row under `home`, then `sections`, and add `query` and `seeds` to it. Leave the other rows as they are. The row then looks like this:
 
 ```yaml
 - title: For you
@@ -58,7 +58,7 @@ The plugin has two rows that Jellyfin does not have. Add **An endpoint**, then t
 
 Everyone gets the same rows, filled for their own account.
 
-If you choose a **Library** for a row, it only shows what comes from there, and people who cannot open that library do not see the row. For **Next up** and **Recently added**, the plugin says that the app does not narrow the row: 0.56.0 does.
+If you choose a **Library** for a row, it only shows what comes from there, and people who cannot open that library do not see the row. **Next up** and **Recently added** follow this choice from version 0.56.0 of the app, even if the plugin says that they do not. An older app shows what comes from every library.
 
 People cannot change your rows in the app. Three things can still be around them:
 

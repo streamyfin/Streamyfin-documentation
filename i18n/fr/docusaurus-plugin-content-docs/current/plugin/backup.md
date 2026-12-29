@@ -36,6 +36,8 @@ Une restauration remplace ce qui est en place, sans mélanger les deux. Si vous 
 
 Le serveur vérifie tout le fichier avant de changer quoi que ce soit. S'il le refuse, la page dit pourquoi, et vos réglages restent comme ils étaient.
 
+Une sauvegarde faite par une version plus ancienne peut ne pas contenir ce que chacun a choisi pour ses notifications, ni les titres attendus. Le serveur garde alors ceux qu'il a.
+
 ## Sur un autre serveur
 
 Installez-y le plugin, puis restaurez le fichier.
