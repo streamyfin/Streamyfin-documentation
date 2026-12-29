@@ -36,7 +36,7 @@ La TV prend 100 morceaux à la fois. Si la file est plus longue, ouvrez l'applic
 - La qualité est sur **Auto** : elle suit le débit que votre téléphone mesure avec votre serveur. Sur une clé Chromecast, elle ne dépasse pas 7 Mb/s, car la clé se fige sur les vidéos plus lourdes. Pour la choisir vous-même, pour toutes les Chromecast ou pour une seule, ouvrez **Réglages**, **Qualité**, puis [**Qualité de lecture à distance**](./settings.md#remotePlaybackQuality). La qualité choisie sur la page d'un film ne vaut que pour votre téléphone.
 - Streamyfin demande à la Chromecast ce qu'elle sait lire. Votre serveur convertit le reste, et un fichier MKV est toujours converti ou remis dans un autre format. Le son est en stéréo, sauf le Dolby Digital quand votre appareil l'accepte.
 - Une vidéo téléchargée est lue sur votre téléphone. Pour la caster, ouvrez sa page en étant connecté à votre serveur.
-- Vous ne pouvez pas caster pendant que vous êtes dans un groupe SyncPlay.
+- Vous ne pouvez pas caster pendant que vous êtes dans un [groupe SyncPlay](./syncplay.md).
 - Un livre audio en M4B est lu sur votre téléphone, pas sur la TV.
 - Sur un iPhone ou un iPad, **AirPlay…**, dans la même liste, n'envoie que le son d'une vidéo. Pour l'image, utilisez la recopie de l'écran de l'appareil.
 

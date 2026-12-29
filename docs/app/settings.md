@@ -66,7 +66,7 @@ Default: Follow device orientation. Phone only. Key: `defaultVideoOrientation`
 
 ### Don't wait for this device {#syncPlayIgnoreWait}
 
-In a SyncPlay group, the others start and resume without waiting for this device. The line only appears when your account can use SyncPlay.
+In a [SyncPlay group](./syncplay.md), the others start and resume without waiting for this device. On an Apple TV, the line only appears from tvOS 26, which SyncPlay needs.
 
 Default: off. Phone and TV. Key: `syncPlayIgnoreWait`
 

@@ -36,7 +36,7 @@ The TV takes 100 songs at a time. With a longer queue, open the app now and then
 - The quality is **Auto**: it follows the speed that your phone measures with your server. On a Chromecast stick, it stays at 7 Mb/s or less, because the stick freezes on heavier videos. To choose it yourself, for every Chromecast or for a single one, open **Settings**, **Quality**, then [**Remote playback quality**](./settings.md#remotePlaybackQuality). The quality chosen on the page of a movie is for your phone only.
 - Streamyfin asks the Chromecast what it can play. Your server converts the rest, and always converts or repackages an MKV file. The sound is in stereo, except Dolby Digital when your device accepts it.
 - A video that you have downloaded plays on your phone. To cast it, open its page while you are connected to your server.
-- You cannot cast while you are in a SyncPlay group.
+- You cannot cast while you are in a [SyncPlay group](./syncplay.md).
 - An audiobook in M4B plays on your phone, not on the TV.
 - On an iPhone or iPad, **AirPlay…** in the same list sends only the sound of a video. For the picture, use the screen mirroring of the device.
 

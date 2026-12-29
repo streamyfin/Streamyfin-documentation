@@ -19,7 +19,7 @@ L'écran d'accueil affiche, de haut en bas :
 
 Tirez l'écran vers le bas pour l'actualiser. La personne qui gère le serveur peut remplacer ces rangées par d'autres, avec [le plugin Streamyfin](../plugin/index.md).
 
-En haut de l'écran, la flèche ouvre [vos téléchargements](./downloads.md). De l'autre côté, un bouton [lit sur un autre appareil](./chromecast.md), et le bouton **SyncPlay** crée ou rejoint un groupe qui regarde en même temps. Le bouton SyncPlay n'apparaît que si le serveur permet à votre compte de s'en servir.
+En haut de l'écran, la flèche ouvre [vos téléchargements](./downloads.md). De l'autre côté, un bouton [lit sur un autre appareil](./chromecast.md), et le bouton **SyncPlay** crée ou rejoint un groupe qui [regarde en même temps](./syncplay.md). La personne qui gère le serveur décide quels comptes peuvent utiliser SyncPlay.
 
 ### Changer ce qu'il affiche {#change-what-it-shows}
 

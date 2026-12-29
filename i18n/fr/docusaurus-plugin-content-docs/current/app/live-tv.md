@@ -23,7 +23,7 @@ L'onglet **channels** n'est qu'une liste. Pour regarder une chaîne, ouvrez un d
 
 - Un programme lance toujours sa chaîne en direct. Si vous choisissez un programme qui n'a pas commencé, vous voyez ce que la chaîne diffuse maintenant.
 - Le lecteur affiche **EN DIRECT** à la place de la barre de temps : vous ne pouvez ni revenir en arrière ni avancer.
-- Vous ne pouvez pas regarder la TV en direct dans un groupe SyncPlay.
+- Vous ne pouvez pas regarder la TV en direct dans un [groupe SyncPlay](./syncplay.md).
 - Le guide est celui de votre serveur. S'il est vide, la personne qui gère le serveur peut l'actualiser dans le tableau de bord de Jellyfin.
 
 ## Si une chaîne ne se lit pas {#if-a-channel-does-not-play}

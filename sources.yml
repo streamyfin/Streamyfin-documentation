@@ -395,6 +395,27 @@ app/settings:
     - translations/en.json#audiobooks.settings
     - translations/en.json#syncplay
   check: [code]
+app/syncplay:
+  app-version: v0.56.0
+  app:
+    - app/(auth)/(tabs)/(home)/_layout.tsx
+    - components/ItemContent.tsx
+    - components/ItemContent.tv.tsx
+    - components/series/SeasonPicker.tsx
+    - components/syncplay/SyncPlayButton.tsx
+    - components/syncplay/SyncPlayControls.tsx
+    - components/syncplay/SyncPlayPanel.tsx
+    - components/syncplay/SyncPlayQueueButton.tsx
+    - components/syncplay/TVSyncPlaySheet.tsx
+    - components/syncplay/useSyncPlayPanel.ts
+    - constants/SyncPlay.ts
+    - hooks/usePlayMedia.ts
+    - providers/SyncPlayProvider.tsx
+    - utils/syncplay/README.md
+    - utils/syncplay/availability.ts
+    - translations/en.json#syncplay
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/notifications:
   app-version: v0.56.0
   app:

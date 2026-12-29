@@ -66,7 +66,7 @@ Par défaut : Suivre l'orientation de l'appareil. Téléphone seulement. Clé : 
 
 ### Ne pas attendre cet appareil {#syncPlayIgnoreWait}
 
-Dans un groupe SyncPlay, les autres démarrent et reprennent sans attendre cet appareil. La ligne n'apparaît que si votre compte peut utiliser SyncPlay.
+Dans un [groupe SyncPlay](./syncplay.md), les autres démarrent et reprennent sans attendre cet appareil. Sur une Apple TV, la ligne n'apparaît qu'à partir de tvOS 26, dont SyncPlay a besoin.
 
 Par défaut : désactivé. Téléphone et TV. Clé : `syncPlayIgnoreWait`
 

@@ -26,6 +26,7 @@ const sidebars: SidebarsConfig = {
         'app/live-tv',
         'app/downloads',
         'app/chromecast',
+        'app/syncplay',
         'app/tv',
       ],
     },

@@ -23,7 +23,7 @@ The **channels** tab is only a list. To watch a channel, open one of its program
 
 - A program always plays its channel live. If you choose a program that has not started, you see what the channel shows now.
 - The player says **LIVE** instead of showing a timeline: you cannot go back or forward.
-- You cannot watch live TV in a SyncPlay group.
+- You cannot watch live TV in a [SyncPlay group](./syncplay.md).
 - The guide is the one of your server. If it is empty, the person who runs the server can refresh it in the Jellyfin dashboard.
 
 ## If a channel does not play
