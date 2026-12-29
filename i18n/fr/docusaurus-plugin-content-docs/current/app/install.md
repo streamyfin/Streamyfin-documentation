@@ -27,7 +27,7 @@ Prenez bien le fichier pour TV : l'application pour téléphone n'est pas faite 
 
 Les boutiques mettent l'application à jour pour vous. Une application installée depuis un fichier ne se met pas à jour seule : téléchargez le nouveau fichier et installez-le par-dessus l'ancien. Vous restez connecté.
 
-## Essayer la bêta
+## Essayer la bêta {#try-the-beta}
 
 Les versions bêta sont réservées aux membres du [Patreon de Streamyfin](https://www.patreon.com/streamyfin), à partir du palier Member. L'abonnement ouvre un salon Discord où sont partagés les fichiers bêta pour Android et iOS. L'accès à TestFlight n'est pas automatique : demandez-le sur Discord. Ceux qui contribuent au code ont la bêta sans abonnement.
 

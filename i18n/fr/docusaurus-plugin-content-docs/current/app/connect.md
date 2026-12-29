@@ -30,7 +30,7 @@ Avec Connexion rapide (Quick Connect), il n'y a pas de mot de passe à saisir, m
 
 Connexion rapide est un réglage du serveur. Si l'application ne peut pas la lancer, demandez à la personne qui gère le serveur de l'activer.
 
-## Garder plusieurs comptes
+## Garder plusieurs comptes {#keep-several-accounts}
 
 Activez **Enregistrer ce compte** avant de vous connecter, avec un mot de passe ou avec Connexion rapide. L'application demande ensuite comment protéger le compte :
 
@@ -57,7 +57,7 @@ Sur ce Wi-Fi, l'application utilise maintenant l'adresse de la maison, et elle r
 
 Les applications pour TV n'ont pas ce réglage.
 
-## Quand la connexion échoue
+## Quand la connexion échoue {#when-it-does-not-connect}
 
 - « Impossible de se connecter au serveur » : ouvrez la même adresse dans le navigateur du même appareil. Si elle échoue aussi, le problème vient de l'adresse, du réseau ou du serveur.
 - « Serveur Jellyfin non pris en charge découvert » : le serveur est plus ancien que Jellyfin 10.10, il faut le mettre à jour.

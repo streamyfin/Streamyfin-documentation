@@ -26,7 +26,7 @@ Ouvrez **Paramètres**, puis **Apparence** :
 - **Fusionner « Continuer à regarder » et « À suivre »** réunit les deux rangées en une seule.
 - **Masquer les bibliothèques** retire une bibliothèque de l'accueil et de l'onglet **Bibliothèque**, sur cet appareil seulement.
 
-## Bibliothèques
+## Bibliothèques {#libraries}
 
 **Bibliothèque** liste les bibliothèques que votre compte peut ouvrir. Le bouton en haut de la liste change leur aspect : **Rangée** ou **Liste**, **Affiche** ou **Couverture**, avec ou sans les titres et les nombres d'éléments.
 

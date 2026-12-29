@@ -302,6 +302,55 @@ app/settings:
     - components/settings/VideoPlayerSelector.tsx
     - translations/en.json#home.settings
   check: [code, build]
+app/troubleshooting:
+  app:
+    - .github/ISSUE_TEMPLATE/config.yml
+    - .github/ISSUE_TEMPLATE/issue_report.yml
+    - app/(auth)/(tabs)/(home)/settings/logs/page.tsx
+    - components/settings/UserInfo.tsx
+    - constants/Logs.ts
+    - hooks/useNativePlayerLogBridge.ts
+    - utils/log.tsx
+    - utils/logStorage.ts
+    - translations/en.json#home.settings.logs
+    - translations/en.json#home.settings.user_info
+    - translations/en.json#server
+  check: [code, build]
+app/privacy:
+  app:
+    - SECURITY.md
+    - app/_layout.tsx
+    - app/(auth)/(tabs)/(search)/index.tsx
+    - components/IntroSheet.tsx
+    - components/PlayButton.tsx
+    - components/companion/CompanionLoginScreen.tsx
+    - components/series/SeriesActions.tsx
+    - components/settings/PluginSettings.tsx
+    - hooks/useRemoteSubtitles.ts
+    - hooks/useSeerr.ts
+    - hooks/useWikidataAwards.ts
+    - providers/JellyfinProvider.tsx
+    - providers/WifiSsidProvider.tsx
+    - utils/log.tsx
+    - utils/opensubtitles/api.ts
+    - utils/redactCredentials.ts
+    - utils/sentry.ts
+    - utils/streamystats/api.ts
+    - translations/en.json#home.settings.plugins
+  plugin:
+    - NOTIFICATIONS.md
+    - Jellyfin.Plugin.Streamyfin/PushNotifications/NotificationHelper.cs
+  check: [code]
+app/faq:
+  app:
+    - .github/ISSUE_TEMPLATE/feature_request.yml
+    - LICENSE.txt
+    - README.md
+    - app/_layout.tsx
+    - components/settings/AppLanguageSelector.tsx
+    - utils/jellyfin/checkServer.ts
+  plugin: [NOTIFICATIONS.md]
+  check: [code]
 
 plugin/index:
   plugin: [README.md]

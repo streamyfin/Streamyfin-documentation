@@ -38,7 +38,7 @@ Marlin lit votre bibliothèque de temps en temps, donc un titre tout juste ajout
 
 Les applications pour TV n'ont pas de page pour ces extensions. Les rangées de Streamystats et l'onglet **Listes de suivi** apparaissent si le serveur donne l'adresse, avec le [plugin Streamyfin](../plugin/index.md).
 
-## Quand ça ne marche pas
+## Quand ça ne marche pas {#when-it-does-not-work}
 
 - **Recherche** ne trouve plus rien : le moteur de recherche choisi ne répond pas. Pour revenir à la recherche de Jellyfin, désactivez **Activer la recherche Marlin**, ou désactivez **Utiliser pour la recherche** dans **Streamystats** et appuyez sur **Enregistrer**. Les morceaux, les albums et les artistes utilisent toujours la recherche de Jellyfin.
 - La personne qui gère le serveur vient de changer quelque chose : appuyez sur **Rafraîchir les paramètres depuis le serveur** en bas de **Extensions**.

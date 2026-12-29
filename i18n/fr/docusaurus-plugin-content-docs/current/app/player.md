@@ -5,7 +5,7 @@ description: Les boutons et les gestes du lecteur sur téléphone et tablette, l
 
 Cette page parle des téléphones et des tablettes. Les applications pour TV ont leur propre lecteur, fait pour une télécommande.
 
-## Deux jeux de commandes
+## Deux jeux de commandes {#two-sets-of-controls}
 
 L'application a deux lecteurs. Ils lisent les mêmes fichiers avec le même moteur, MPV, et seules leurs commandes changent :
 
@@ -57,7 +57,7 @@ Les choix sont dans **Paramètres**, puis **Lecture et commandes**, sous **Comma
 
 Un saut avance de 30 secondes ou recule de 10 secondes. Pour changer ces durées, utilisez **Durée de saut en avant** et **Durée de retour en arrière** sur la même page. Sur Android, les boutons de **Natif** affichent toujours 10, mais ils suivent votre choix.
 
-## Qualité
+## Qualité {#quality}
 
 **Qualité** limite la quantité de données que la vidéo utilise. Avec **Max**, il n'y a pas de limite : vous recevez le fichier tel quel, sauf si votre appareil ne peut pas le lire. Avec une valeur plus basse, le serveur convertit pendant la lecture les vidéos qui la dépassent : moins de données, mais plus de travail pour le serveur.
 
@@ -79,7 +79,7 @@ Vers la fin d'un épisode, **Épisode suivant** apparaît et le suivant démarre
 
 Les deux se règlent dans **Paramètres**, puis **Lecture et commandes** : **Lecture automatique de l'épisode suivant** et **Nombre max d'épisodes en lecture automatique**.
 
-## Informations techniques
+## Informations techniques {#technical-details}
 
 **Afficher les infos techniques**, à la fin du menu, montre ce qui est lu : les formats vidéo et audio, le débit, la mémoire tampon et les images perdues. Joignez-les quand vous signalez un problème de lecture.
 

@@ -54,7 +54,7 @@ Vous pouvez signaler un titre qui est déjà sur le serveur, par exemple quand l
 
 Les personnes qui gèrent Seerr le reçoivent dans Seerr.
 
-## Quand ça ne marche pas
+## Quand ça ne marche pas {#when-it-does-not-work}
 
 - « Échec de la connexion » : vérifiez l'adresse et le mot de passe. L'application a besoin de Seerr 2.0.0 ou plus récent.
 - **Découvrir** a disparu : vous n'êtes plus connecté à Seerr. Retournez dans **Paramètres**, **Extensions**, **Seerr**. Avec **Connexion automatique** activée, l'application vous connecte à chaque démarrage.

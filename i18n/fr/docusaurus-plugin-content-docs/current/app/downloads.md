@@ -48,7 +48,7 @@ Le bas de **Paramètres** montre la place que prend l'application.
 
 Les fichiers sont rangés dans l'application, donc la désinstaller les supprime. Sur iPhone et iPad, l'application Fichiers les montre aussi. Sur Android, les autres applications ne les voient pas.
 
-## Quand ça ne marche pas
+## Quand ça ne marche pas {#when-it-does-not-work}
 
 - « Vous n'êtes pas autorisé à télécharger des fichiers » : votre compte n'a pas ce droit. La personne qui gère le serveur peut vous le donner dans le tableau de bord de Jellyfin.
 - « Cet élément ne peut pas être téléchargé » : ce n'est pas une vidéo. Cela arrive avec un dossier, une photo ou un livre.

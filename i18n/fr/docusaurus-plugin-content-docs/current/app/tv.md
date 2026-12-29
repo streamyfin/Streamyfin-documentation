@@ -32,7 +32,7 @@ Pour changer cela, ouvrez **Réglages**. Sous **Apparence** :
 
 La qualité, l'audio et les sous-titres sont dans les commandes. Vous pouvez aussi les choisir avant la lecture, sur la page du film ou de l'épisode.
 
-## Choisir le lecteur
+## Choisir le lecteur {#choose-the-player}
 
 Dans **Réglages**, sous **Lecteur vidéo** :
 
