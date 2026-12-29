@@ -62,7 +62,7 @@ Le plugin comprend les messages de Seerr et envoie chacun à la bonne personne.
 
 La personne doit se connecter à Seerr avec son compte Jellyfin. Un compte qui n'existe que dans Seerr ne reçoit rien.
 
-Les types qui parlent de problèmes ne passent pas par cette adresse. Seerr n'a qu'un seul webhook, il faut donc choisir. Pour recevoir les problèmes, mettez à la place l'adresse `https://jellyfin.example.com/Streamyfin/v1/notifications`, et remplacez les **Données utiles JSON** par celles-ci. Tous les messages vont alors aux administrateurs, et la personne qui a fait une demande n'est plus prévenue.
+Les types qui parlent de problèmes ne passent pas par cette adresse. Seerr n'a qu'un seul webhook, il faut donc choisir. Pour recevoir les problèmes, mettez à la place l'adresse `https://jellyfin.example.com/Streamyfin/v1/notifications`, remplacez les **Données utiles JSON** par celles-ci, choisissez aussi les types qui parlent de problèmes, et enregistrez. Tous les messages vont alors aux administrateurs, et la personne qui a fait une demande n'est plus prévenue.
 
 ```json
 [

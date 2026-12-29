@@ -57,4 +57,6 @@ Pour arrêter, retirez ce dépôt. Vous gardez la version de test jusqu'à la pr
 
 Cette version reste en place jusqu'à ce que vous en installiez une autre vous-même, depuis la même page.
 
-Revenir à la 0.70 garde vos réglages et vos groupes. Pour savoir ce que vous gardez en revenant à la 0.68, lisez [les instructions du plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810), en anglais.
+Revenir à la 0.70 garde vos réglages et vos groupes, sauf ce que seule la 0.71 connaît : les réglages des livres audio, **Player gestures**, **Chromecast quality** et **Cast receiver**. La 0.70 les ignore, et les efface la première fois que vous enregistrez. Pour les retrouver plus tard, [faites une sauvegarde](./backup.md) avant de revenir en arrière.
+
+Pour savoir ce que vous gardez en revenant à la 0.68, lisez [les instructions du plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810), en anglais.

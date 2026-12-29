@@ -57,4 +57,6 @@ To stop, remove that repository. You keep the test version until the next real o
 
 This version stays until you install another one yourself, from the same page.
 
-Going back to 0.70 keeps your settings and your groups. To know what you keep when you go back to 0.68, read [the instructions of the plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810).
+Going back to 0.70 keeps your settings and your groups, except what only 0.71 knows: the **Audiobooks** settings, **Player gestures**, **Chromecast quality** and **Cast receiver**. Version 0.70 ignores them, and erases them the first time you save. To find them again later, [make a backup](./backup.md) before you go back.
+
+To know what you keep when you go back to 0.68, read [the instructions of the plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810).
