@@ -26,7 +26,7 @@ In **Settings**, then **Playback & controls**.
 
 ### Video player {#videoPlayer}
 
-On a phone, the controls you see: **Native (recommended)** or **Classic**. On Android TV, what plays the video: **MPV** or **ExoPlayer**.
+On a phone, the controls you see: **Native (recommended)** or **Classic**. On Android TV, what plays the video: **MPV** or **ExoPlayer**. The plugin cannot set this one. For a TV, it can set [Native player on Apple TV](#nativeVideoPlayerTV) and [Native player on Android TV](#nativeVideoPlayerAndroidTV).
 
 Default: Native on iPhone and iPad, Classic on Android, MPV on Android TV. Phone and Android TV. Key: `videoPlayer`
 

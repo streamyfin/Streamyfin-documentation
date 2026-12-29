@@ -26,7 +26,7 @@ Dans **Paramètres**, puis **Lecture et commandes**.
 
 ### Lecteur vidéo {#videoPlayer}
 
-Sur un téléphone, les commandes affichées : **Natif (recommandé)** ou **Classique**. Sur Android TV, ce qui lit la vidéo : **MPV** ou **ExoPlayer**.
+Sur un téléphone, les commandes affichées : **Natif (recommandé)** ou **Classique**. Sur Android TV, ce qui lit la vidéo : **MPV** ou **ExoPlayer**. Le plugin ne peut pas imposer celui-ci. Pour une TV, il peut imposer [Lecteur natif sur Apple TV](#nativeVideoPlayerTV) et [Lecteur natif sur Android TV](#nativeVideoPlayerAndroidTV).
 
 Par défaut : Natif sur iPhone et iPad, Classique sur Android, MPV sur Android TV. Téléphone et Android TV. Clé : `videoPlayer`
 
