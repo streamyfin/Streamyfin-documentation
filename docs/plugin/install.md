@@ -48,15 +48,16 @@ To stop, remove that repository. You keep the test version until the next real o
 
 ## Go back to an older version
 
-1. If **Home** in the plugin has a row of upcoming episodes, remove it first. A version older than 0.71 cannot save a home screen that has one.
-2. If you added the address of the test versions, remove it.
-3. In **Plugins**, open **Streamyfin**, choose **Uninstall**, and restart Jellyfin.
-4. Open **Streamyfin** again, under **Available**. In **Revision History**, open the version you want and choose **Install**. Recent versions are there twice, once for each version of Jellyfin: take either one, your server installs the right one.
-5. In the `plugins` folder of Jellyfin, open the one of that version, then `meta.json`, and set `"autoUpdate": false`. Without this, Jellyfin installs the newest version again as soon as it starts.
-6. Restart Jellyfin.
+1. In the plugin, open **Other** and choose **Download a backup**.
+2. If **Home** in the plugin has a row of upcoming episodes, remove it first. A version older than 0.71 cannot save a home screen that has one.
+3. If you added the address of the test versions, remove it.
+4. In **Plugins**, open **Streamyfin**, choose **Uninstall**, and restart Jellyfin.
+5. Open **Streamyfin** again, under **Available**. In **Revision History**, open the version you want and choose **Install**. Recent versions are there twice, once for each version of Jellyfin: take either one, your server installs the right one.
+6. In the `plugins` folder of Jellyfin, open the one of that version, then `meta.json`, and set `"autoUpdate": false`. Without this, Jellyfin installs the newest version again as soon as it starts.
+7. Restart Jellyfin.
 
 This version stays until you install another one yourself, from the same page.
 
-Going back to 0.70 keeps your settings and your groups, except what only 0.71 knows: the **Audiobooks** settings, **Player gestures**, **Chromecast quality** and **Cast receiver**. Version 0.70 ignores them, and erases them the first time you save. To find them again later, [make a backup](./backup.md) before you go back.
+Going back to 0.70 keeps your settings and your groups, except what only 0.71 knows: the **Audiobooks** settings, **Player gestures**, **Chromecast quality** and **Cast receiver**. Version 0.70 ignores them, and erases them the first time you save. Once you are back on 0.71, [restore your backup](./backup.md#restore) to find them again.
 
 To know what you keep when you go back to 0.68, read [the instructions of the plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810).

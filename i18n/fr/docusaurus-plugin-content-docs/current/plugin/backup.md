@@ -26,7 +26,7 @@ Celle que vous faites dans le tableau de bord, sous **Sauvegardes**, ne prend ri
 
 Si vous copiez vous-même les dossiers de Jellyfin, le plugin garde ses données dans `streamyfin.db`, dans le dossier `data`. Arrêtez Jellyfin avant de le copier.
 
-## Restaurer
+## Restaurer {#restore}
 
 Une restauration remplace ce qui est en place, sans mélanger les deux. Si vous voulez pouvoir revenir à ce que vous avez maintenant, téléchargez-en d'abord une sauvegarde.
 

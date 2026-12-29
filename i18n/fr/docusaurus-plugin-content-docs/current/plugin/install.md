@@ -48,15 +48,16 @@ Pour arrêter, retirez ce dépôt. Vous gardez la version de test jusqu'à la pr
 
 ## Revenir à une version plus ancienne
 
-1. Si l'onglet **Home** du plugin a une rangée d'épisodes à venir, retirez-la d'abord. Une version antérieure à la 0.71 ne peut pas enregistrer un écran d'accueil qui en a une.
-2. Si vous aviez ajouté l'adresse des versions de test, retirez-la.
-3. Dans **Extensions**, ouvrez **Streamyfin**, choisissez **Désinstaller**, puis redémarrez Jellyfin.
-4. Rouvrez **Streamyfin**, sous **Disponible**. Dans **Historique des révisions**, ouvrez la version voulue et choisissez **Installer**. Les versions récentes y sont deux fois, une par version de Jellyfin : prenez l'une ou l'autre, votre serveur installe la bonne.
-5. Dans le dossier `plugins` de Jellyfin, ouvrez celui de cette version, puis `meta.json`, et mettez `"autoUpdate": false`. Sans cela, Jellyfin réinstalle la version la plus récente dès son démarrage.
-6. Redémarrez Jellyfin.
+1. Dans le plugin, ouvrez **Other** et choisissez **Download a backup**.
+2. Si l'onglet **Home** du plugin a une rangée d'épisodes à venir, retirez-la d'abord. Une version antérieure à la 0.71 ne peut pas enregistrer un écran d'accueil qui en a une.
+3. Si vous aviez ajouté l'adresse des versions de test, retirez-la.
+4. Dans **Extensions**, ouvrez **Streamyfin**, choisissez **Désinstaller**, puis redémarrez Jellyfin.
+5. Rouvrez **Streamyfin**, sous **Disponible**. Dans **Historique des révisions**, ouvrez la version voulue et choisissez **Installer**. Les versions récentes y sont deux fois, une par version de Jellyfin : prenez l'une ou l'autre, votre serveur installe la bonne.
+6. Dans le dossier `plugins` de Jellyfin, ouvrez celui de cette version, puis `meta.json`, et mettez `"autoUpdate": false`. Sans cela, Jellyfin réinstalle la version la plus récente dès son démarrage.
+7. Redémarrez Jellyfin.
 
 Cette version reste en place jusqu'à ce que vous en installiez une autre vous-même, depuis la même page.
 
-Revenir à la 0.70 garde vos réglages et vos groupes, sauf ce que seule la 0.71 connaît : les réglages des livres audio, **Player gestures**, **Chromecast quality** et **Cast receiver**. La 0.70 les ignore, et les efface la première fois que vous enregistrez. Pour les retrouver plus tard, [faites une sauvegarde](./backup.md) avant de revenir en arrière.
+Revenir à la 0.70 garde vos réglages et vos groupes, sauf ce que seule la 0.71 connaît : les réglages des livres audio, **Player gestures**, **Chromecast quality** et **Cast receiver**. La 0.70 les ignore, et les efface la première fois que vous enregistrez. De retour en 0.71, [restaurez votre sauvegarde](./backup.md#restore) pour les retrouver.
 
 Pour savoir ce que vous gardez en revenant à la 0.68, lisez [les instructions du plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810), en anglais.
