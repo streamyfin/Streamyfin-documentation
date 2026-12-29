@@ -42,7 +42,7 @@ The TV takes 100 songs at a time. With a longer queue, open the app now and then
 
 ## Try the beta of the receiver
 
-What runs on the TV is a small Streamyfin app, the receiver. Its beta version adds changes to the queue on the TV, the playback speed of music and a sleep timer that goes on without the phone. It gets every change first and can break. To use it, open **Settings**, **Quality**, then choose **Beta** in [**Cast receiver**](./settings.md#castReceiverChannel).
+What runs on the TV is a small Streamyfin app, the receiver. Its beta version adds changes to the queue on the TV, the playback speed of audiobooks and a sleep timer that goes on without the phone. It gets every change first and can break. To use it, open **Settings**, **Quality**, then choose **Beta** in [**Cast receiver**](./settings.md#castReceiverChannel).
 
 ## When it does not work
 
