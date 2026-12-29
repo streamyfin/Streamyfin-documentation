@@ -67,6 +67,15 @@ bun run impact app v0.55.2
 
 Replace `v0.55.2` with the new tag, and `app` with `plugin` for the plugin. Review those pages, then change `pinned-versions.json`.
 
+A new version of the app can touch many pages. To review them in several pull requests, give each finished page its own version in `sources.yml`:
+
+```yaml
+app/connect:
+  app-version: v0.56.0
+```
+
+The tests then read the sources of that page at that tag, and `bun run impact` no longer lists it. The last pull request changes `pinned-versions.json` and removes every `app-version`.
+
 Every Monday, a workflow looks for a new version of both, for cited files that left `develop`, and for links that no longer answer. It keeps one issue up to date with what it finds, under the label `watch`. This shows the text without touching the issue:
 
 ```bash

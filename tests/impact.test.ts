@@ -52,6 +52,16 @@ test('pages that follow develop are skipped', () => {
   expect(pages()).not.toContain('contribute/app');
 });
 
+test('a page already written for the new version is not listed', () => {
+  const ahead = {
+    'app/one': {...sources['app/one'], 'app-version': 'new'},
+    'app/four': sources['app/four'],
+  };
+  expect(impact(read, 'old', 'new', ahead, 'app').map(({page}) => page)).toEqual(
+    ['app/four'],
+  );
+});
+
 test('only the sources of the asked repository count', () => {
   expect(pages()).not.toContain('plugin/one');
 });
