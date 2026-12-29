@@ -28,7 +28,7 @@ Quand quelqu'un est dans deux groupes qui règlent la même chose, le groupe don
 
 Un réglage absent de la liste du groupe suit ce que vous avez choisi pour tout le monde.
 
-Pour libérer dans un groupe un réglage verrouillé pour tous, ajoutez-le et laissez-le sur **Suggested**.
+Pour libérer dans un groupe un réglage verrouillé pour tous, ajoutez-le et laissez-le sur **Suggested**. **Chromecast quality** n'a que **Locked** : donnez plutôt une autre valeur au groupe.
 
 ## Un seul utilisateur
 
@@ -45,7 +45,7 @@ Pour un utilisateur, la page montre aussi ce qu'il a coupé lui-même dans l'app
 ## Revenir en arrière
 
 - Pour retirer un réglage, utilisez la croix sur sa ligne.
-- Pour retirer un groupe, choisissez **Delete this group**. Ses membres retrouvent les réglages de tout le monde.
+- Pour retirer un groupe, choisissez **Delete this group**. Ses membres gardent ce que leur donnent leurs autres groupes et leurs propres réglages, et retrouvent pour le reste les réglages de tout le monde.
 - Pour un utilisateur, le même bouton retire tout ce que vous avez choisi pour lui. Il demande d'abord confirmation.
 
 Une valeur verrouillée disparaît à la prochaine actualisation de l'application. Une valeur proposée reste sur les appareils qui l'ont reçue, jusqu'à ce que la personne la change ou que vous en proposiez une autre.

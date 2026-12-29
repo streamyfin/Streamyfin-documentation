@@ -32,7 +32,7 @@ The TV takes 100 songs at a time. With a longer queue, open the app now and then
 ## What to expect
 
 - Where you stop is saved, as on your phone. You find the video in **Continue watching** on all your devices.
-- The next episode starts by itself if [**Auto-play next episode**](./settings.md#autoPlayNextEpisode) is on.
+- The next episode starts by itself if [**Auto-play next episode**](./settings.md#autoPlayNextEpisode) is on. The TV cannot ask **Are you still watching?**, so it stops where [the app would have asked](./settings.md#stillWatchingPreset): start the next one yourself.
 - The quality is **Auto**: it follows the speed that your phone measures with your server. On a Chromecast stick, it stays at 7 Mb/s or less, because the stick freezes on heavier videos. To choose it yourself, for every Chromecast or for a single one, open **Settings**, **Quality**, then [**Remote playback quality**](./settings.md#remotePlaybackQuality). The quality chosen on the page of a movie is for your phone only.
 - Streamyfin asks the Chromecast what it can play. Your server converts the rest, and always converts or repackages an MKV file. The sound is in stereo, except Dolby Digital when your device accepts it.
 - A video that you have downloaded plays on your phone. To cast it, open its page while you are connected to your server.

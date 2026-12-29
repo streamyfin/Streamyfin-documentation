@@ -28,7 +28,7 @@ When someone is in two groups that both set the same thing, the group with the h
 
 A setting that is not in the list of the group follows what you chose for everyone.
 
-To free a setting for the group when it is locked for everyone, add it and leave it on **Suggested**.
+To free a setting for the group when it is locked for everyone, add it and leave it on **Suggested**. **Chromecast quality** only has **Locked**: give the group another value instead.
 
 ## One user
 
@@ -45,7 +45,7 @@ For one user, the page also shows what they turned off themselves in the app. Yo
 ## Undo
 
 - To remove one setting, use the cross on its line.
-- To remove a group, choose **Delete this group**. Its members go back to what everyone has.
+- To remove a group, choose **Delete this group**. Its members keep what their other groups and their own settings give them, and otherwise go back to what everyone has.
 - For one user, the same button removes everything you chose for them. It asks first.
 
 A locked value goes away at the next refresh of the app. A suggested value stays on the devices that received it, until the person changes it or you suggest another.

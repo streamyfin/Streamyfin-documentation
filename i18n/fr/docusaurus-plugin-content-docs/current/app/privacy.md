@@ -9,7 +9,7 @@ Streamyfin n'a ni comptes ni serveur à lui. L'application parle à votre serveu
 
 Votre serveur reçoit votre nom d'utilisateur et votre mot de passe quand vous vous connectez, le nom de votre appareil, la version de l'application, ce que vous lisez et où vous vous arrêtez. La personne qui gère le serveur peut voir ce que vous lisez.
 
-Quand vous vous déconnectez, l'application demande aussi à votre serveur de terminer la session, et sa clé ne marche plus. Elle ne garde la session que pour un compte enregistré avec **Aucune protection** ou avec un **Code PIN**, pour vous reconnecter avec.
+Quand vous vous déconnectez, l'application demande aussi à votre serveur de terminer la session, et sa clé ne marche plus. Si votre serveur ne répond pas à ce moment-là, la clé y reste valable. L'application ne garde la session que pour un compte enregistré avec **Aucune protection** ou avec un **Code PIN**, pour vous reconnecter avec.
 
 ## Les services que vous ajoutez
 

@@ -61,4 +61,4 @@ Aucune application ne lit encore **Episodes to keep**, **Download over** et **De
 
 ## Quand deux administrateurs changent quelque chose
 
-Si quelqu'un d'autre a enregistré pendant que votre page était ouverte, votre enregistrement est refusé et rien n'est perdu. La page montre ce que l'autre personne a changé et garde vos propres changements. Choisissez de nouveau **Save changes** pour enregistrer les deux.
+Si quelqu'un d'autre a enregistré pendant que votre page était ouverte, votre enregistrement est refusé. La page montre ce que l'autre personne a changé et garde vos propres changements. Choisissez de nouveau **Save changes** pour enregistrer les deux. Si vous avez changé le même réglage, le vôtre remplace le sien.

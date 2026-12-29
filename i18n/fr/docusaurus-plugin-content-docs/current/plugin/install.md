@@ -51,6 +51,8 @@ Pour arrêter, retirez ce dépôt. Vous gardez la version de test jusqu'à la pr
 1. Si l'onglet **Home** du plugin a une rangée d'épisodes à venir, retirez-la d'abord. Une version antérieure à la 0.71 ne peut pas enregistrer un écran d'accueil qui en a une.
 2. Si vous aviez ajouté l'adresse des versions de test, retirez-la.
 3. Dans **Extensions**, ouvrez **Streamyfin**, choisissez **Désinstaller**, puis redémarrez Jellyfin.
-4. Rouvrez **Streamyfin**, sous **Disponible**. Dans **Historique des révisions**, ouvrez la version voulue, choisissez **Installer**, puis redémarrez Jellyfin.
+4. Rouvrez **Streamyfin**, sous **Disponible**. Dans **Historique des révisions**, ouvrez la version voulue et choisissez **Installer**.
+5. Dans le dossier `plugins` de Jellyfin, ouvrez celui de cette version, puis `meta.json`, et mettez `"autoUpdate": false`. Sans cela, Jellyfin réinstalle la version la plus récente dès son démarrage.
+6. Redémarrez Jellyfin.
 
-Jellyfin réinstalle la version la plus récente à son prochain démarrage ou à sa prochaine recherche de mises à jour. Pour l'éviter, et pour savoir ce que vous gardez en revenant à la 0.68, lisez [les instructions du plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810), en anglais.
+Pour savoir ce que vous gardez en revenant à la 0.68, lisez [les instructions du plugin](https://github.com/streamyfin/jellyfin-plugin-streamyfin#going-back-to-06810), en anglais.
