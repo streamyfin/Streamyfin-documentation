@@ -7,7 +7,7 @@ Quand une vidéo arrive à son intro ou à son générique, l'application peut a
 
 ## Choisir ce qui se passe
 
-1. Ouvrez **Paramètres**, puis **Saut des segments**.
+1. Ouvrez **Réglages**, puis **Saut des segments**.
 2. Pour chaque sorte de passage, choisissez :
    - **Demander avant de passer** : un bouton s'affiche tant que dure le passage. C'est le choix de départ.
    - **Passer** : l'application le passe toute seule et affiche un court message.

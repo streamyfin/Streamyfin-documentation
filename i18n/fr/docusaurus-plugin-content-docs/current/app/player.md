@@ -12,7 +12,7 @@ L'application a deux lecteurs. Ils lisent les mêmes fichiers avec le même mote
 - **Natif (recommandé)** est le lecteur par défaut sur iPhone et iPad.
 - **Classique** est le lecteur par défaut sur Android.
 
-Pour changer, ouvrez **Paramètres**, puis **Lecteur vidéo**, et choisissez sur la ligne **Lecteur vidéo**. Si la lecture se passe mal, essayer l'autre est un bon premier geste.
+Pour changer, ouvrez **Réglages**, puis **Lecteur vidéo**, et choisissez sur la ligne **Lecteur vidéo**. Si la lecture se passe mal, essayer l'autre est un bon premier geste.
 
 **Classique** a ses trois points en haut à gauche :
 
@@ -55,9 +55,9 @@ Les autres choix sont dans des menus :
 | Pincer | | Remplir l'écran, ou voir toute l'image |
 | Double appui sur un côté | | Saut en arrière ou en avant, une fois activé |
 
-Chaque geste a son interrupteur dans **Paramètres**, puis **Gestes et commandes**. **Player gestures**, en haut et pas encore traduit, les désactive tous d'un coup : un appui affiche toujours les commandes. **Vitesse de l'appui long** règle la vitesse de l'appui long, le double de la normale au départ. **Pincer pour zoomer** et **Double appui pour naviguer** n'apparaissent que si **Natif** est votre lecteur, et le double appui est désactivé au départ.
+Chaque geste a son interrupteur dans **Réglages**, puis **Gestes et commandes**. **Player gestures**, en haut et pas encore traduit, les désactive tous d'un coup : un appui affiche toujours les commandes. **Vitesse de l'appui long** règle la vitesse de l'appui long, le double de la normale au départ. **Pincer pour zoomer** et **Double appui pour naviguer** n'apparaissent que si **Natif** est votre lecteur, et le double appui est désactivé au départ.
 
-Un saut avance de 30 secondes ou recule de 10 secondes. Pour changer ces durées, utilisez **Durée de saut en avant** et **Durée de retour en arrière** dans **Paramètres**, puis **Lecture**.
+Un saut avance de 30 secondes ou recule de 10 secondes. Pour changer ces durées, utilisez **Durée de saut en avant** et **Durée de retour en arrière** dans **Réglages**, puis **Lecture**.
 
 ## Qualité {#quality}
 
@@ -67,7 +67,7 @@ Un saut avance de 30 secondes ou recule de 10 secondes. Pour changer ces durées
 - **Max** ne met pas de limite : vous recevez le fichier tel quel, sauf si votre appareil ne peut pas le lire.
 - Avec les autres, de 8 Mb/s à 250 Kb/s, le serveur convertit pendant la lecture les vidéos qui dépassent la limite : moins de données, mais plus de travail pour le serveur.
 
-Vous pouvez choisir avant la lecture, sur la page du film ou de l'épisode, ou pendant la lecture. **Qualité par défaut**, dans **Paramètres**, puis **Qualité**, fixe le point de départ de toutes les vidéos, et les lignes en dessous [changent la façon de faire d'**Auto**](./settings.md#defaultBitrate). Une vidéo téléchargée n'a pas de menu de qualité.
+Vous pouvez choisir avant la lecture, sur la page du film ou de l'épisode, ou pendant la lecture. **Qualité par défaut**, dans **Réglages**, puis **Qualité**, fixe le point de départ de toutes les vidéos, et les lignes en dessous [changent la façon de faire d'**Auto**](./settings.md#defaultBitrate). Une vidéo téléchargée n'a pas de menu de qualité.
 
 Avant la version 0.56.0, le choix de départ était **Max**. La mise à jour l'a remplacé une fois par **Auto**. Si vous préférez **Max**, choisissez-la de nouveau et elle reste.
 
@@ -75,7 +75,7 @@ Si une vidéo s'arrête encore souvent pour charger, essayez une qualité plus b
 
 ## Vitesse
 
-**Vitesse** va de 0.25x à 3x dans **Classique** et jusqu'à 2x dans **Natif**. La vitesse choisie reste pour les vidéos suivantes. C'est le même réglage que **Vitesse de lecture par défaut** dans **Paramètres**, puis **Lecture**.
+**Vitesse** va de 0.25x à 3x dans **Classique** et jusqu'à 2x dans **Natif**. La vitesse choisie reste pour les vidéos suivantes. C'est le même réglage que **Vitesse de lecture par défaut** dans **Réglages**, puis **Lecture**.
 
 ## Chapitres
 
@@ -87,7 +87,7 @@ Vers la fin d'un épisode, le lecteur annonce le suivant, qui démarre tout seul
 
 Après une heure et demie et trois épisodes démarrés tout seuls, l'application demande **Êtes-vous toujours là ?** à la place.
 
-Les deux se règlent dans **Paramètres**, puis **Lecture** : [**Lecture automatique de l'épisode suivant**](./settings.md#autoPlayNextEpisode), et la ligne en dessous, [qui fixe quand l'application pose la question](./settings.md#stillWatchingPreset).
+Les deux se règlent dans **Réglages**, puis **Lecture** : [**Lecture automatique de l'épisode suivant**](./settings.md#autoPlayNextEpisode), et la ligne en dessous, [qui fixe quand l'application pose la question](./settings.md#stillWatchingPreset).
 
 ## Quand vous quittez l'application
 
