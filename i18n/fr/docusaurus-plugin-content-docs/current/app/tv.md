@@ -24,7 +24,8 @@ Pour changer cela, ouvrez **Réglages**. Sous **Apparence** :
 
 | Bouton | Ce qu'il fait |
 | --- | --- |
-| Gauche ou droite | Saute en arrière ou en avant |
+| Gauche ou droite, commandes masquées | Saute en arrière ou en avant |
+| Gauche ou droite, commandes affichées | Passe d'un bouton à l'autre. Sur la barre de progression, avance ou recule dans la vidéo |
 | Haut ou bas | Affiche les commandes |
 | Lecture/pause | Met en pause ou reprend, même quand les commandes sont masquées |
 | Retour | Masque les commandes. Appuyez encore pour quitter la vidéo : l'application demande d'abord |
