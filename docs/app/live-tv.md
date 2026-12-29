@@ -5,6 +5,14 @@ description: Watch the TV channels of your Jellyfin server, read the guide, and 
 
 If your server has live TV, open it from **Library**, like any other library. The channels come from your server: Streamyfin does not provide any. If you do not see live TV, the person who runs the server has not set it up, or your account does not have access to it.
 
+:::warning[Many channels do not play for now]
+
+The video loads without end, or stops with an error, even if the channel works in other Jellyfin apps. This is [a known problem](https://github.com/streamyfin/streamyfin/issues/2794), and the next version of the app fixes it.
+
+Until then, open the page of a program and choose a lower quality before you play it. When your server converts the channel, it can play.
+
+:::
+
 ## On a phone or a tablet
 
 The first tab shows what is **On now**, then the next shows, movies, sports, programs for children and news. Tap a program to open its page, then play it.
