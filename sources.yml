@@ -210,6 +210,73 @@ app/tv:
     - translations/en.json#home.settings.video_player
   # Tried on Android TV, not on Apple TV.
   check: [code, build]
+app/music:
+  app:
+    - app/(auth)/(tabs)/(libraries)/music/[libraryId]/_layout.tsx
+    - app/(auth)/(tabs)/(libraries)/music/[libraryId]/playlists.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/album/[albumId].tsx
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/artist/[artistId].tsx
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/playlist/[playlistId].tsx
+    - app/(auth)/(tabs)/(search)/index.tsx
+    - app/(auth)/now-playing.tsx
+    - app/(auth)/(tabs)/(home)/settings/music/page.tsx
+    - components/common/TouchableItemRouter.tsx
+    - components/library/TVLibraries.tsx
+    - components/music/MiniPlayerBar.tsx
+    - components/music/MusicTrackItem.tsx
+    - components/music/TrackOptionsSheet.tsx
+    - providers/AudioStorage/index.ts
+    - providers/MusicPlayerProvider.tsx
+    - translations/en.json#music
+    - translations/en.json#home.settings.music
+    - translations/en.json#home.settings.storage
+  check: [code, build]
+app/live-tv:
+  app:
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/_layout.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/channels.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/guide.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/programs.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/recordings.tsx
+    - components/livetv/LiveTVGuideRow.tsx
+    - components/livetv/TVChannelsGrid.tsx
+    - components/livetv/TVLiveTVGuide.tsx
+    - components/livetv/TVLiveTVPage.tsx
+    - utils/jellyfin/media/getStreamUrl.ts
+    - translations/en.json#live_tv
+  # The warning goes away once the app sends the ID of the open stream (streamyfin/streamyfin#2365).
+  check: [code, build]
+app/seerr:
+  app:
+    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/seerr/page.tsx
+    - components/seerr/RequestModal.tsx
+    - components/seerr/SeerrAutoLogin.tsx
+    - components/seerr/discover/RecentRequestsSlide.tsx
+    - components/series/SeerrSeasons.tsx
+    - components/settings/Seerr.tsx
+    - hooks/useSeerr.ts
+    - hooks/useSeerrRequestOffer.ts
+    - utils/seerr/requestCard.ts
+    - utils/seerrQuickConnect.ts
+    - translations/en.json#seerr
+    - translations/en.json#home.settings.plugins.seerr
+  check: [code, build]
+app/integrations:
+  app:
+    - README.md
+    - app/(auth)/(tabs)/_layout.tsx
+    - app/(auth)/(tabs)/(home)/settings/plugins/page.tsx
+    - app/(auth)/(tabs)/(home)/settings/plugins/streamystats/page.tsx
+    - app/(auth)/(tabs)/(home)/settings/plugins/marlin-search/page.tsx
+    - app/(auth)/(tabs)/(search)/index.tsx
+    - components/home/StreamystatsPromotedWatchlists.tsx
+    - components/home/StreamystatsRecommendations.tsx
+    - components/settings/KefinTweaks.tsx
+    - components/settings/PluginSettings.tsx
+    - utils/atoms/filters.ts
+    - translations/en.json#home.settings.plugins
+    - translations/en.json#watchlists
+  check: [code, build]
 
 plugin/index:
   plugin: [README.md]

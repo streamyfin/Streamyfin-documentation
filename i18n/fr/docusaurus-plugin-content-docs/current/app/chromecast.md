@@ -14,7 +14,7 @@ Depuis un téléphone ou une tablette, Streamyfin peut lire un film, un épisode
 
 Pendant la lecture, le bouton Cast ouvre les commandes.
 
-## Caster de la musique
+## Caster de la musique {#cast-music}
 
 Ouvrez le morceau en cours et appuyez sur le bouton Cast qui s'y trouve. La file d'attente suit, mais seulement ses 100 premiers morceaux. Si le vôtre vient plus loin dans la file, c'est le 100e morceau qui est lu.
 
