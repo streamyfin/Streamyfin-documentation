@@ -7,7 +7,7 @@ description: Choose the subtitles and the language, keep your choice for the nex
 
 Tap the video, open the menu of the player and pick a track under **Subtitles** or **Audio**. You can also choose before you play, on the page of the movie or the episode.
 
-If the subtitles come too early or too late, use **Subtitle sync** in the subtitles menu of [the **Native** player](./player.md): a positive value shows them later. In its audio menu, **Audio sync** does the same for the sound. **Classic** has neither.
+If the subtitles come too early or too late, use **Subtitle sync**, in the subtitles menu of [the **Native** player](./player.md) or in the only menu of **Classic**: a positive value shows them later. For the sound, the audio menu of **Native** has **Audio sync**. **Classic** does not have it.
 
 ## Choose once for every video
 
@@ -23,6 +23,8 @@ Open **Settings**, then **Audio & subtitles**:
 | **Always** | Always, in your language if there is one |
 | **Only forced** | Only the forced ones, such as the translation of a sign or a foreign line |
 | **None** | Never |
+
+Some files have two tracks in the same language: a full one, and a forced one for the foreign lines only. **Smart** and **Always** take the full one.
 
 ## Keep a choice from one episode to the next
 
@@ -54,4 +56,4 @@ The search goes through your server, which has to be ready for it:
 
 A subtitle found this way is saved on the server, for everyone.
 
-When your server has no such provider or finds nothing, or when your account is not allowed to search, the app can ask OpenSubtitles itself. Create a free API key on [opensubtitles.com](https://www.opensubtitles.com/en/consumers) and enter it at the bottom of **Audio & subtitles**. **Search OpenSubtitles**, in **Settings**, then **Plugins**, must stay on, as it is at first. Subtitles found this way are not saved on the server. On a phone or tablet, they only last until you close the video: next time, search again.
+When your server has no such provider or finds nothing, or when your account is not allowed to search, the app can ask OpenSubtitles itself. Create a free API key on [opensubtitles.com](https://www.opensubtitles.com/en/consumers) and enter it at the bottom of **Audio & subtitles**. **Search OpenSubtitles**, just above, must stay on, as it is at first. Subtitles found this way are not saved on the server. On a phone or tablet, they only last until you close the video: next time, search again.

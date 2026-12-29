@@ -98,41 +98,49 @@ app/home-and-libraries:
   # iPhone and iPad were not checked: Android phone only.
   check: [code, build]
 app/player:
+  app-version: v0.56.0
   app:
-    - app/(auth)/player/direct-player.tsx
-    - components/BitrateSelector.tsx
     - components/PlaybackSpeedSelector.tsx
-    - components/video-player/controls/BottomControls.tsx
     - components/video-player/controls/Controls.tsx
     - components/video-player/controls/GestureOverlay.tsx
     - components/video-player/controls/HeaderControls.tsx
     - components/video-player/controls/TechnicalInfoOverlay.tsx
     - components/video-player/controls/dropdown/DropdownView.tsx
-    - modules/mpv-player/ios/NativePlayer/Views/TechnicalInfoOverlay.swift
-    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/CenterControls.kt
-    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/TechnicalInfoOverlay.kt
-    - utils/jellyfin/playMethod.ts
-    - modules/mpv-player/ios/NativePlayer/Views/PlayerControlsRootView.swift
-    - modules/mpv-player/ios/NativePlayer/Views/PlayerTopBar.swift
+    - constants/Bitrate.ts
+    - constants/Playback.ts
+    - constants/StillWatching.ts
     - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/GesturePlane.kt
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/PlayerMenus.kt
     - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/PlayerTopBar.kt
-    - components/settings/GestureControls.tsx
-    - components/settings/MediaToggles.tsx
-    - components/settings/VideoPlayerSelector.tsx
-    - components/settings/PlaybackControlsSettings.tsx
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/TechnicalInfoOverlay.kt
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/PiPController.kt
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/playback/PlaybackService.kt
+    - modules/mpv-player/ios/ExternalDisplay/ExternalDisplayCoordinator.swift
+    - modules/mpv-player/ios/NativePlayer/Views/PlayerControlsRootView.swift
+    - modules/mpv-player/ios/NativePlayer/Views/PlayerMenus.swift
+    - modules/mpv-player/ios/NativePlayer/Views/PlayerTopBar.swift
+    - modules/mpv-player/ios/NativePlayer/Views/TechnicalInfoOverlay.swift
+    - utils/adaptiveAuto.ts
     - utils/atoms/settings.ts
+    - utils/bitrate.ts
+    - utils/jellyfin/playMethod.ts
+    - utils/nativePlayer/buildNativePlayerConfig.ts
+    - utils/playerGestures.ts
+    - utils/settings/layout.ts
     - translations/en.json#player
     - translations/en.json#chapters
     - translations/en.json#home.settings.gesture_controls
+    - translations/en.json#home.settings.quality
     - translations/en.json#home.settings.video_player
-  # iPhone and iPad were not checked: Android phone only.
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet, and the pictures show 0.55.2.
+  check: [code]
 app/subtitles-and-audio:
+  app-version: v0.56.0
   app:
+    - app/(auth)/player/direct-player.tsx
     - components/MediaSourceButton.tsx
-    - components/settings/SubtitleToggles.tsx
-    - components/settings/PluginSettings.tsx
     - components/settings/SubtitlePreview.tsx
+    - components/video-player/controls/dropdown/DropdownView.tsx
     - components/video-player/controls/hooks/useAutoSubtitlesOnMute.ts
     - hooks/useRemoteSubtitles.ts
     - utils/autoSubtitleOnMute.ts
@@ -141,22 +149,23 @@ app/subtitles-and-audio:
     - utils/jellyfin/subtitleSearchAccess.ts
     - utils/opensubtitles/api.ts
     - utils/seriesTrackMemory.ts
+    - utils/settings/layout.ts
     - translations/en.json#home.settings.subtitles
-    - translations/en.json#home.settings.plugins
     - translations/en.json#home.settings.audio
-  # iPhone and iPad were not checked: Android phone only.
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/skip-segments:
+  app-version: v0.56.0
   app:
-    - app/(auth)/(tabs)/(home)/settings/segment-skip/page.tsx
     - components/video-player/controls/Controls.tsx
     - components/video-player/controls/Controls.tv.tsx
     - components/video-player/controls/SkipSegmentOverlay.tsx
     - hooks/useMediaSegments.ts
     - hooks/useSegmentSkipper.ts
     - utils/segments.ts
-  # iPhone and iPad were not checked: Android phone only.
-  check: [code, build]
+    - utils/settings/layout.ts
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/downloads:
   app-version: v0.56.0
   app:

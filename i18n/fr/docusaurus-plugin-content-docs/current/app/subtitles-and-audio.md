@@ -7,7 +7,7 @@ description: Choisir les sous-titres et la langue, garder son choix pour les vid
 
 Appuyez sur la vidéo, ouvrez le menu du lecteur et choisissez une piste sous **Sous-titres** ou **Audio**. Vous pouvez aussi choisir avant la lecture, sur la page du film ou de l'épisode.
 
-Si les sous-titres arrivent trop tôt ou trop tard, utilisez **Synchro des sous-titres** dans le menu des sous-titres du [lecteur **Natif**](./player.md) : une valeur positive les affiche plus tard. Dans son menu audio, **Synchro audio** fait la même chose pour le son. **Classique** n'a ni l'un ni l'autre.
+Si les sous-titres arrivent trop tôt ou trop tard, utilisez **Synchro des sous-titres**, dans le menu des sous-titres du [lecteur **Natif**](./player.md) ou dans le seul menu de **Classique** : une valeur positive les affiche plus tard. Pour le son, le menu audio de **Natif** a **Synchro audio**. **Classique** ne l'a pas.
 
 ## Choisir une fois pour toutes les vidéos
 
@@ -23,6 +23,8 @@ Ouvrez **Paramètres**, puis **Audio et sous-titres** :
 | **Toujours** | Toujours, dans votre langue si elle existe |
 | **Forcés seulement** | Seulement les sous-titres forcés, comme la traduction d'un panneau ou d'une réplique étrangère |
 | **Aucun** | Jamais |
+
+Certains fichiers ont deux pistes dans la même langue : une complète, et une forcée pour les seules répliques étrangères. **Intelligent** et **Toujours** prennent la complète.
 
 ## Garder un choix d'un épisode à l'autre
 
@@ -54,4 +56,4 @@ La recherche passe par votre serveur, qui doit être prêt :
 
 Des sous-titres trouvés ainsi sont enregistrés sur le serveur, pour tout le monde.
 
-Quand votre serveur n'a pas de tel fournisseur ou ne trouve rien, ou quand votre compte n'a pas le droit de chercher, l'application peut interroger OpenSubtitles elle-même. Créez une clé API gratuite sur [opensubtitles.com](https://www.opensubtitles.com/en/consumers) et saisissez-la en bas de **Audio et sous-titres**. **Rechercher sur OpenSubtitles**, dans **Paramètres**, puis **Extensions**, doit rester activé, comme au départ. Les sous-titres trouvés ainsi ne sont pas enregistrés sur le serveur. Sur téléphone et tablette, ils ne durent que jusqu'à la fermeture de la vidéo : la fois suivante, refaites la recherche.
+Quand votre serveur n'a pas de tel fournisseur ou ne trouve rien, ou quand votre compte n'a pas le droit de chercher, l'application peut interroger OpenSubtitles elle-même. Créez une clé API gratuite sur [opensubtitles.com](https://www.opensubtitles.com/en/consumers) et saisissez-la en bas de **Audio et sous-titres**. **Rechercher sur OpenSubtitles**, juste au-dessus, doit rester activé, comme au départ. Les sous-titres trouvés ainsi ne sont pas enregistrés sur le serveur. Sur téléphone et tablette, ils ne durent que jusqu'à la fermeture de la vidéo : la fois suivante, refaites la recherche.
