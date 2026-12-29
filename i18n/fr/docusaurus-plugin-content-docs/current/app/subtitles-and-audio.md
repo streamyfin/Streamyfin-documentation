@@ -11,7 +11,7 @@ Si les sous-titres arrivent trop tôt ou trop tard, utilisez **Synchro des sous-
 
 ## Choisir une fois pour toutes les vidéos
 
-Ouvrez **Paramètres**, puis **Audio et sous-titres** :
+Ouvrez **Réglages**, puis **Audio et sous-titres** :
 
 - **Langue audio** et **Langue des sous-titres** sont les langues à chercher en premier. **Langue originale**, pour l'audio, garde la langue dans laquelle le titre a été tourné. Il faut Jellyfin 12 ou plus récent.
 - **Mode des sous-titres** dit quand les sous-titres s'activent tout seuls :
