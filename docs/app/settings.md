@@ -332,7 +332,7 @@ Default: 8. Phone and TV. Key: `subtitleBackgroundPadding`
 
 ### OpenSubtitles {#openSubtitlesApiKey}
 
-Your own OpenSubtitles API key. The app uses it to search for subtitles when the server cannot.
+Your own OpenSubtitles API key, or the one your server gives to everyone. The app uses it to search for subtitles when the server cannot.
 
 Default: empty. Phone and TV. Key: `openSubtitlesApiKey`
 
@@ -488,7 +488,7 @@ Default: on. Phone and TV. Key: `wikidataAwardsEnabled`
 
 ### Search OpenSubtitles {#openSubtitlesEnabled}
 
-Lets the app search OpenSubtitles directly. Nothing is sent until you enter an API key.
+Lets the app search OpenSubtitles directly. Nothing is sent while the app has no API key.
 
 Default: on. Phone and TV. Key: `openSubtitlesEnabled`
 
