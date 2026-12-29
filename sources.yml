@@ -545,6 +545,43 @@ plugin/targeting:
     - Jellyfin.Plugin.Streamyfin/Pages/Targeting/index.html
     - Jellyfin.Plugin.Streamyfin/Pages/Targeting/index.js
   check: [code]
+plugin/home-screen:
+  app:
+    - components/home/Home.tsx
+    - components/home/Home.tv.tsx
+    - utils/customHomeSection.ts
+  plugin:
+    - README.md
+    - Jellyfin.Plugin.Streamyfin/Pages/Home/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/Home/index.js
+    - Jellyfin.Plugin.Streamyfin/Pages/home-editor.js
+    - Jellyfin.Plugin.Streamyfin/Pages/home-examples.json
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/Sections.cs
+    - Jellyfin.Plugin.Streamyfin/Api/StreamyfinController.cs
+  check: [code]
+plugin/notifications:
+  plugin:
+    - NOTIFICATIONS.md
+    - Jellyfin.Plugin.Streamyfin/Pages/Notifications/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/Notifications/index.js
+    - Jellyfin.Plugin.Streamyfin/Configuration/Notifications/Notifications.cs
+    - Jellyfin.Plugin.Streamyfin/Resources/Strings.resx
+  check: [code]
+plugin/send-notifications:
+  plugin:
+    - NOTIFICATIONS.md
+    - Jellyfin.Plugin.Streamyfin/Api/StreamyfinController.cs
+    - Jellyfin.Plugin.Streamyfin/PushNotifications/Models/Notification.cs
+    - Jellyfin.Plugin.Streamyfin/PushNotifications/SeerrNotificationMapper.cs
+  check: [code]
+plugin/integrations:
+  plugin:
+    - README.md
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/Settings.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/SettingsResolver.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/SearchEngineRule.cs
+    - Jellyfin.Plugin.Streamyfin/Integrations/IntegrationProbe.cs
+  check: [code]
 
 contribute/index:
   ref: develop

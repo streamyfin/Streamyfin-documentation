@@ -11,11 +11,9 @@ L'application fonctionne sans lui. On peut alors se connecter, regarder, téléc
 
 - Les réglages de l'application, pour tous. Vous proposez une valeur ou vous la verrouillez, et elle arrive sur chaque appareil. Voir [Régler l'application pour tous](./app-settings.md).
 - Des réglages différents pour certains. Un groupe, ou un seul utilisateur, peut avoir ses propres valeurs. Voir [Des réglages différents pour un groupe ou un utilisateur](./targeting.md).
-- Votre propre écran d'accueil. Vous choisissez les rangées de l'**Accueil** de l'application, et leur ordre.
-- Des notifications. Les nouveaux films et épisodes, ce que les gens regardent, et des alertes pour les administrateurs. Elles arrivent [sur un téléphone ou une tablette](../app/notifications.md).
-- D'autres services. Vous donnez une seule fois l'adresse de Seerr, de Streamystats ou de Marlin, et personne n'a à la taper.
-
-Les guides de l'écran d'accueil, des notifications et des autres services ne sont pas encore écrits. D'ici là, lisez [le guide des notifications](https://github.com/streamyfin/jellyfin-plugin-streamyfin/blob/main/NOTIFICATIONS.md) et [les exemples](https://github.com/streamyfin/jellyfin-plugin-streamyfin#configuration-examples) dans son dépôt, en anglais.
+- Votre propre écran d'accueil. Vous choisissez les rangées de l'**Accueil** de l'application, et leur ordre. Voir [Composer l'écran d'accueil](./home-screen.md).
+- Des notifications. Les nouveaux films et épisodes, ce que les gens regardent, et des alertes pour les administrateurs. Elles arrivent [sur un téléphone ou une tablette](../app/notifications.md). Voir [Choisir ce que votre serveur annonce](./notifications.md).
+- D'autres services. Vous donnez une seule fois l'adresse de Seerr, de Streamystats ou de Marlin, et personne n'a à la taper. Voir [Brancher Seerr, Streamystats et Marlin](./integrations.md).
 
 ## Ce qu'il vous faut
 

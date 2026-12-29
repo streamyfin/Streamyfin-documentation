@@ -53,6 +53,10 @@ const sidebars: SidebarsConfig = {
     'plugin/install',
     'plugin/app-settings',
     'plugin/targeting',
+    'plugin/home-screen',
+    'plugin/notifications',
+    'plugin/send-notifications',
+    'plugin/integrations',
   ],
   contribute: [
     'contribute/index',

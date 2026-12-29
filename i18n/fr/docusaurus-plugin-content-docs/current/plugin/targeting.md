@@ -34,7 +34,7 @@ Pour libérer dans un groupe un réglage verrouillé pour tous, ajoutez-le et la
 
 Choisissez la personne à côté de **One user**, puis ajoutez des réglages de la même façon. Sa liste ne remplace rien d'autre : ce qui n'y est pas suit ses groupes, puis tout le monde.
 
-## Leurs notifications
+## Leurs notifications {#their-notifications}
 
 Un groupe ou un utilisateur peut aussi recevoir d'autres notifications que les autres. Sous **What these people are told**, choisissez pour chaque événement **Follows the level above** (comme le niveau au-dessus), **Send it to them** (l'envoyer) ou **Do not send it** (ne pas l'envoyer).
 
