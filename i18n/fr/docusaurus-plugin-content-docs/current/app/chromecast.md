@@ -23,10 +23,10 @@ Ouvrez le morceau en cours et appuyez sur le bouton Cast qui s'y trouve. La file
 - L'endroit où vous vous arrêtez n'est pas enregistré. Une vidéo démarre là où vous l'aviez laissée, mais ce que vous regardez sur le Chromecast ne compte pas : **Continuer à regarder** reste comme avant.
 - L'épisode suivant ne démarre pas tout seul, et il n'y a pas de bouton pour passer les intros ou les génériques.
 - La qualité monte jusqu'à 16 Mb/s.
-- Votre serveur convertit la plupart des fichiers pour le Chromecast. Seuls les fichiers MP4 en H.264, avec un son en AAC, MP3, Opus ou Vorbis, sont envoyés tels quels. Un son converti est en stéréo.
+- Votre serveur convertit la plupart des fichiers pour le Chromecast. Seuls les fichiers MP4 en H.264, avec un son en AAC, MP3, Opus ou Vorbis, peuvent être envoyés tels quels. Une qualité plus basse, ou des sous-titres qui sont des images, comme sur un Blu-ray, peuvent obliger votre serveur à les convertir aussi. Un son converti est en stéréo.
 - Une vidéo téléchargée ne peut pas être envoyée depuis le téléphone. Le Chromecast la lit toujours depuis votre serveur.
 
-Si votre Chromecast sait lire le H.265, activez **Enable H265 for Chromecast** dans **Paramètres**, puis **Lecture et commandes**. Les fichiers MP4 en H.265, avec les mêmes types de son, sont alors envoyés tels quels eux aussi, et votre serveur a moins à convertir.
+Si votre Chromecast sait lire le H.265, activez **Enable H265 for Chromecast** dans **Paramètres**, puis **Lecture et commandes**. Les fichiers MP4 en H.265, avec les mêmes types de son, peuvent alors être envoyés tels quels eux aussi, et votre serveur a moins à convertir.
 
 ## Quand ça ne marche pas
 
