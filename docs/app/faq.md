@@ -41,7 +41,7 @@ Yes. Turn on **Save this account** before you sign in, and you can choose the ac
 
 ## Can I get notifications?
 
-Yes, on a phone or a tablet, if your server has [the Streamyfin plugin](../plugin/index.md). The person who runs the server chooses what they can announce. With a recent version of the plugin, you then pick the ones you want, or pause them, in **Settings**, then **Notifications**.
+Yes, on a phone or a tablet, if your server has [the Streamyfin plugin](../plugin/index.md). The person who runs the server chooses what they can announce. With a recent version of the plugin, you then pick the ones you want, or pause them. See [Choose your notifications](./notifications.md).
 
 ## Why can I not change a setting?
 

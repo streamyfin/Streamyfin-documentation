@@ -50,7 +50,7 @@ Si vous gérez les demandes, **Approuver** et **Refuser** sont sur la page du ti
 
 Sur un téléphone ou une tablette, vous pouvez être prévenu quand un titre arrive sur le serveur, même si vous ne l'avez pas demandé. Ouvrez sa page depuis **Découvrir** et appuyez sur **Me prévenir à son arrivée**. Le bouton affiche alors **Vous serez prévenu** : appuyez de nouveau pour ne plus attendre.
 
-Les titres que vous attendez sont aussi dans **Réglages**, puis **Notifications**.
+Les titres que vous attendez sont aussi avec [vos autres notifications](./notifications.md), dans **Réglages**, puis **Notifications**.
 
 Il faut le [plugin Streamyfin](../plugin/index.md) 0.70 ou plus récent sur le serveur. Le bouton n'apparaît pas pour un titre déjà présent, pour un titre que vous avez demandé vous-même, ou si vous avez désactivé **Un titre que vous attendez arrive** dans **Notifications**.
 

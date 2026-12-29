@@ -395,6 +395,29 @@ app/settings:
     - translations/en.json#audiobooks.settings
     - translations/en.json#syncplay
   check: [code]
+app/notifications:
+  app-version: v0.56.0
+  app:
+    - app/_layout.tsx
+    - components/settings/SettingsHome.tsx
+    - components/settings/notifications/NotificationPauseRow.tsx
+    - components/settings/notifications/NotificationPermissionBanner.tsx
+    - components/settings/notifications/NotificationsSettings.tsx
+    - constants/Notifications.ts
+    - hooks/useMyNotifications.ts
+    - hooks/useNotificationActions.ts
+    - hooks/useNotificationRegistration.ts
+    - utils/notificationActions.ts
+    - utils/notificationChannels.ts
+    - utils/notificationRoute.ts
+    - translations/en.json#home.settings.notifications
+  plugin:
+    - NOTIFICATIONS.md
+    - Jellyfin.Plugin.Streamyfin/Api/MyNotifications.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Notifications/NotificationSubject.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Notifications/PersonalRule.cs
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/troubleshooting:
   app-version: v0.56.0
   app:

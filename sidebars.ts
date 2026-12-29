@@ -39,6 +39,7 @@ const sidebars: SidebarsConfig = {
       label: 'Settings and help',
       items: [
         'app/settings',
+        'app/notifications',
         'app/troubleshooting',
         'app/privacy',
         'app/faq',

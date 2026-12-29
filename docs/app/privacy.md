@@ -49,7 +49,7 @@ On a phone or a tablet, if you allow notifications, the app asks [Expo](https://
 
 If your server has [the Streamyfin plugin](../plugin/index.md), its notifications go through Expo, then through Apple or Google. Their text can contain the title of a movie or the name of an account. A poster in a notification also gives them the address of your server, unless you reach it with [custom headers](./behind-a-gateway.md).
 
-To receive fewer of them, open **Settings**, then **Notifications**. To stop them all, refuse notifications for Streamyfin in the settings of your phone. If you had allowed them before, this only hides them: your server keeps the address and can still send their text to Expo. To have the address removed too, close the app completely, open it again and sign out. The app then asks your server to forget it, which works only if the server answers at that moment. You can sign in again afterwards.
+To receive fewer of them, [choose the ones you want](./notifications.md). To stop them all, refuse notifications for Streamyfin in the settings of your phone. If you had allowed them before, this only hides them: your server keeps the address and can still send their text to Expo. To have the address removed too, close the app completely, open it again and sign out. The app then asks your server to forget it, which works only if the server answers at that moment. You can sign in again afterwards.
 
 ### OpenSubtitles
 

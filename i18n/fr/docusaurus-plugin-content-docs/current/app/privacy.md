@@ -49,7 +49,7 @@ Sur un téléphone ou une tablette, si vous acceptez les notifications, l'applic
 
 Si votre serveur a [le plugin Streamyfin](../plugin/index.md), ses notifications passent par Expo, puis par Apple ou Google. Leur texte peut contenir le titre d'un film ou le nom d'un compte. Une affiche dans une notification leur donne aussi l'adresse de votre serveur, sauf si vous le joignez avec des [en-têtes personnalisés](./behind-a-gateway.md).
 
-Pour en recevoir moins, ouvrez **Réglages**, puis **Notifications**. Pour les arrêter toutes, refusez les notifications de Streamyfin dans les réglages de votre téléphone. Si vous les aviez acceptées avant, cela ne fait que les masquer : votre serveur garde l'adresse et peut encore envoyer leur texte à Expo. Pour faire retirer aussi l'adresse, fermez complètement l'application, rouvrez-la et déconnectez-vous. L'application demande alors à votre serveur de l'oublier, ce qui ne marche que si le serveur répond à ce moment-là. Vous pouvez vous reconnecter ensuite.
+Pour en recevoir moins, [choisissez celles que vous voulez](./notifications.md). Pour les arrêter toutes, refusez les notifications de Streamyfin dans les réglages de votre téléphone. Si vous les aviez acceptées avant, cela ne fait que les masquer : votre serveur garde l'adresse et peut encore envoyer leur texte à Expo. Pour faire retirer aussi l'adresse, fermez complètement l'application, rouvrez-la et déconnectez-vous. L'application demande alors à votre serveur de l'oublier, ce qui ne marche que si le serveur répond à ce moment-là. Vous pouvez vous reconnecter ensuite.
 
 ### OpenSubtitles
 

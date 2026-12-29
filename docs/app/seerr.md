@@ -50,7 +50,7 @@ If you manage the requests, **Approve** and **Decline** are on the page of the t
 
 On a phone or a tablet, you can be told when a title reaches the server, even if you did not request it. Open its page from **Discover** and tap **Notify me when it's here**. The button then says **You'll be notified**: tap it again to stop waiting.
 
-The titles you wait for are also listed in **Settings**, then **Notifications**.
+The titles you wait for are also listed with [your other notifications](./notifications.md), in **Settings**, then **Notifications**.
 
 The button needs the [Streamyfin plugin](../plugin/index.md) 0.70 or later on the server. It does not appear for a title that is already there, for one you requested yourself, or if you turned off **A title you're waiting for arrives** in **Notifications**.
 

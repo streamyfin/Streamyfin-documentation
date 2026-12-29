@@ -41,7 +41,7 @@ Oui. Activez **Enregistrer ce compte** avant de vous connecter, et vous pourrez 
 
 ## Puis-je recevoir des notifications ?
 
-Oui, sur un téléphone ou une tablette, si votre serveur a [le plugin Streamyfin](../plugin/index.md). La personne qui gère le serveur choisit ce qu'elles peuvent annoncer. Avec une version récente du plugin, vous choisissez ensuite celles que vous voulez, ou vous les suspendez, dans **Réglages**, puis **Notifications**.
+Oui, sur un téléphone ou une tablette, si votre serveur a [le plugin Streamyfin](../plugin/index.md). La personne qui gère le serveur choisit ce qu'elles peuvent annoncer. Avec une version récente du plugin, vous choisissez ensuite celles que vous voulez, ou vous les suspendez. Voir [Choisir ses notifications](./notifications.md).
 
 ## Pourquoi ne puis-je pas changer un réglage ?
 
