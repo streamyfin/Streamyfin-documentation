@@ -16,7 +16,7 @@ Pendant la lecture, le bouton Cast ouvre les commandes.
 
 ## Caster de la musique {#cast-music}
 
-Ouvrez le morceau en cours et appuyez sur le bouton Cast qui s'y trouve. La file d'attente suit, jusqu'à 100 morceaux.
+Ouvrez le morceau en cours et appuyez sur le bouton Cast qui s'y trouve. La file d'attente suit, mais seulement ses 100 premiers morceaux. Si le vôtre vient plus loin dans la file, c'est le 100e morceau qui est lu.
 
 ## À quoi s'attendre
 
@@ -26,7 +26,7 @@ Ouvrez le morceau en cours et appuyez sur le bouton Cast qui s'y trouve. La file
 - Votre serveur convertit la plupart des fichiers pour le Chromecast. Seuls les fichiers MP4 en H.264, avec un son en AAC, MP3, Opus ou Vorbis, sont envoyés tels quels. Un son converti est en stéréo.
 - Une vidéo téléchargée ne peut pas être envoyée depuis le téléphone. Le Chromecast la lit toujours depuis votre serveur.
 
-Si votre Chromecast sait lire le H.265, activez **Enable H265 for Chromecast** dans **Paramètres**, puis **Lecture et commandes**. Votre serveur a moins à convertir.
+Si votre Chromecast sait lire le H.265, activez **Enable H265 for Chromecast** dans **Paramètres**, puis **Lecture et commandes**. Les fichiers MP4 en H.265, avec les mêmes types de son, sont alors envoyés tels quels eux aussi, et votre serveur a moins à convertir.
 
 ## Quand ça ne marche pas
 
