@@ -20,7 +20,7 @@ A good bug report helps too. Use the [issue form](https://github.com/streamyfin/
 | [streamyfin](https://github.com/streamyfin/streamyfin) | The app, for phones, tablets and TVs |
 | [jellyfin-plugin-streamyfin](https://github.com/streamyfin/jellyfin-plugin-streamyfin) | The plugin for the Jellyfin server |
 | [streamyfin-cast](https://github.com/streamyfin/streamyfin-cast) | The page a Chromecast opens when the app casts to it |
-| [Streamyfin-documentation](https://github.com/streamyfin/Streamyfin-documentation) | This site |
+| [streamyfin-documentation](https://github.com/streamyfin/streamyfin-documentation) | This site |
 
 ## Rules shared by the app and the plugin
 

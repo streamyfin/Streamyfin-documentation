@@ -3,7 +3,7 @@ title: Write documentation
 description: How to run this site, write a page, note its sources and translate it into French.
 ---
 
-This site lives in [its own repository](https://github.com/streamyfin/Streamyfin-documentation). A page is a Markdown file in `docs/`, and its file name gives its address: `docs/app/connect.md` is served at `/app/connect`.
+This site lives in [its own repository](https://github.com/streamyfin/streamyfin-documentation). A page is a Markdown file in `docs/`, and its file name gives its address: `docs/app/connect.md` is served at `/app/connect`.
 
 ## Run the site
 
