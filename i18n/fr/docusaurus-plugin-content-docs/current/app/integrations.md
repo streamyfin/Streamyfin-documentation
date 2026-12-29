@@ -40,6 +40,6 @@ Les applications pour TV n'ont pas de page pour ces extensions. Les rangées de 
 
 ## Quand ça ne marche pas
 
-- **Recherche** ne trouve plus rien : le moteur de recherche choisi ne répond pas. Désactivez **Activer la recherche Marlin**, ou **Utiliser pour la recherche** dans **Streamystats**, pour revenir à la recherche de Jellyfin. Les morceaux, les albums et les artistes utilisent toujours la recherche de Jellyfin.
+- **Recherche** ne trouve plus rien : le moteur de recherche choisi ne répond pas. Pour revenir à la recherche de Jellyfin, désactivez **Activer la recherche Marlin**, ou désactivez **Utiliser pour la recherche** dans **Streamystats** et appuyez sur **Enregistrer**. Les morceaux, les albums et les artistes utilisent toujours la recherche de Jellyfin.
 - La personne qui gère le serveur vient de changer quelque chose : appuyez sur **Rafraîchir les paramètres depuis le serveur** en bas de **Extensions**.
 - Le service est derrière une page de connexion : voir [Un serveur derrière une passerelle](./behind-a-gateway.md#seerr-streamystats-and-marlin).

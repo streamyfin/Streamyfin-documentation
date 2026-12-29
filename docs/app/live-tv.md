@@ -9,7 +9,10 @@ If your server has live TV, open it from **Library**, like any other library. Th
 
 The video loads without end, or stops with an error, even if the channel works in other Jellyfin apps. This is [a known problem](https://github.com/streamyfin/streamyfin/issues/2794), and the next version of the app fixes it.
 
-Until then, open the page of a program and use the button next to the play button to choose a lower **Quality**. When your server converts the channel, it can play after a few seconds.
+Until then, choose a lower **Quality** before you play. When your server converts the channel, it can play after a few seconds.
+
+- On a phone or a tablet, open the page of a program and use the button next to the play button.
+- On a TV, choose a program in **Programs**. On its page, **Quality** is below the play button. **Guide** and **Channels** start the channel right away, without this choice.
 
 :::
 
