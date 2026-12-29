@@ -15,15 +15,12 @@
 #   people   confirmed by a maintainer, the code does not say
 
 app/index:
-  app-version: v0.56.0
   app: [README.md, app.json, LICENSE.txt, utils/jellyfin/checkServer.ts, components/library/Libraries.tsx]
   check: [code, stores]
 app/install:
-  app-version: v0.56.0
   app: [README.md, app.json, eas.json, .github/workflows/release.yml]
   check: [code, stores, people]
 app/connect:
-  app-version: v0.56.0
   app:
     - app/login.tsx
     - components/more/MoreMenu.tsx
@@ -53,7 +50,6 @@ app/connect:
   # Nothing was tried in the published 0.56.0 yet, and the pictures show 0.55.2.
   check: [code]
 app/sign-in-on-tv:
-  app-version: v0.56.0
   app:
     - components/login/TVLogin.tsx
     - components/login/TVQRCodeDisplay.tsx
@@ -68,7 +64,6 @@ app/sign-in-on-tv:
   # Nothing was tried in the published 0.56.0 yet, and the picture shows 0.55.2.
   check: [code]
 app/behind-a-gateway:
-  app-version: v0.56.0
   app:
     - docs/custom-headers.md
     - components/login/Login.tsx
@@ -85,7 +80,6 @@ app/behind-a-gateway:
   # Nothing was tried in the published 0.56.0 yet, and the picture shows 0.55.2.
   check: [code]
 app/home-and-libraries:
-  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/_layout.tsx
     - app/(auth)/(tabs)/(home)/_layout.tsx
@@ -120,7 +114,6 @@ app/home-and-libraries:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/player:
-  app-version: v0.56.0
   app:
     - components/PlaybackSpeedSelector.tsx
     - components/video-player/controls/Controls.tsx
@@ -157,7 +150,6 @@ app/player:
   # Nothing was tried in the published 0.56.0 yet, and the pictures show 0.55.2.
   check: [code]
 app/subtitles-and-audio:
-  app-version: v0.56.0
   app:
     - app/(auth)/player/direct-player.tsx
     - components/MediaSourceButton.tsx
@@ -177,7 +169,6 @@ app/subtitles-and-audio:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/skip-segments:
-  app-version: v0.56.0
   app:
     - components/video-player/controls/Controls.tsx
     - components/video-player/controls/Controls.tv.tsx
@@ -189,7 +180,6 @@ app/skip-segments:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/downloads:
-  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/(home)/downloads/index.tsx
     - components/BitrateSelector.tsx
@@ -222,7 +212,6 @@ app/downloads:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/chromecast:
-  app-version: v0.56.0
   app:
     - README.md
     - app.config.ts
@@ -247,7 +236,6 @@ app/chromecast:
   # The formats come from the receiver, streamyfin/streamyfin-cast v0.1.1.
   check: [code]
 app/tv:
-  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/_layout.tsx
     - components/home/Home.tv.tsx
@@ -273,7 +261,6 @@ app/tv:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/music:
-  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/(libraries,pinned)/music/[libraryId]/_layout.tsx
     - app/(auth)/(tabs)/(libraries,pinned)/music/[libraryId]/playlists.tsx
@@ -307,7 +294,6 @@ app/music:
     - translations/en.json#home.settings.storage
   check: [code, build]
 app/live-tv:
-  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/livetv/_layout.tsx
     - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/livetv/channels.tsx
@@ -323,7 +309,6 @@ app/live-tv:
     - translations/en.json#live_tv
   check: [code, build]
 app/seerr:
-  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/seerr/page.tsx
     - components/seerr/AwaitTitleButton.tsx
@@ -347,7 +332,6 @@ app/seerr:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/integrations:
-  app-version: v0.56.0
   app:
     - README.md
     - app/(auth)/(tabs)/_layout.tsx
@@ -365,7 +349,6 @@ app/integrations:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/settings:
-  app-version: v0.56.0
   app:
     - utils/atoms/settings.ts
     - utils/settings/layout.ts
@@ -396,7 +379,6 @@ app/settings:
     - translations/en.json#syncplay
   check: [code]
 app/audiobooks:
-  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/(libraries,pinned)/audiobooks/[libraryId]/authors.tsx
     - app/(auth)/(tabs)/(libraries,pinned)/audiobooks/[libraryId]/books.tsx
@@ -417,7 +399,6 @@ app/audiobooks:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/syncplay:
-  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/(home)/_layout.tsx
     - components/ItemContent.tsx
@@ -438,7 +419,6 @@ app/syncplay:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/notifications:
-  app-version: v0.56.0
   app:
     - app/_layout.tsx
     - components/settings/SettingsHome.tsx
@@ -461,7 +441,6 @@ app/notifications:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/troubleshooting:
-  app-version: v0.56.0
   app:
     - .github/ISSUE_TEMPLATE/config.yml
     - .github/ISSUE_TEMPLATE/issue_report.yml
@@ -483,7 +462,6 @@ app/troubleshooting:
   # Nothing was tried in the published 0.56.0 yet.
   check: [code]
 app/privacy:
-  app-version: v0.56.0
   app:
     - SECURITY.md
     - app/_layout.tsx
@@ -514,7 +492,6 @@ app/privacy:
     - Jellyfin.Plugin.Streamyfin/PushNotifications/NotificationHelper.cs
   check: [code]
 app/faq:
-  app-version: v0.56.0
   app:
     - .github/ISSUE_TEMPLATE/feature_request.yml
     - LICENSE.txt

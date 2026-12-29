@@ -62,10 +62,10 @@ The files are read at the versions in `pinned-versions.json`. `bun test` fails w
 When a new version comes out, this lists the pages whose sources changed:
 
 ```bash
-bun run impact app v0.55.2
+bun run impact app v0.56.0
 ```
 
-Replace `v0.55.2` with the new tag, and `app` with `plugin` for the plugin. Review those pages, then change `pinned-versions.json`.
+Replace `v0.56.0` with the new tag, and `app` with `plugin` for the plugin. Review those pages, then change `pinned-versions.json`.
 
 A new version of the app can touch many pages. To review them in several pull requests, give each finished page its own version in `sources.yml`:
 
