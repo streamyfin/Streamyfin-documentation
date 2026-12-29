@@ -546,19 +546,19 @@ Dans **Réglages**, puis **Intégrations**. Voir [Demander des films et des sér
 
 L'adresse de votre serveur Seerr.
 
-Par défaut : vide. Téléphone seulement. Clé : `seerrServerUrl`
+Par défaut : vide. Téléphone seulement. Clé : `seerrServerUrl` (`jellyseerrServerUrl` dans le plugin)
 
 ### Seerr : clé API {#seerrApiKey}
 
 Vous connecte sans mot de passe, avec la clé d'un administrateur de Seerr. Le champ n'apparaît que si la Connexion rapide ne peut pas le faire.
 
-Par défaut : vide. Téléphone seulement. Clé : `seerrApiKey`
+Par défaut : vide. Téléphone seulement. Clé : `seerrApiKey` (`jellyseerrApiKey` dans le plugin)
 
 ### Seerr : connexion automatique {#autoLoginSeerr}
 
 Se connecte à Seerr au démarrage de l'application et quand vous vous connectez à Jellyfin. La ligne n'apparaît qu'une fois connecté, quand le plugin donne l'adresse de Seerr.
 
-Par défaut : activé. Téléphone seulement. Clé : `autoLoginSeerr`
+Par défaut : activé. Téléphone seulement. Clé : `autoLoginSeerr` (`autoLoginJellyseerr` dans le plugin)
 
 ### Streamystats : URL {#streamyStatsServerUrl}
 

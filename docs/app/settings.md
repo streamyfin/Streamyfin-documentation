@@ -546,19 +546,19 @@ In **Settings**, then **Integrations**. See [Request movies and shows](./seerr.m
 
 The address of your Seerr server.
 
-Default: empty. Phone only. Key: `seerrServerUrl`
+Default: empty. Phone only. Key: `seerrServerUrl` (`jellyseerrServerUrl` in the plugin)
 
 ### Seerr: API key {#seerrApiKey}
 
 Signs you in without a password, with the key of a Seerr administrator. The field only appears when Quick Connect cannot do it.
 
-Default: empty. Phone only. Key: `seerrApiKey`
+Default: empty. Phone only. Key: `seerrApiKey` (`jellyseerrApiKey` in the plugin)
 
 ### Seerr: sign in automatically {#autoLoginSeerr}
 
 Signs in to Seerr when the app starts and when you sign in to Jellyfin. The line only appears once you are signed in, when the plugin gives the address of Seerr.
 
-Default: on. Phone only. Key: `autoLoginSeerr`
+Default: on. Phone only. Key: `autoLoginSeerr` (`autoLoginJellyseerr` in the plugin)
 
 ### Streamystats: URL {#streamyStatsServerUrl}
 
