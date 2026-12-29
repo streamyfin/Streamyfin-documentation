@@ -392,7 +392,7 @@ Par défaut : 500 Mo. Téléphone seulement. Clé : `audioMaxCacheSizeMB`
 
 ## Livres audio
 
-Dans **Réglages**, puis **Livres audio**.
+Dans **Réglages**, puis **Livres audio**. Voir [Livres audio](./audiobooks.md) pour le lecteur.
 
 ### Saut en arrière {#audiobookSkipBackSeconds}
 

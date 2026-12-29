@@ -21,7 +21,7 @@ There is one for Apple TV and one for Android TV. There is none for Samsung or L
 
 ## Can I listen to music?
 
-Yes, on a phone or a tablet, and you can keep songs for later. These apps play audiobooks too. The TV apps play neither. See [Music](./music.md).
+Yes, on a phone or a tablet, and you can keep songs for later. These apps play [audiobooks](./audiobooks.md) too. The TV apps play neither. See [Music](./music.md).
 
 ## Can I watch without a connection?
 

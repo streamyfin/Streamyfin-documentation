@@ -21,7 +21,7 @@ Il y en a une pour Apple TV et une pour Android TV. Il n'y en a pas pour les TV 
 
 ## Puis-je écouter de la musique ?
 
-Oui, sur un téléphone ou une tablette, et vous pouvez garder des morceaux pour plus tard. Ces applications lisent aussi les livres audio. Celles pour TV ne lisent ni l'un ni l'autre. Voyez [Musique](./music.md).
+Oui, sur un téléphone ou une tablette, et vous pouvez garder des morceaux pour plus tard. Ces applications lisent aussi les [livres audio](./audiobooks.md). Celles pour TV ne lisent ni l'un ni l'autre. Voyez [Musique](./music.md).
 
 ## Puis-je regarder sans connexion ?
 

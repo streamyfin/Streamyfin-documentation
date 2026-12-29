@@ -41,7 +41,7 @@ The original file keeps all its subtitles. A converted video comes with the text
 
 ## Watch offline
 
-Without a connection, or when your server does not answer, **Home** shows a **Go to Downloads** button. The rest of the time, the arrow at the top of **Home** opens the same list. The audiobooks you have downloaded are there too. The songs are not: they stay in [their album](./music.md).
+Without a connection, or when your server does not answer, **Home** shows a **Go to Downloads** button. The rest of the time, the arrow at the top of **Home** opens the same list. The [audiobooks you have downloaded](./audiobooks.md#listen-offline) are there too. The songs are not: they stay in [their album](./music.md).
 
 If you are connected and play a downloaded video from **Home** or your libraries, the app asks whether to play the downloaded file or to stream it. From **Downloads**, it always plays the file.
 

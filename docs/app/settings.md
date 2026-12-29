@@ -392,7 +392,7 @@ Default: 500 MB. Phone only. Key: `audioMaxCacheSizeMB`
 
 ## Audiobooks
 
-In **Settings**, then **Audiobooks**.
+In **Settings**, then **Audiobooks**. See [Audiobooks](./audiobooks.md) for the player.
 
 ### Skip back {#audiobookSkipBackSeconds}
 

@@ -23,6 +23,7 @@ const sidebars: SidebarsConfig = {
         'app/subtitles-and-audio',
         'app/skip-segments',
         'app/music',
+        'app/audiobooks',
         'app/live-tv',
         'app/downloads',
         'app/chromecast',

@@ -39,9 +39,9 @@ Avant que vous appuyiez sur **Télécharger**, la feuille dit ce que vous aurez.
 
 Le fichier d'origine garde tous ses sous-titres. Une vidéo convertie vient avec les sous-titres en texte. Certains sous-titres sont des images, comme sur un Blu-ray : pour les avoir dans une vidéo convertie, choisissez-les avant de télécharger, et le serveur les dessine dans l'image.
 
-## Regarder hors ligne
+## Regarder hors ligne {#watch-offline}
 
-Sans connexion, ou quand votre serveur ne répond pas, **Accueil** affiche un bouton **Accéder aux téléchargements**. Le reste du temps, la flèche en haut de **Accueil** ouvre la même liste. Les livres audio téléchargés y sont aussi. Les musiques n'y sont pas : elles restent dans [leur album](./music.md).
+Sans connexion, ou quand votre serveur ne répond pas, **Accueil** affiche un bouton **Accéder aux téléchargements**. Le reste du temps, la flèche en haut de **Accueil** ouvre la même liste. Les [livres audio téléchargés](./audiobooks.md#listen-offline) y sont aussi. Les musiques n'y sont pas : elles restent dans [leur album](./music.md).
 
 Si vous êtes connecté et lancez une vidéo téléchargée depuis **Accueil** ou vos bibliothèques, l'application demande si elle doit lire le fichier téléchargé ou passer par le serveur. Depuis **Téléchargements**, elle lit toujours le fichier.
 

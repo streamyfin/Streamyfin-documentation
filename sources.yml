@@ -395,6 +395,27 @@ app/settings:
     - translations/en.json#audiobooks.settings
     - translations/en.json#syncplay
   check: [code]
+app/audiobooks:
+  app-version: v0.56.0
+  app:
+    - app/(auth)/(tabs)/(libraries,pinned)/audiobooks/[libraryId]/authors.tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/audiobooks/[libraryId]/books.tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/audiobooks/[libraryId]/listen.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/audiobooks/book/[bookId].tsx
+    - app/(auth)/(tabs)/(search)/index.tsx
+    - constants/Audiobooks.ts
+    - hooks/useAudiobookLibrary.ts
+    - hooks/useAudiobookOptions.ts
+    - utils/audioPlayer/audioPlayerMenu.ts
+    - utils/audioPlayer/buildAudioPlayerConfig.ts
+    - utils/audiobooks/books.ts
+    - utils/audiobooks/progress.ts
+    - utils/audiobooks/storage.ts
+    - utils/audiobooks/sync.ts
+    - utils/itemNavigation.ts
+    - translations/en.json#audiobooks
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/syncplay:
   app-version: v0.56.0
   app:
