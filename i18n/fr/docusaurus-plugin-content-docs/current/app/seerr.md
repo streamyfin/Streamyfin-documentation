@@ -14,7 +14,7 @@ Sinon, sur un téléphone ou une tablette :
 1. Ouvrez **Paramètres**, puis **Extensions**, puis **Seerr**.
 2. Entrez l'**URL du serveur** que la personne qui gère le serveur vous a donnée.
 3. Si l'application demande un mot de passe, entrez celui de votre compte Jellyfin. Elle n'en demande pas quand le serveur a la Connexion rapide.
-4. Appuyez sur **Connexion**.
+4. Appuyez sur **Connexion**. Avec un Seerr plus ancien que la 3.4, ce premier essai peut échouer, et l'application demande alors le mot de passe : entrez-le et appuyez de nouveau sur **Connexion**.
 
 La page montre ensuite combien de demandes vous avez faites et vos limites, si vous en avez.
 
