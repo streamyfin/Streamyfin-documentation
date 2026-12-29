@@ -29,6 +29,9 @@ test('only the French pages change, and never their code', () => {
     {type: 'inlineCode', value: 'a : b'},
     {type: 'strong', children: [{type: 'text', value: 'Prêt\u00a0?'}]},
   ]);
+  const windows = tree();
+  frenchSpaces()(windows, {path: 'C:\\site\\i18n\\fr\\docs\\a.md'});
+  expect(windows).toEqual(french);
   const english = tree();
   frenchSpaces()(english, {path: '/site/docs/a.md'});
   expect(english).toEqual(tree());
