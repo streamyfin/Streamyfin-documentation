@@ -244,7 +244,7 @@ app/live-tv:
     - components/livetv/TVLiveTVPage.tsx
     - utils/jellyfin/media/getStreamUrl.ts
     - translations/en.json#live_tv
-  # Tried on Android TV, not on a phone. The warning goes away once the app sends the ID of the open stream (streamyfin/streamyfin#2365).
+  # The warning goes away once the app sends the ID of the open stream (streamyfin/streamyfin#2365).
   check: [code, build]
 app/seerr:
   app:
@@ -260,7 +260,7 @@ app/seerr:
     - utils/seerrQuickConnect.ts
     - translations/en.json#seerr
     - translations/en.json#home.settings.plugins.seerr
-  check: [code]
+  check: [code, build]
 app/integrations:
   app:
     - README.md
@@ -276,7 +276,7 @@ app/integrations:
     - utils/atoms/filters.ts
     - translations/en.json#home.settings.plugins
     - translations/en.json#watchlists
-  check: [code]
+  check: [code, build]
 app/settings:
   app:
     - utils/atoms/settings.ts
@@ -301,7 +301,7 @@ app/settings:
     - components/settings/SubtitleToggles.tsx
     - components/settings/VideoPlayerSelector.tsx
     - translations/en.json#home.settings
-  check: [code]
+  check: [code, build]
 app/troubleshooting:
   app:
     - .github/ISSUE_TEMPLATE/config.yml

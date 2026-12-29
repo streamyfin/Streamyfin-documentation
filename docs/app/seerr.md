@@ -57,5 +57,5 @@ The people who manage Seerr receive it there.
 ## When it does not work
 
 - "Failed to log in": check the address and the password. The app needs Seerr 2.0.0 or later.
-- **Discover** has disappeared: you are no longer signed in to Seerr. Go back to **Settings**, **Plugins**, **Seerr**.
+- **Discover** has disappeared: you are no longer signed in to Seerr. Go back to **Settings**, **Plugins**, **Seerr**. With **Sign in automatically** on, the app signs you in each time it starts.
 - Seerr is behind a login page: see [A server behind a login gateway](./behind-a-gateway.md#seerr-streamystats-and-marlin).

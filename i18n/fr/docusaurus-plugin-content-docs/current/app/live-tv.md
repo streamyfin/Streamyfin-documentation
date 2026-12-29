@@ -9,7 +9,7 @@ Si votre serveur a la TV en direct, ouvrez-la depuis **Bibliothèque**, comme le
 
 La vidéo charge sans fin, ou s'arrête sur une erreur, même si la chaîne marche dans d'autres applications Jellyfin. C'est [un problème connu](https://github.com/streamyfin/streamyfin/issues/2794), et la prochaine version de l'application le corrige.
 
-En attendant, ouvrez la page d'un programme et choisissez une qualité plus basse avant de le lancer. Quand votre serveur convertit la chaîne, elle peut se lire.
+En attendant, ouvrez la page d'un programme et choisissez une **Qualité** plus basse avec le bouton à côté du bouton de lecture. Quand votre serveur convertit la chaîne, elle peut se lire après quelques secondes.
 
 :::
 
