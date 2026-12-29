@@ -16,7 +16,7 @@ While it plays, the cast button opens the controls.
 
 ## Cast music
 
-Open the song that is playing and tap the cast button there. The queue goes with it, up to 100 songs.
+Open the song that is playing and tap the cast button there. The queue goes with it, but only its first 100 songs. If yours comes later in the queue, the 100th song plays instead.
 
 ## What to expect
 
@@ -26,7 +26,7 @@ Open the song that is playing and tap the cast button there. The queue goes with
 - Your server converts most files for the Chromecast. Only MP4 files in H.264, with sound in AAC, MP3, Opus or Vorbis, are sent as they are. Converted sound is in stereo.
 - A video that you have downloaded cannot be sent from the phone. The Chromecast always reads it from your server.
 
-If your Chromecast can play H.265, turn on **Enable H265 for Chromecast** in **Settings**, then **Playback & controls**. Your server has less to convert.
+If your Chromecast can play H.265, turn on **Enable H265 for Chromecast** in **Settings**, then **Playback & controls**. MP4 files in H.265, with the same kinds of sound, are then sent as they are too, so your server has less to convert.
 
 ## When it does not work
 
