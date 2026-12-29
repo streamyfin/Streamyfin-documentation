@@ -35,7 +35,10 @@ function validate(page: string, entry: Record<string, unknown>): PageSources {
   if (version !== undefined && ref) {
     fail(`a page that follows ${ref} has no app-version`);
   }
-  if (version !== undefined && !/^v\d+\.\d+\.\d+$/.test(String(version))) {
+  if (
+    version !== undefined &&
+    !(typeof version === 'string' && /^v\d+\.\d+\.\d+$/.test(version))
+  ) {
     fail(`app-version must be a tag of the app, not "${version}"`);
   }
   for (const repo of ['app', 'plugin']) {

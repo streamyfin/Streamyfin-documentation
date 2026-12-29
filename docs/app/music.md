@@ -42,7 +42,7 @@ In the player, tap the moon and choose a time, from 5 to 90 minutes, or **End of
 In the player, tap the list button to open the queue. It shows the current song and the ones after it:
 
 - Tap a song to jump to it.
-- Hold the three lines of a song, then drag it to move it.
+- Hold the lines at the end of a song, then drag it to move it.
 - Tap the cross to remove it.
 
 To add a song, press and hold it in a list, or tap its three dots. **Play next** puts it right after the current song, **Add to queue** puts it at the end.
