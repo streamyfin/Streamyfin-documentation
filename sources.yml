@@ -396,20 +396,29 @@ app/settings:
     - translations/en.json#syncplay
   check: [code]
 app/troubleshooting:
+  app-version: v0.56.0
   app:
     - .github/ISSUE_TEMPLATE/config.yml
     - .github/ISSUE_TEMPLATE/issue_report.yml
-    - app/(auth)/(tabs)/(home)/settings/logs/page.tsx
-    - components/settings/UserInfo.tsx
+    - app/(auth)/(tabs)/(more)/settings/logs/viewer/index.tsx
+    - components/settings/AccountPage.tsx
+    - components/settings/AdvancedPages.tsx
+    - components/settings/SettingsHero.tsx
+    - components/tv/settings/TVLogsViewer.tsx
     - constants/Logs.ts
     - hooks/useNativePlayerLogBridge.ts
+    - modules/mpv-player/ios/MpvTlsOptions.swift
+    - utils/redactCredentials.ts
+    - utils/settings/layout.ts
     - utils/log.tsx
     - utils/logStorage.ts
     - translations/en.json#home.settings.logs
     - translations/en.json#home.settings.user_info
     - translations/en.json#server
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/privacy:
+  app-version: v0.56.0
   app:
     - SECURITY.md
     - app/_layout.tsx
@@ -418,16 +427,21 @@ app/privacy:
     - components/PlayButton.tsx
     - components/companion/CompanionLoginScreen.tsx
     - components/series/SeriesActions.tsx
-    - components/settings/PluginSettings.tsx
+    - components/more/CustomLinksGroup.tsx
+    - hooks/useNotificationRegistration.ts
+    - hooks/usePushRegistration.ts
     - hooks/useRemoteSubtitles.ts
     - hooks/useSeerr.ts
     - hooks/useWikidataAwards.ts
     - providers/JellyfinProvider.tsx
     - providers/WifiSsidProvider.tsx
+    - utils/jellyfin/endSession.ts
     - utils/log.tsx
     - utils/opensubtitles/api.ts
     - utils/redactCredentials.ts
+    - utils/seerr/images.ts
     - utils/sentry.ts
+    - utils/settings/layout.ts
     - utils/streamystats/api.ts
     - translations/en.json#home.settings.plugins
   plugin:
@@ -435,12 +449,15 @@ app/privacy:
     - Jellyfin.Plugin.Streamyfin/PushNotifications/NotificationHelper.cs
   check: [code]
 app/faq:
+  app-version: v0.56.0
   app:
     - .github/ISSUE_TEMPLATE/feature_request.yml
     - LICENSE.txt
     - README.md
     - app/_layout.tsx
     - components/settings/AppLanguageSelector.tsx
+    - components/settings/notifications/NotificationsSettings.tsx
+    - utils/settings/layout.ts
     - utils/jellyfin/checkServer.ts
   plugin: [NOTIFICATIONS.md]
   check: [code]

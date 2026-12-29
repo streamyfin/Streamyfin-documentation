@@ -5,7 +5,7 @@ description: What to check first, where to find help for each part of the app, h
 
 ## Check this first
 
-1. Update the app. Bugs are fixed in the latest version only. On a phone or a tablet, **App version** is at the top of **Settings**.
+1. Update the app. Bugs are fixed in the latest version only. **App version** is in **Settings**, then **About**.
 2. Open the address of your server in the browser of the same device. If Jellyfin does not answer there either, the problem is the network or the server, not the app.
 3. If only the video is wrong, try the other player, [on a phone or a tablet](./player.md#two-sets-of-controls) or [on a TV](./tv.md#choose-the-player). Then try a lower [quality](./player.md#quality).
 
@@ -18,6 +18,7 @@ description: What to check first, where to find help for each part of the app, h
 - There is no button to skip the intro: [Skip intros and credits](./skip-segments.md#when-the-button-does-not-appear).
 - There are no subtitles in your language: [Find missing subtitles online](./subtitles-and-audio.md#find-missing-subtitles-online).
 - A download fails or disappears: [Download and watch offline](./downloads.md#when-it-does-not-work).
+- A video that comes from another server does not play, from a `.strm` file for example: the player refuses an https address whose certificate your device does not trust. The person who runs that server has to fix the certificate.
 - The Chromecast does not appear or does not play: [Cast to a TV](./chromecast.md#when-it-does-not-work).
 - A request to Seerr fails: [Request movies and shows](./seerr.md#when-it-does-not-work).
 - The search finds nothing: [Streamystats, Marlin and other add-ons](./integrations.md#when-it-does-not-work).
@@ -29,14 +30,16 @@ The app writes down what it does and keeps the last 250 entries on your device. 
 
 On a phone or a tablet:
 
-1. Open **Settings**, then **Logs**.
+1. Open the **More** tab, then **Settings**, then **Logs and diagnostics**, then **Logs**.
 2. Tap **Export logs** at the top, then choose where to send the file. It is called `logs.txt`.
 
 The file contains what the list shows, so leave every **Level** selected. To take a single entry, tap it, then tap **Copy**. Only the entries with more details open.
 
-Read the file before you share it. The app removes the access keys, but the addresses stay in it: the one of your server, and those of other services, such as Seerr or Streamystats, when your server gives them to the app. The name of your server can be there too.
+Read the file before you share it. The app removes the access keys, and the passwords written inside an address, but the addresses stay in it: the one of your server, and those of other services, such as Seerr or Streamystats, when your server gives them to the app. The name of your server can be there too.
 
-On an iPhone or an iPad, the logs also contain the messages of the player. On Android they do not, so a playback problem needs the [technical details](./player.md#technical-details) too. The TV apps have no page for the logs.
+On a TV, the logs are in the same place, in **Settings**, then **Logs and diagnostics**. You can read them there but not export them: take a photo of the entries that matter.
+
+On an iPhone, an iPad or an Apple TV, the logs also contain the messages of the player. On Android they do not, so a playback problem needs the [technical details](./player.md#technical-details) too.
 
 ## Report a bug
 
@@ -53,6 +56,6 @@ The form asks for:
 - the version of Jellyfin, and how you reach your server: at home, from outside or through a VPN
 - a screenshot or a video, and the logs, if you have them
 
-Everything you send is public. Remove the address of your server, the keys and the usernames. Do not share a screenshot of the top of **Settings**: it shows your **Token**, which gives access to your account.
+Everything you send is public. Remove the address of your server, the keys and the usernames. The top of **Settings** shows your name and the address of your server, so leave it out of your screenshots. Never share what **Copy token** copies: it gives access to your account.
 
 A security problem is not reported there: see [how to do it](./privacy.md#report-a-security-problem).

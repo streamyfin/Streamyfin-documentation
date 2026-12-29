@@ -21,7 +21,7 @@ Il y en a une pour Apple TV et une pour Android TV. Il n'y en a pas pour les TV 
 
 ## Puis-je écouter de la musique ?
 
-Oui, sur un téléphone ou une tablette, et vous pouvez garder des morceaux pour plus tard. Les applications pour TV ne lisent pas la musique. Voyez [Musique](./music.md).
+Oui, sur un téléphone ou une tablette, et vous pouvez garder des morceaux pour plus tard. Ces applications lisent aussi les livres audio. Celles pour TV ne lisent ni l'un ni l'autre. Voyez [Musique](./music.md).
 
 ## Puis-je regarder sans connexion ?
 
@@ -29,7 +29,7 @@ Oui, sur un téléphone ou une tablette, une fois la vidéo téléchargée. Voye
 
 ## Puis-je regarder la TV en direct ?
 
-Oui, si votre serveur a des chaînes, mais beaucoup ne se lisent pas pour l'instant. La prochaine version de l'application corrige cela. L'application ne sait pas programmer un enregistrement. Voyez [TV en direct](./live-tv.md).
+Oui, si votre serveur a des chaînes. L'application ne sait pas programmer un enregistrement. Voyez [TV en direct](./live-tv.md).
 
 ## Pourquoi manque-t-il une bibliothèque ?
 
@@ -41,7 +41,7 @@ Oui. Activez **Enregistrer ce compte** avant de vous connecter, et vous pourrez 
 
 ## Puis-je recevoir des notifications ?
 
-Oui, sur un téléphone ou une tablette, si votre serveur a [le plugin Streamyfin](../plugin/index.md). La personne qui gère le serveur choisit ce qu'elles annoncent. L'application n'a pas de page pour les choisir : vous pouvez seulement les accepter ou les refuser toutes, dans les réglages de votre téléphone.
+Oui, sur un téléphone ou une tablette, si votre serveur a [le plugin Streamyfin](../plugin/index.md). La personne qui gère le serveur choisit ce qu'elles peuvent annoncer. Avec une version récente du plugin, vous choisissez ensuite celles que vous voulez, ou vous les suspendez, dans **Réglages**, puis **Notifications**.
 
 ## Pourquoi ne puis-je pas changer un réglage ?
 
@@ -53,7 +53,7 @@ Elle envoie des rapports de plantage à ses développeurs, et vous pouvez les co
 
 ## Comment changer la langue ?
 
-Ouvrez **Paramètres** et choisissez sous **Langue de l'application**. Pour améliorer une traduction, rejoignez le [projet Crowdin](https://translate.streamyfin.app).
+Ouvrez **Réglages**, puis **Interface**, et choisissez sous **Langue de l'application**. Pour améliorer une traduction, rejoignez le [projet Crowdin](https://translate.streamyfin.app).
 
 ## Où demander de l'aide ou une fonction ?
 

@@ -21,7 +21,7 @@ There is one for Apple TV and one for Android TV. There is none for Samsung or L
 
 ## Can I listen to music?
 
-Yes, on a phone or a tablet, and you can keep songs for later. The TV apps do not play music. See [Music](./music.md).
+Yes, on a phone or a tablet, and you can keep songs for later. These apps play audiobooks too. The TV apps play neither. See [Music](./music.md).
 
 ## Can I watch without a connection?
 
@@ -29,7 +29,7 @@ Yes, on a phone or a tablet, once the video is downloaded. See [Download and wat
 
 ## Can I watch live TV?
 
-Yes, if your server has channels, but many of them do not play for now. The next version of the app fixes this. The app cannot schedule a recording. See [Live TV](./live-tv.md).
+Yes, if your server has channels. The app cannot schedule a recording. See [Live TV](./live-tv.md).
 
 ## Why is a library missing?
 
@@ -41,7 +41,7 @@ Yes. Turn on **Save this account** before you sign in, and you can choose the ac
 
 ## Can I get notifications?
 
-Yes, on a phone or a tablet, if your server has [the Streamyfin plugin](../plugin/index.md). The person who runs the server chooses what they announce. The app has no page to choose them: you can only allow or refuse them all, in the settings of your phone.
+Yes, on a phone or a tablet, if your server has [the Streamyfin plugin](../plugin/index.md). The person who runs the server chooses what they can announce. With a recent version of the plugin, you then pick the ones you want, or pause them, in **Settings**, then **Notifications**.
 
 ## Why can I not change a setting?
 
@@ -53,7 +53,7 @@ It sends crash reports to its developers, and you can turn them off. See [What t
 
 ## How do I change the language?
 
-Open **Settings** and choose under **App language**. To improve a translation, join the [Crowdin project](https://translate.streamyfin.app).
+Open **Settings**, then **Interface**, and choose under **App language**. To improve a translation, join the [Crowdin project](https://translate.streamyfin.app).
 
 ## Where do I ask for help or for a feature?
 
