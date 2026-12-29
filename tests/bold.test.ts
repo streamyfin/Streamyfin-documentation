@@ -48,6 +48,12 @@ test('uiStrings flattens the catalogue', () => {
   );
 });
 
+test('a non-breaking space in the catalogue or the page makes no difference', () => {
+  const known = uiStrings('{"a":"4\\u00a0heures"}');
+  const texts = boldTexts('**4\u00a0heures** **4 heures**');
+  expect(texts.filter((text) => known.has(text))).toHaveLength(2);
+});
+
 // Bold is only for buttons and menus, written as the app shows them
 test.each(pages)(
   'every bold text of an app page is a text of the app: $catalogue',
