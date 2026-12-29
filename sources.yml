@@ -301,7 +301,7 @@ app/settings:
     - components/settings/SubtitleToggles.tsx
     - components/settings/VideoPlayerSelector.tsx
     - translations/en.json#home.settings
-  check: [code]
+  check: [code, build]
 
 plugin/index:
   plugin: [README.md]
