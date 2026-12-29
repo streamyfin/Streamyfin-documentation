@@ -60,7 +60,8 @@ Start with [the usual reasons](./notifications.md#when-nothing-arrives). Then ma
 
 | In the log | What it means |
 | --- | --- |
-| `currently disabled`, or `are off` | The event is off in the plugin, for everyone and in **Targeting**. When **Item added** is off, the log says nothing. |
+| `currently disabled` | The event is off in the plugin, for everyone and in **Targeting**. When **Item added** is off, the log says nothing. |
+| `are off` | **Failed sign in**, **Scheduled task failed** or **Plugin changed** is off for everyone. For these three, [turning them on in **Targeting** is not enough](./targeting.md#their-notifications). |
 | `currently not enabled for notifications` | The new title is in a library you did not choose. |
 | `Nobody is to be told about` | Nobody who should receive it has opened the app on a phone or a tablet, or they turned it off, or [**Targeting** says not to send it to them](./targeting.md#their-notifications). |
 | `Sending 1 notification(s) to 1 device(s)` | The message left your server. If there is no error after it, look at the settings of the phone. |

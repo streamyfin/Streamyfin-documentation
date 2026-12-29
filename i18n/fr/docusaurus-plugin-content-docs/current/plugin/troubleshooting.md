@@ -60,7 +60,8 @@ Commencez par [les raisons habituelles](./notifications.md#when-nothing-arrives)
 
 | Dans le journal | Ce que cela veut dire |
 | --- | --- |
-| `currently disabled`, ou `are off` | L'événement est désactivé dans le plugin, pour tous et dans **Targeting**. Quand **Item added** l'est, le journal ne dit rien. |
+| `currently disabled` | L'événement est désactivé dans le plugin, pour tous et dans **Targeting**. Quand **Item added** l'est, le journal ne dit rien. |
+| `are off` | **Failed sign in**, **Scheduled task failed** ou **Plugin changed** est désactivé pour tous. Pour ces trois-là, [l'activer dans **Targeting** ne suffit pas](./targeting.md#their-notifications). |
 | `currently not enabled for notifications` | Le nouveau titre est dans une médiathèque que vous n'avez pas choisie. |
 | `Nobody is to be told about` | Aucune des personnes concernées n'a ouvert l'application sur un téléphone ou une tablette, ou elles ont désactivé cet événement, ou [**Targeting** dit de ne pas le leur envoyer](./targeting.md#their-notifications). |
 | `Sending 1 notification(s) to 1 device(s)` | Le message a quitté votre serveur. S'il n'y a pas d'erreur après, regardez les réglages du téléphone. |
