@@ -1,0 +1,43 @@
+---
+title: Every setting, in YAML
+description: Every key of the Streamyfin plugin in one commented YAML file, with its possible values, and how to use it in the Yaml Editor.
+---
+
+import CodeBlock from '@theme/CodeBlock';
+import versions from '@site/pinned-versions.json';
+import example from '@site/reference/plugin-full.yml';
+
+The **Yaml Editor** tab of the plugin shows the whole configuration as text. It is useful to set something that the other tabs do not show, or to copy a part of a configuration from one server to another.
+
+[The file below](#the-file) has every setting, with a comment on what it accepts.
+
+## Use it
+
+1. Open the Jellyfin dashboard, then **Streamyfin**, then **Yaml Editor**.
+2. Copy the settings you want from the file below, and paste them under the `settings:` that is already there. A key can only be there once.
+3. Choose **Save changes**.
+
+Each setting has a `value` and a `locked`:
+
+| In the file | In the other tabs |
+| --- | --- |
+| `locked: true` | **Locked** |
+| `locked: false` | **Suggested** |
+| The setting is not there | **Free** |
+
+[Set up the app for everyone](/plugin/app-settings.md) says what these three states do.
+
+## Before you save
+
+- Do not paste the whole file. It proposes a value for almost every setting to everyone, replaces your home screen, and locks the quality of the Chromecast at 4 Mb/s.
+- What you save replaces the whole configuration. A setting you delete from the text becomes **Free** again. [Download a backup](/plugin/backup.md) first.
+- **Load an example** replaces your text with the configuration of a new installation. Nothing changes on the server until you choose **Save changes**: to get your text back, reload the page.
+- Your comments are not kept.
+
+## The file
+
+This is [`examples/full.yml`](https://github.com/streamyfin/jellyfin-plugin-streamyfin/blob/main/examples/full.yml), from version {versions.plugin} of the plugin.
+
+Its warning about the Seerr key is out of date: since version 0.70, [only administrators receive it](/plugin/integrations.md#the-api-key-of-seerr).
+
+<CodeBlock language="yaml">{example}</CodeBlock>

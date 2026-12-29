@@ -1,0 +1,643 @@
+# Full Configuration Example for Streamyfin Plugin
+# You can remove any settings you do not need configured.
+
+# Format:
+# settingName:
+#   locked: true | false  # If true, prevents user modification in app. Default: false
+#   value: <value>        # The value you want to set. Editor provides type suggestions.
+
+# This example shows ALL supported settings.
+
+settings:
+  # ==================== Media Playback Controls ====================
+  forwardSkipTime:
+    locked: false
+    value: 15  # Seconds to skip forward (0-60)
+  
+  rewindSkipTime:
+    locked: false
+    value: 10  # Seconds to skip backward (0-60)
+  
+  defaultBitrate:
+    locked: false
+    value: null  # null = the app's default, Auto (Max in the apps before Auto); Max, or a bitrate (e.g., 250000, 500000, 1000000, 2000000)
+
+  # How Auto measures, app 0.56. Only Auto reads these four.
+  autoBitrateRatio:
+    locked: false
+    value: 0.7  # the share of the measured speed a stream may take, 0.1 to 1
+
+  autoBitrateTtlMinutes:
+    locked: false
+    value: 60  # minutes before Auto measures again
+
+  autoBitrateInNetworkMin:
+    locked: false
+    value: 140000000  # the least a stream gets on the server's network, in bit/s; 0 for none
+
+  autoBitrateAdapt:
+    locked: false
+    value: true  # steps down when a stream stalls, and back up once the connection allows
+
+  remotePlaybackQuality:
+    locked: true  # applied only when locked; unlocked, the app ignores it
+    value:
+      byKind:
+        cast: "4 Mb/s"  # what every device casts to a Chromecast at: Auto, Max, or a cap from 8 Mb/s down to 250 Kb/s
+
+  maxAutoPlayEpisodeCount:
+    locked: false
+    value: 3  # Apps before 0.56: episodes played in a row on their own, up to 7; 0 or -1 for no limit
+
+  # ==================== Media Segment Skip ====================
+  # Every type takes: none (never skip), ask (show a skip button), auto (skip on its own)
+  skipIntro:
+    locked: false
+    value: ask  # Intro segments
+
+  skipOutro:
+    locked: false
+    value: ask  # Outro / credits segments
+
+  skipRecap:
+    locked: false
+    value: ask  # Recap segments
+
+  skipCommercial:
+    locked: false
+    value: ask  # Commercial segments
+
+  skipPreview:
+    locked: false
+    value: ask  # Preview segments
+
+  # ==================== Audio Settings ====================
+  rememberAudioSelections:
+    locked: false
+    value: true  # Remember audio language from previous playback
+
+  # ==================== Subtitle Settings ====================
+  subtitleMode:
+    locked: false
+    value: Default  # Options: Default, Always, OnlyForced, None, Smart
+  
+  rememberSubtitleSelections:
+    locked: false
+    value: true  # Remember subtitle language from previous playback
+  
+  subtitlesOnMute:
+    locked: false
+    value: true  # Turn subtitles on automatically while the sound is off
+  
+  subtitlesOnMuteAllowRestart:
+    locked: false
+    value: false  # Allow subtitle formats that need the server to re-process the stream
+  
+  subtitleSize:
+    locked: false
+    value: 100  # Subtitle size as a percentage, 10 to 300. 100 is the app's own size
+  
+  # No default is shipped for either. The app follows what the server or the media
+  # offers until the user picks a language, so setting one chooses for everyone.
+  defaultAudioLanguage:
+    locked: false
+    value:
+      threeLetterISOLanguageName: fra
+      displayName: French
+  
+  defaultSubtitleLanguage:
+    locked: false
+    value:
+      threeLetterISOLanguageName: fra
+      displayName: French
+  
+  subtitleFont:
+    locked: false
+    value: System  # Font family used to render subtitles
+  
+  subtitleColor:
+    locked: false
+    value: "#FFFFFF"  # Subtitle text colour
+  
+  subtitleBackground:
+    locked: false
+    value: false  # Draw a box behind the subtitles
+  
+  subtitleBackgroundOpacity:
+    locked: false
+    value: 60  # 0 to 100
+  
+  subtitleBackgroundPadding:
+    locked: false
+    value: 8
+  
+  subtitleMarginY:
+    locked: false
+    value: 25  # Distance from the edge of the video, -100 to 100
+  
+  subtitleAlignX:
+    locked: false
+    value: center  # left, center or right
+  
+  subtitleAlignY:
+    locked: false
+    value: bottom  # top, center or bottom
+
+  # ==================== Video Orientation ====================
+  defaultVideoOrientation:
+    locked: false
+    value: Default  # Options: Default, PortraitUp, Landscape, LandscapeLeft, LandscapeRight
+
+  # ==================== UI & Controls ====================
+  safeAreaInControlsEnabled:
+    locked: false
+    value: true  # Enable safe area for video controls
+  
+  showCustomMenuLinks:
+    locked: false
+    value: false  # Show custom menu links from Jellyfin web configuration
+  
+  disableHapticFeedback:
+    locked: false
+    value: false  # Disable haptic/vibration feedback
+
+  # ==================== Swipe Gesture Controls ====================
+  # For the app's coming master switch, streamyfin/streamyfin#2440: no released app reads it yet.
+  enablePlayerGestures:
+    locked: false
+    value: true  # false stops every swipe, hold, pinch and double tap in the player, whatever the switches below say
+
+  enableHorizontalSwipeSkip:
+    locked: false
+    value: true  # Enable swipe left/right to skip
+  
+  enableLeftSideBrightnessSwipe:
+    locked: false
+    value: true  # Enable left side swipe for brightness control
+  
+  enableRightSideVolumeSwipe:
+    locked: false
+    value: true  # Enable right side swipe for volume control
+
+  hideVolumeSlider:
+    locked: false
+    value: false  # Hide the volume slider in the video controls
+
+  hideBrightnessSlider:
+    locked: false
+    value: false  # Hide the brightness slider in the video controls
+  
+  enableDoubleTapToSeek:
+    locked: false
+    value: false
+  
+  enableHoldToSpeed:
+    locked: false
+    value: true
+  
+  holdToSpeedRate:
+    locked: false
+    value: 2.0  # Speed while the screen is held, 0.25 to 3 in steps of 0.25
+  
+  enablePinchToZoom:
+    locked: false
+    value: true
+  
+  showResumeDialog:
+    locked: false
+    value: false  # Ask resume or start over
+  
+  playDefaultAudioTrack:
+    locked: false
+    value: true
+  
+  audioTranscodeMode:
+    locked: false
+    value: auto  # auto, stereo, 5.1 or passthrough
+  # Hide the brightness slider in the video controls
+
+  # ==================== Library Management ====================
+  hiddenLibraries:
+    locked: false
+    value:
+      []  # Array of library IDs to hide from users
+  
+  libraryOptions:
+    locked: false
+    value:
+      display: list  # Options: list, row
+      cardStyle: detailed  # Options: detailed, compact
+      imageStyle: cover  # Options: cover, poster
+      showTitles: true
+      showStats: true
+
+  # ==================== Third-Party Integrations ====================
+  
+  # Jellyseerr (Media Request Management)
+  jellyseerrServerUrl:
+    locked: false
+    value: ""  # e.g., https://jellyseerr.example.com
+  # Optional: Seerr admin API key (Seerr Settings > General). Lets Streamyfin
+  # sign each user in to Seerr without a password (works with Quick Connect).
+  # WARNING: every authenticated Jellyfin user can read this key and it grants
+  # full admin access to the Seerr API. Only set it if you trust all users.
+  # jellyseerrApiKey:
+  #   locked: true
+  #   value: "your-seerr-api-key"
+  
+  # Marlin (Enhanced Search)
+  searchEngine:
+    locked: false
+    value: Jellyfin  # Options: Jellyfin, Marlin, Streamystats
+  
+  marlinServerUrl:
+    locked: false
+    value: ""  # e.g., https://marlin.example.com
+  
+  # Streamystats (Recommendations & Analytics)
+  streamyStatsServerUrl:
+    locked: false
+    value: ""  # e.g., https://stats.example.com
+  
+  streamyStatsMovieRecommendations:
+    locked: false
+    value: false  # Enable movie recommendations
+  
+  streamyStatsSeriesRecommendations:
+    locked: false
+    value: false  # Enable series recommendations
+  
+  streamyStatsPromotedWatchlists:
+    locked: false
+    value: false  # Enable promoted watchlists
+
+  hideWatchlistsTab:
+    locked: false
+    value: false  # Hide the Streamystats watchlists tab in the app
+
+  # KefinTweaks
+  useKefinTweaks:
+    locked: false
+    value: false  # Enable the KefinTweaks watchlist integration
+
+  wikidataAwardsEnabled:
+    locked: false
+    value: true
+  
+  openSubtitlesEnabled:
+    locked: false
+    value: true
+  
+  autoLoginJellyseerr:
+    locked: false
+    value: true
+  
+  # No default is shipped. The app follows the device language until the user
+  # picks one, so setting this imposes a language on everyone who never chose.
+  preferedLanguage:
+    locked: false
+    value: en
+  
+  showDownloadLiveActivity:
+    locked: false
+    value: true
+  
+  enableH265ForChromecast:
+    locked: false
+    value: false  # Apps before 0.56: only some Chromecast models decode HEVC. 0.56 lets Jellyfin's receiver decide
+
+  castReceiverChannel:
+    locked: false
+    value: stable  # or beta, the Streamyfin receiver a cast launches; left out, each device follows the receiver its app version names
+
+  # ==================== Device-bound and consent ====================
+  # The five mpv settings describe what a device can do rather
+  # than what a user prefers. Locking a value chosen for a phone also applies it
+  # to a TV box with less memory to spare.
+  mpvCacheEnabled:
+    locked: false
+    value: auto  # auto, yes or no
+  
+  mpvCacheSeconds:
+    locked: false
+    value: 10
+  
+  # No default is shipped. The app uses 150 MB on a phone and 75 MB on Android TV,
+  # so one number here applies to both.
+  mpvDemuxerMaxBytes:
+    locked: false
+    value: 150
+  
+  # No default is shipped. The app uses 50 MB on a phone and 30 MB on Android TV.
+  mpvDemuxerMaxBackBytes:
+    locked: false
+    value: 50
+  
+  mpvVoDriver:
+    locked: false
+    value: gpu-next  # gpu-next or gpu
+  
+  # Turning crash reporting off for everyone is a policy. Turning it on takes a
+  # consent decision away from the user.
+  sentryEnabled:
+    locked: false
+    value: true
+  
+  # Overwrites the key a user entered themselves, which may be one they pay for.
+  openSubtitlesApiKey:
+    locked: false
+    value: ""
+
+  # ==================== TV and player ====================
+  tvTypographyScale:
+    locked: false
+    value: default  # small, default, large or extraLarge
+  
+  tvThemeMusicEnabled:
+    locked: false
+    value: true
+  
+  hideRemoteSessionButton:
+    locked: false
+    value: false
+  
+  inactivityTimeout:
+    locked: false
+    value: Disabled  # Disabled, OneMinute, FiveMinutes, FifteenMinutes, ThirtyMinutes, OneHour, FourHours or TwentyFourHours
+  
+  nativeVideoPlayerTV:
+    locked: false
+    value: true  # Apple TV
+  
+  nativeVideoPlayerAndroidTV:
+    locked: false
+    value: false
+
+  matchRefreshRate:
+    locked: false
+    value: false  # Android TV with the native player: switch the display to the video's frame rate, app 0.56
+  
+  confirmBeforeStoppingPlayback:
+    locked: false
+    value: false  # Apple TV and Android TV, app 0.56: ask "Stop playback?" before Back leaves the player
+  
+  # ==================== Playback & Audio ====================
+  autoPlayNextEpisode:
+    locked: false
+    value: true  # Automatically start the next episode when one finishes
+
+  stillWatchingPreset:
+    locked: false
+    value: default  # App 0.56: disabled, short, default, long or veryLong. After 60, 90, 150 or 240 minutes, asks after 2, 3, 5 or 8 episodes in a row
+
+  syncPlayIgnoreWait:
+    locked: false
+    value: false  # SyncPlay groups start and resume without waiting for this device. On for everyone, no device is waited for
+
+  defaultPlaybackSpeed:
+    locked: false
+    value: 1.0  # Default video playback speed, 0.25 to 3 in steps of 0.25
+
+  preferLocalAudio:
+    locked: false
+    value: true  # Prefer downloaded audio over streaming when available
+
+  audioLookaheadEnabled:
+    locked: false
+    value: true  # Pre-cache upcoming tracks for gapless music playback
+
+  audioLookaheadCount:
+    locked: false
+    value: 1  # How many upcoming tracks to pre-cache, 1 to 5
+
+  audioMaxCacheSizeMB:
+    locked: false
+    value: 500  # Maximum disk space (MB) for audio look-ahead caching, 100 to 2048
+
+  musicNormalizationMode:
+    locked: false
+    value: off  # Plays songs at a matched loudness: off, track or album
+
+  # ==================== Audiobooks ====================
+  audiobookSkipBackSeconds:
+    locked: false
+    value: 15  # Seconds the skip back button goes back in a book, 5 to 60. The app offers 5, 10, 15, 30, 45 and 60
+
+  audiobookSkipForwardSeconds:
+    locked: false
+    value: 30  # Seconds the skip forward button goes ahead in a book, 5 to 60. The app offers 5, 10, 15, 30, 45 and 60
+
+  audiobookPlaybackRate:
+    locked: false
+    value: 1  # The speed books play at, 0.5 to 3. The app offers 14 speeds and takes any other
+
+  audiobookAutoRewind:
+    locked: false
+    value: true  # Go back a few seconds when a book resumes, more the longer the pause was
+
+  audiobookCacheNextPart:
+    locked: false
+    value: true  # Fetch the next part of a book in several files ahead, into the audio cache: a part of at most 200 MB and half the cache, online only
+
+  # ==================== Downloads ====================
+  # For series a user set to keep their next episodes downloaded.
+  nextEpisodesDownloadCount:
+    locked: false
+    value: 3  # Next unwatched episodes a series turned on from now on starts with, 3 to 10. The app offers 3, 5 and 10
+
+  nextEpisodesNetwork:
+    locked: false
+    value: wifi  # any, wifi (never mobile data) or home (only the server's local address on the home Wi-Fi; a device with no local address set up downloads none)
+
+  nextEpisodesDeleteAnyDownload:
+    locked: false
+    value: false  # Deleting watched episodes also takes the ones downloaded by hand
+
+  # ==================== Home Screen Composition ====================
+  showHomeBackdrop:
+    locked: false
+    value: true
+
+  showUpcomingOnHome:
+    locked: false
+    value: false  # A home row with the episodes about to air in the TV libraries
+  
+  showHeroCarousel:
+    locked: false
+    value: true  # The large rotating carousel at the top
+  
+  hiddenHomeHeroSections:
+    locked: false
+    value: []  # continueWatching, nextUp, recentlyAdded
+  
+  hiddenHomeHeroMediaTypes:
+    locked: false
+    value: []  # movie, tv
+  
+  mergeNextUpAndContinueWatching:
+    locked: false
+    value: false  # One row instead of two
+  
+  useEpisodeImagesForNextUp:
+    locked: false
+    value: false  # Episode image rather than series poster
+  
+  showSeriesPosterOnEpisode:
+    locked: false
+    value: false
+
+  # ==================== Custom Home Screen ====================
+  home:
+    locked: false
+    value:
+      sections:
+        # Continue Watching Section
+        # `order` is optional. A section that declares one is placed by it, lowest
+        # first; one that does not keeps the place it is written in. Where the two meet,
+        # the written number wins, so `order: 0` pins a section to the top.
+        - title: Continue Watching
+          order: 0
+          orientation: horizontal # Options: vertical, horizontal
+          custom:
+            endpoint: /UserItems/Resume
+
+        # Next Up Section (TV Shows)
+        - title: Next Up
+          orientation: horizontal
+          nextUp:
+            limit: 25
+            enableResumable: true
+            enableRewatching: false
+
+        # Upcoming Section (TV Shows): the episodes about to air
+        # Read by the app 0.56 and later; an older one leaves the row out.
+        - title: Upcoming
+          orientation: horizontal
+          upcoming:
+            limit: 25
+            # parentId: "a-tv-library-id"  # Only the shows of that library
+
+        # Recently Added Section
+        - title: Recently Added
+          orientation: vertical
+          items:
+            sortBy:
+              - DateCreated
+            sortOrder:
+              - Descending
+            # Jellyfin's own item kind names, not the words used in the UI.
+            # A collection is a BoxSet, a folder is a Folder, a music album is a
+            # MusicAlbum. Common values: Movie, Series, Season, Episode, BoxSet,
+            # Playlist, MusicAlbum, MusicArtist, Audio, Book, Photo, PhotoAlbum,
+            # LiveTvChannel, LiveTvProgram, Folder, CollectionFolder.
+            # A name that is not one of these is ignored rather than reported,
+            # so the section simply comes back with the wrong contents.
+            # The full list is served at GET /streamyfin/config/schema.
+            includeItemTypes:
+              - Series
+              - Movie
+            limit: 25
+
+        # Latest Episodes (Grouped)
+        - title: Latest Episodes
+          orientation: horizontal
+          latest:
+            limit: 25
+            groupItems: true  # Groups episodes by series
+            includeItemTypes:
+              - Episode
+
+        # Favorites Section
+        - title: Favorites
+          orientation: vertical
+          items:
+            sortBy:
+              - SortName
+            sortOrder:
+              - Ascending
+            filters:
+              - IsFavorite
+            includeItemTypes:
+              - Series
+              - Movie
+            limit: 25
+
+        # Collection Example
+        # Use with https://github.com/lostb1t/jellyfin-plugin-collection-import
+        # A section whose parentId names a library or collection a user cannot open is
+        # left out of what that user is served, so its title does not name it.
+        - title: My Collection
+          orientation: horizontal
+          items:
+            parentId: "your-collection-id-here"  # Find in web UI collection URL
+            includeItemTypes:
+              - Movie
+              - Series
+            limit: 20
+
+        # Genre Filter Example
+        - title: Action Movies
+          orientation: vertical
+          items:
+            genres:
+              - Action
+            includeItemTypes:
+              - Movie
+            sortBy:
+              - CommunityRating
+            sortOrder:
+              - Descending
+            limit: 30
+
+        # My Media: the user's libraries as a row, the way Jellyfin's own home screen
+        # shows them, and only the ones this user may open. /UserViews ignores paging
+        # and answers with every library each time, so until the app stops asking for
+        # more, a user with ten libraries or more makes it ask again whenever the row
+        # is scrolled to its end.
+        - title: My Media
+          orientation: horizontal
+          custom:
+            endpoint: /UserViews
+
+        # Custom Endpoint Example (Advanced)
+        # - title: Custom Data
+        #   custom:
+        #     endpoint: "/Users/{UserId}/Items"
+        #     query:
+        #       Limit: "20"
+        #       Recursive: "true"
+        #     headers:
+        #       X-Custom-Header: "value"
+
+# ==================== Notifications Configuration ====================
+# Configure push notification settings
+notifications:
+  sessionStarted:
+    enabled: true  # Notify when users start sessions (admin only)
+  
+  playbackStarted:
+    enabled: true  # Notify when playback starts (admin only)
+  
+  userLockedOut:
+    enabled: true  # Notify on account lockouts
+  
+  itemAdded:
+    enabled: true
+    enabledLibraries: []    # Notify when new content is added
+    waitForTitleId: 600     # While somebody waits for a title: seconds a new item waits for its TMDB or TVDB id, 0 = does not wait for it
+    copiesWithin: 3600      # A copy of a title, or a movie added twice, leaves out who was told about it within these seconds, 0 = never
+    # Episodes are automatically grouped by season to reduce spam
+
+  awaitedTitle:
+    enabled: true  # A title somebody asked to be told about arrived, from the app's Seerr pages
+
+  taskFailed:
+    enabled: true  # A scheduled task failed, with the reason it gave (admin only)
+
+  pluginChanged:
+    enabled: true  # A plugin was installed, updated or uninstalled (admin only)
+
+  signInFailed:
+    enabled: true  # A refused sign in, with the name tried and where it came from (admin only)
+    # Two refusals from the same address wait five minutes by default
+    recentEventThreshold: 300

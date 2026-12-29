@@ -505,7 +505,107 @@ app/faq:
   check: [code]
 
 plugin/index:
-  plugin: [README.md]
+  plugin:
+    - README.md
+    - Jellyfin.Plugin.Streamyfin/Plugin.cs
+    - Jellyfin.Plugin.Streamyfin/Pages/shared.js
+  check: [code]
+plugin/install:
+  plugin:
+    - README.md
+    - manifest.json
+    - Jellyfin.Plugin.Streamyfin/Pages/Other/index.html
+  check: [code]
+plugin/app-settings:
+  app:
+    - utils/atoms/settings.ts
+    - utils/atoms/settingsOverrides.ts
+    - utils/pluginSettingsSource.ts
+    - providers/JellyfinProvider.tsx
+    - components/home/Home.tsx
+    - components/settings/ConnectionPages.tsx
+    - components/tv/settings/TVConnectionPages.tsx
+    - translations/en.json#home.settings.disabled_by_admin
+    - translations/en.json#home.settings.plugins.streamystats.refresh_from_server
+  plugin:
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/Settings.cs
+    - Jellyfin.Plugin.Streamyfin/Pages/Application/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/shared.js
+    - Jellyfin.Plugin.Streamyfin/Pages/settings-form.js
+  check: [code]
+plugin/targeting:
+  app:
+    - utils/atoms/settings.ts
+    - utils/atoms/settingsOverrides.ts
+    - utils/pluginSettingsSource.ts
+  plugin:
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/SettingsResolver.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/SettingsResolutionService.cs
+    - Jellyfin.Plugin.Streamyfin/Api/StreamyfinController.cs
+    - Jellyfin.Plugin.Streamyfin/Pages/Targeting/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/Targeting/index.js
+  check: [code]
+plugin/home-screen:
+  app:
+    - components/home/Home.tsx
+    - components/home/Home.tv.tsx
+    - utils/customHomeSection.ts
+  plugin:
+    - README.md
+    - Jellyfin.Plugin.Streamyfin/Pages/Home/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/Home/index.js
+    - Jellyfin.Plugin.Streamyfin/Pages/home-editor.js
+    - Jellyfin.Plugin.Streamyfin/Pages/home-examples.json
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/Sections.cs
+    - Jellyfin.Plugin.Streamyfin/Api/StreamyfinController.cs
+  check: [code]
+plugin/notifications:
+  plugin:
+    - NOTIFICATIONS.md
+    - Jellyfin.Plugin.Streamyfin/Pages/Notifications/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/Notifications/index.js
+    - Jellyfin.Plugin.Streamyfin/Configuration/Notifications/Notifications.cs
+    - Jellyfin.Plugin.Streamyfin/Resources/Strings.resx
+  check: [code]
+plugin/send-notifications:
+  plugin:
+    - NOTIFICATIONS.md
+    - Jellyfin.Plugin.Streamyfin/Api/StreamyfinController.cs
+    - Jellyfin.Plugin.Streamyfin/PushNotifications/Models/Notification.cs
+    - Jellyfin.Plugin.Streamyfin/PushNotifications/SeerrNotificationMapper.cs
+  check: [code]
+plugin/integrations:
+  plugin:
+    - README.md
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/Settings.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/SettingsResolver.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Settings/SearchEngineRule.cs
+    - Jellyfin.Plugin.Streamyfin/Integrations/IntegrationProbe.cs
+  check: [code]
+plugin/backup:
+  app:
+    - hooks/usePushRegistration.ts
+  plugin:
+    - Jellyfin.Plugin.Streamyfin/Api/ConfigurationBackup.cs
+    - Jellyfin.Plugin.Streamyfin/Db/PluginDatabase.cs
+    - Jellyfin.Plugin.Streamyfin/Pages/Other/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/Other/index.js
+  check: [code]
+plugin/yaml-reference:
+  plugin:
+    - examples/full.yml
+    - Jellyfin.Plugin.Streamyfin/Pages/YamlEditor/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/YamlEditor/index.js
+    - Jellyfin.Plugin.Streamyfin/Pages/shared.js
+  check: [code]
+plugin/troubleshooting:
+  plugin:
+    - README.md
+    - .github/ISSUE_TEMPLATE/bug.yml
+    - Jellyfin.Plugin.Streamyfin/Db/PluginDatabase.cs
+    - Jellyfin.Plugin.Streamyfin/Pages/shared.js
+    - Jellyfin.Plugin.Streamyfin/Pages/Application/index.js
+    - Jellyfin.Plugin.Streamyfin/PushNotifications/NotificationHelper.cs
   check: [code]
 
 contribute/index:

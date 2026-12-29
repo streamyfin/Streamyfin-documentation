@@ -8,7 +8,7 @@ Sur un téléphone ou une tablette, ouvrez l'onglet **Plus**, puis **Réglages**
 
 Ici, chaque entrée se termine par trois choses : la valeur à l'installation, les appareils où elle se change, et sa clé. « Téléphone » veut aussi dire tablette.
 
-La clé sert aux administrateurs. Avec le [plugin Streamyfin](../plugin/index.md), la personne qui gère le serveur peut choisir la valeur d'un réglage pour tout le monde, ou le verrouiller. Une ligne verrouillée indique **Désactivé par l'administrateur**.
+La clé sert aux administrateurs. Avec le [plugin Streamyfin](../plugin/app-settings.md), la personne qui gère le serveur peut choisir la valeur d'un réglage pour tout le monde, ou le verrouiller. Une ligne verrouillée indique **Désactivé par l'administrateur**.
 
 Pour retrouver les valeurs d'origine, ou celles que propose votre administrateur, utilisez **Reset the settings on this page**, en bas d'une page, ou **Reset all settings**, en bas des **Réglages** : ces deux boutons ne sont pas encore traduits. Chaque réglage prend la valeur que donne votre serveur, ou celle de l'application s'il n'en donne pas. Les adresses et les clés que vous avez saisies pour Seerr, Streamystats, Marlin et OpenSubtitles partent aussi : l'application demande d'abord confirmation, et vous devrez peut-être vous reconnecter à Seerr. Ce que votre administrateur a verrouillé, le réglage des rapports de plantage, vos comptes, en-têtes personnalisés, réseau local et téléchargements ne changent pas.
 
@@ -546,19 +546,19 @@ Dans **Réglages**, puis **Intégrations**. Voir [Demander des films et des sér
 
 L'adresse de votre serveur Seerr.
 
-Par défaut : vide. Téléphone seulement. Clé : `seerrServerUrl`
+Par défaut : vide. Téléphone seulement. Clé : `seerrServerUrl` (`jellyseerrServerUrl` dans le plugin)
 
 ### Seerr : clé API {#seerrApiKey}
 
 Vous connecte sans mot de passe, avec la clé d'un administrateur de Seerr. Le champ n'apparaît que si la Connexion rapide ne peut pas le faire.
 
-Par défaut : vide. Téléphone seulement. Clé : `seerrApiKey`
+Par défaut : vide. Téléphone seulement. Clé : `seerrApiKey` (`jellyseerrApiKey` dans le plugin)
 
 ### Seerr : connexion automatique {#autoLoginSeerr}
 
 Se connecte à Seerr au démarrage de l'application et quand vous vous connectez à Jellyfin. La ligne n'apparaît qu'une fois connecté, quand le plugin donne l'adresse de Seerr.
 
-Par défaut : activé. Téléphone seulement. Clé : `autoLoginSeerr`
+Par défaut : activé. Téléphone seulement. Clé : `autoLoginSeerr` (`autoLoginJellyseerr` dans le plugin)
 
 ### Streamystats : URL {#streamyStatsServerUrl}
 

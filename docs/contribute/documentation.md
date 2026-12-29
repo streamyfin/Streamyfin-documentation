@@ -65,7 +65,7 @@ When a new version comes out, this lists the pages whose sources changed:
 bun run impact app v0.56.0
 ```
 
-Replace `v0.56.0` with the new tag, and `app` with `plugin` for the plugin. Review those pages, then change `pinned-versions.json`.
+Replace `v0.56.0` with the new tag, and `app` with `plugin` for the plugin. Review those pages, then change `pinned-versions.json`. For the plugin, also run `bun run sync-reference`: it copies the file shown in [Every setting, in YAML](../plugin/yaml-reference.mdx) from the new version.
 
 A new version of the app can touch many pages. To review them in several pull requests, give each finished page its own version in `sources.yml`:
 

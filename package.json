@@ -14,6 +14,7 @@
     "typecheck": "tsc",
     "test": "bun test",
     "impact": "bun scripts/impact.ts",
+    "sync-reference": "bun scripts/sync-reference.ts",
     "watch": "bun scripts/watch.ts"
   },
   "dependencies": {

@@ -8,7 +8,7 @@ On a phone or a tablet, open the **More** tab, then **Settings**. On a TV, **Set
 
 Each entry here ends with three things: the value on a new install, the devices where you can change it, and its key. "Phone" also means tablet.
 
-The key is for administrators. With the [Streamyfin plugin](../plugin/index.md), the person who runs the server can choose the value of a setting for everyone, or lock it. A locked line says **Disabled by admin**.
+The key is for administrators. With the [Streamyfin plugin](../plugin/app-settings.md), the person who runs the server can choose the value of a setting for everyone, or lock it. A locked line says **Disabled by admin**.
 
 To go back to the original values, or to the ones your administrator suggests, use **Reset the settings on this page**, at the bottom of a page, or **Reset all settings**, at the bottom of **Settings**. Each setting takes the value your server gives, or the one of the app when it gives none. The addresses and keys you typed for Seerr, Streamystats, Marlin and OpenSubtitles go too: the app asks first, and you may have to sign in to Seerr again. What your administrator locked, the crash reports setting, your accounts, custom headers, local network and downloads stay as they are.
 
@@ -546,19 +546,19 @@ In **Settings**, then **Integrations**. See [Request movies and shows](./seerr.m
 
 The address of your Seerr server.
 
-Default: empty. Phone only. Key: `seerrServerUrl`
+Default: empty. Phone only. Key: `seerrServerUrl` (`jellyseerrServerUrl` in the plugin)
 
 ### Seerr: API key {#seerrApiKey}
 
 Signs you in without a password, with the key of a Seerr administrator. The field only appears when Quick Connect cannot do it.
 
-Default: empty. Phone only. Key: `seerrApiKey`
+Default: empty. Phone only. Key: `seerrApiKey` (`jellyseerrApiKey` in the plugin)
 
 ### Seerr: sign in automatically {#autoLoginSeerr}
 
 Signs in to Seerr when the app starts and when you sign in to Jellyfin. The line only appears once you are signed in, when the plugin gives the address of Seerr.
 
-Default: on. Phone only. Key: `autoLoginSeerr`
+Default: on. Phone only. Key: `autoLoginSeerr` (`autoLoginJellyseerr` in the plugin)
 
 ### Streamystats: URL {#streamyStatsServerUrl}
 
