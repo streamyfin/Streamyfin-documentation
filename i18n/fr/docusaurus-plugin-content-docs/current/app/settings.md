@@ -332,7 +332,7 @@ Par défaut : 8. Téléphone et TV. Clé : `subtitleBackgroundPadding`
 
 ### OpenSubtitles {#openSubtitlesApiKey}
 
-Votre propre clé API OpenSubtitles. L'application s'en sert pour chercher des sous-titres quand le serveur ne peut pas.
+Votre propre clé API OpenSubtitles, ou celle que votre serveur donne à tout le monde. L'application s'en sert pour chercher des sous-titres quand le serveur ne peut pas.
 
 Par défaut : vide. Téléphone et TV. Clé : `openSubtitlesApiKey`
 
@@ -488,7 +488,7 @@ Par défaut : activé. Téléphone et TV. Clé : `wikidataAwardsEnabled`
 
 ### Rechercher sur OpenSubtitles {#openSubtitlesEnabled}
 
-Permet à l'application de chercher directement sur OpenSubtitles. Rien n'est envoyé tant que vous n'avez pas entré de clé API.
+Permet à l'application de chercher directement sur OpenSubtitles. Rien n'est envoyé tant que l'application n'a pas de clé API.
 
 Par défaut : activé. Téléphone et TV. Clé : `openSubtitlesEnabled`
 
