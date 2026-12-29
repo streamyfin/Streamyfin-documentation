@@ -57,5 +57,5 @@ Les personnes qui gèrent Seerr le reçoivent dans Seerr.
 ## Quand ça ne marche pas
 
 - « Échec de la connexion » : vérifiez l'adresse et le mot de passe. L'application a besoin de Seerr 2.0.0 ou plus récent.
-- **Découvrir** a disparu : vous n'êtes plus connecté à Seerr. Retournez dans **Paramètres**, **Extensions**, **Seerr**.
+- **Découvrir** a disparu : vous n'êtes plus connecté à Seerr. Retournez dans **Paramètres**, **Extensions**, **Seerr**. Avec **Connexion automatique** activée, l'application vous connecte à chaque démarrage.
 - Seerr est derrière une page de connexion : voir [Un serveur derrière une passerelle](./behind-a-gateway.md#seerr-streamystats-and-marlin).
