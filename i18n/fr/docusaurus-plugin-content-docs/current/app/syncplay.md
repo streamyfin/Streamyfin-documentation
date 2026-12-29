@@ -21,6 +21,10 @@ Sur un téléphone ou une tablette, le bouton **SyncPlay** montre deux personnes
 2. Appuyez sur **Nouveau groupe**. La vidéo va dans la file d'attente du groupe, ou tous les épisodes si vous êtes sur la page d'une série. Rien ne se lance encore.
 3. Quand tout le monde est là, appuyez sur **Lire pour tout le monde**.
 
+![La fenêtre d'un groupe, avec Lire pour tout le monde et la file d'attente partagée](/img/shots/app/syncplay-1.webp)
+
+Affiche tirée de [Tears of Steel](https://mango.blender.org/), (CC) Blender Foundation, sous licence [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
 Sur une TV, le même bouton est à côté des boutons de lecture, sur la page d'un film ou d'un épisode.
 
 ## Rejoindre un groupe
@@ -38,7 +42,7 @@ Ouvrez SyncPlay. **Groupes sur ce serveur** montre chaque groupe avec les person
 
 Sur un téléphone ou une tablette, une fois dans un groupe, la page d'un film ou d'un épisode a un bouton avec une liste et un signe plus. Les saisons l'ont aussi. Appuyez dessus, puis choisissez **Lire ensuite** ou **Ajouter à la file d'attente**.
 
-Pour voir la **File d'attente partagée**, ouvrez de nouveau SyncPlay. Faites glisser une vidéo pour la déplacer, appuyez dessus pour la lire, ou sur sa croix pour la retirer. **Répéter** et **Aléatoire** sont en dessous. Pendant la lecture, le bouton avec deux personnes, dans le lecteur, ouvre aussi la file.
+Pour voir la **File d'attente partagée**, ouvrez de nouveau SyncPlay. Faites glisser une vidéo pour la déplacer, appuyez dessus pour la lire, ou sur sa croix pour la retirer. **Répéter** et **Aléatoire** sont en dessous. Pendant la lecture, un bouton du lecteur ouvre aussi la file. Il montre deux personnes sur un iPhone ou un iPad, et une liste sur Android.
 
 Sur une TV, vous ne pouvez pas ajouter à la file d'attente : **Lecture** la remplace. La file est dans le lecteur, pas dans la fenêtre de SyncPlay.
 

@@ -17,12 +17,16 @@ The **Search** tab of the app does not look for audiobooks.
 
 Open a book and tap **Play**, or tap one of its **Chapters** to start there. The book goes on when you leave the app, and you can control it from the lock screen. In the app, tap the small bar at the bottom of the screen to open the player.
 
+![The page of a book, with Play, the arrow that downloads it and its chapters](/img/shots/app/audiobooks-1.webp)
+
 In the player:
 
 - The line shows the current chapter. Two buttons go to the previous or the next one.
 - Two others go back 15 seconds or forward 30. You can choose [other values](./settings.md#audiobookSkipBackSeconds).
 - The speed goes from 0.5x to 3x, and stays the same for your next books.
 - The moon stops the book after a time, from 5 to 90 minutes, or at the **End of chapter**. The sound fades out during the last seconds.
+
+![The audiobook player, with the chapter, the speed, the moon and the button of the panel](/img/shots/app/audiobooks-2.webp)
 
 After a pause of a minute or more, the book starts again a few seconds earlier, so that you can find your place. To stop that, turn off [**Rewind on resume**](./settings.md#audiobookAutoRewind).
 

@@ -204,7 +204,7 @@ Dans **Réglages**, puis **Audio et sous-titres**. Les deux langues, **Lire la p
 
 ### Langue audio {#defaultAudioLanguage}
 
-La langue audio à chercher d'abord. Avec Jellyfin 12, la langue d'origine de la vidéo fait partie des choix.
+La langue audio à chercher d'abord. Avec Jellyfin 12 ou plus récent, la langue d'origine de la vidéo fait partie des choix.
 
 Par défaut : aucune. Téléphone et TV. Clé : `defaultAudioLanguage`
 
