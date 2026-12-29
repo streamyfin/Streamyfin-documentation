@@ -24,7 +24,8 @@ To change this, open **Settings**. Under **Appearance**:
 
 | Button | What it does |
 | --- | --- |
-| Left or right | Skips backward or forward |
+| Left or right, controls hidden | Skips backward or forward |
+| Left or right, controls shown | Goes from one button to the next. On the progress bar, moves through the video |
 | Up or down | Shows the controls |
 | Play/pause | Pauses or resumes, even with the controls hidden |
 | Back | Hides the controls. Press it again to leave the video: the app asks first |
