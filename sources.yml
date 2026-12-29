@@ -323,36 +323,47 @@ app/live-tv:
     - translations/en.json#live_tv
   check: [code, build]
 app/seerr:
+  app-version: v0.56.0
   app:
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/seerr/page.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/seerr/page.tsx
+    - components/seerr/AwaitTitleButton.tsx
     - components/seerr/RequestModal.tsx
     - components/seerr/SeerrAutoLogin.tsx
     - components/seerr/discover/RecentRequestsSlide.tsx
+    - components/seerr/tv/TVSeerrPage.tsx
+    - components/series/SeasonPicker.tsx
     - components/series/SeerrSeasons.tsx
+    - components/series/TVSeriesPage.tsx
     - components/settings/Seerr.tsx
+    - components/settings/notifications/NotificationsSettings.tsx
     - hooks/useSeerr.ts
     - hooks/useSeerrRequestOffer.ts
+    - hooks/useSeerrSeriesRequest.ts
+    - utils/awaitedTitles.ts
     - utils/seerr/requestCard.ts
     - utils/seerrQuickConnect.ts
     - translations/en.json#seerr
     - translations/en.json#home.settings.plugins.seerr
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/integrations:
+  app-version: v0.56.0
   app:
     - README.md
     - app/(auth)/(tabs)/_layout.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/page.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/streamystats/page.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/marlin-search/page.tsx
     - app/(auth)/(tabs)/(search)/index.tsx
     - components/home/StreamystatsPromotedWatchlists.tsx
     - components/home/StreamystatsRecommendations.tsx
-    - components/settings/KefinTweaks.tsx
-    - components/settings/PluginSettings.tsx
+    - components/more/MoreMenu.tsx
+    - components/settings/ConnectionPages.tsx
+    - hooks/useIntegrationSettings.ts
     - utils/atoms/filters.ts
+    - utils/settings/layout.ts
+    - utils/settings/registry.ts
     - translations/en.json#home.settings.plugins
     - translations/en.json#watchlists
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/settings:
   app-version: v0.56.0
   app:
