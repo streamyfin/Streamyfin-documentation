@@ -5,7 +5,7 @@ description: Écouter la musique de votre serveur Jellyfin sur votre téléphone
 
 Si votre serveur a une bibliothèque de musique, ouvrez-la depuis **Bibliothèque**. La musique est dans les applications pour téléphone et tablette, pas dans celles pour TV.
 
-La bibliothèque a quatre onglets : **Suggestions**, **Albums**, **Artistes** et **Playlists**. Pour trouver un morceau, un album ou un artiste par son nom, utilisez **Recherche**.
+La bibliothèque a quatre onglets : **Suggestions**, **Albums**, **Artistes** et **Playlists**. Pour trouver un morceau, un album ou un artiste par son nom, utilisez **Recherche**. Un morceau trouvé là ouvre son album.
 
 ## Écouter
 
@@ -28,7 +28,7 @@ Dans le lecteur, ouvrez la file d'attente à côté de **Lecture en cours** :
 - Appuyez longuement sur un morceau, puis faites-le glisser pour le déplacer.
 - Appuyez sur la croix pour le retirer.
 
-Pour ajouter un morceau, appuyez longuement dessus n'importe où dans l'application, ou touchez ses trois points. **Lire ensuite** le place juste après le morceau en cours, **Ajouter à la file d'attente** le place à la fin.
+Pour ajouter un morceau, appuyez longuement dessus dans **Suggestions**, un album, une playlist ou la page d'un artiste, ou touchez ses trois points. **Lire ensuite** le place juste après le morceau en cours, **Ajouter à la file d'attente** le place à la fin.
 
 L'application retient la file d'attente quand vous la fermez.
 
