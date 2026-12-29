@@ -33,7 +33,9 @@ Open the Jellyfin dashboard. **Streamyfin** is in the menu on the left, under **
 | **Home** | The rows of the home screen |
 | **Targeting** | Settings and notifications for a group or one user |
 | **Notifications** | What the server announces, and to whom |
-| **Other** | The tab that opens first, and the backup |
-| **Yaml Editor** | The whole configuration as text |
+| **Other** | The tab that opens first, and [the backup](./backup.md) |
+| **Yaml Editor** | [The whole configuration as text](/plugin/yaml-reference.mdx) |
 
 These pages are in English only, whatever the language of your dashboard.
+
+If something does not work, see [When the plugin misbehaves](./troubleshooting.md).

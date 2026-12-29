@@ -22,7 +22,7 @@ Une case avec un tiret veut dire que l'application décide. **Reset**, à côté
 
 Les noms ne sont pas toujours ceux de l'application. Activez **Keys**, en haut, pour voir la clé de chaque réglage : la [référence des réglages](../app/settings.md) donne la même.
 
-## À savoir avant de choisir
+## À savoir avant de choisir {#what-to-know-before-you-choose}
 
 **Suggested** remplace une fois ce que les gens avaient déjà choisi. Ensuite, leurs changements restent. Si vous proposez plus tard une autre valeur, elle est écrite une nouvelle fois.
 
@@ -44,7 +44,7 @@ L'application demande ses réglages au serveur quand elle démarre, quand quelqu
 
 Quand le serveur ne répond pas, l'application garde les derniers réglages reçus.
 
-## Les réglages qui demandent une application récente
+## Les réglages qui demandent une application récente {#settings-that-need-a-recent-app}
 
 Ces réglages demandent la version 0.56.0 de l'application. Une version plus ancienne les ignore.
 
@@ -59,6 +59,6 @@ Le plugin dit qu'aucune application ne lit encore **Player gestures**. Ce n'est 
 
 Aucune application ne lit encore **Episodes to keep**, **Download over** et **Delete any watched download**. Vous pouvez les laisser de côté.
 
-## Quand deux administrateurs changent quelque chose
+## Quand deux administrateurs changent quelque chose {#when-two-administrators-change-something}
 
 Si quelqu'un d'autre a enregistré pendant que votre page était ouverte, votre enregistrement est refusé. La page montre ce que l'autre personne a changé et garde vos propres changements. Choisissez de nouveau **Save changes** pour enregistrer les deux. Si vous avez changé le même réglage, le vôtre remplace le sien.

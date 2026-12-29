@@ -582,6 +582,31 @@ plugin/integrations:
     - Jellyfin.Plugin.Streamyfin/Configuration/Settings/SearchEngineRule.cs
     - Jellyfin.Plugin.Streamyfin/Integrations/IntegrationProbe.cs
   check: [code]
+plugin/backup:
+  app:
+    - hooks/usePushRegistration.ts
+  plugin:
+    - Jellyfin.Plugin.Streamyfin/Api/ConfigurationBackup.cs
+    - Jellyfin.Plugin.Streamyfin/Db/PluginDatabase.cs
+    - Jellyfin.Plugin.Streamyfin/Pages/Other/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/Other/index.js
+  check: [code]
+plugin/yaml-reference:
+  plugin:
+    - examples/full.yml
+    - Jellyfin.Plugin.Streamyfin/Pages/YamlEditor/index.html
+    - Jellyfin.Plugin.Streamyfin/Pages/YamlEditor/index.js
+    - Jellyfin.Plugin.Streamyfin/Pages/shared.js
+  check: [code]
+plugin/troubleshooting:
+  plugin:
+    - README.md
+    - .github/ISSUE_TEMPLATE/bug.yml
+    - Jellyfin.Plugin.Streamyfin/Db/PluginDatabase.cs
+    - Jellyfin.Plugin.Streamyfin/Pages/shared.js
+    - Jellyfin.Plugin.Streamyfin/Pages/Application/index.js
+    - Jellyfin.Plugin.Streamyfin/PushNotifications/NotificationHelper.cs
+  check: [code]
 
 contribute/index:
   ref: develop

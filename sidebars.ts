@@ -57,6 +57,9 @@ const sidebars: SidebarsConfig = {
     'plugin/notifications',
     'plugin/send-notifications',
     'plugin/integrations',
+    'plugin/backup',
+    'plugin/yaml-reference',
+    'plugin/troubleshooting',
   ],
   contribute: [
     'contribute/index',

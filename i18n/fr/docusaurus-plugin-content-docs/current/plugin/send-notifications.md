@@ -11,7 +11,7 @@ Créez une clé API : ouvrez le tableau de bord de Jellyfin, puis **Clés API**,
 
 Cette clé donne le contrôle complet de votre serveur Jellyfin. Ne la partagez pas, et utilisez une adresse en `https` quand le service n'est pas dans votre réseau.
 
-## Envoyer un message
+## Envoyer un message {#send-a-message}
 
 ```bash
 curl -X POST "https://jellyfin.example.com/Streamyfin/notification" \
@@ -36,7 +36,7 @@ Sans `username`, `userId` ni `isAdmin`, tout le monde reçoit le message. Avec u
 
 Personne ne peut désactiver ces messages dans l'application, et une pause ne les arrête pas. Envoyez-en peu.
 
-## Ce que répond le serveur
+## Ce que répond le serveur {#what-the-server-answers}
 
 | Code | Ce qu'il veut dire |
 | --- | --- |

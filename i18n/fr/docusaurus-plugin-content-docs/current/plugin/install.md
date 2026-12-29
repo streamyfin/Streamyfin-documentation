@@ -5,7 +5,7 @@ description: Ajouter le plugin Streamyfin à Jellyfin, le garder à jour, essaye
 
 Il vous faut Jellyfin 10.11.9 ou plus récent, ou Jellyfin 12, et un compte administrateur. Un serveur plus ancien refuse le plugin et continue de fonctionner sans lui.
 
-## Installer
+## Installer {#install}
 
 1. Ouvrez le tableau de bord de Jellyfin, puis **Extensions**.
 2. Choisissez **Gérer les dépôts**, puis **Nouveau dépôt**.
@@ -33,7 +33,7 @@ Jellyfin cherche les mises à jour à son démarrage et une fois par jour, et le
 Avant une mise à jour :
 
 - Sauvegardez votre serveur Jellyfin, comme avant toute mise à jour.
-- Dans le plugin, ouvrez **Other** et choisissez **Download a backup**. Le fichier contient tous les réglages du plugin, ses groupes, et ce que vous avez choisi pour un seul utilisateur. Il contient aussi votre clé Seerr : gardez-le en lieu sûr.
+- Dans le plugin, ouvrez **Other** et choisissez **Download a backup** : [la sauvegarde de Jellyfin ne prend rien du plugin](./backup.md). Le fichier contient aussi votre clé Seerr : gardez-le en lieu sûr.
 - Lisez les [notes de la nouvelle version](https://github.com/streamyfin/jellyfin-plugin-streamyfin/releases), en anglais.
 
 ## Essayer une version de test

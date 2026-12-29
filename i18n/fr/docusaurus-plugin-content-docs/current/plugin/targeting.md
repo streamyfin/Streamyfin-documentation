@@ -5,7 +5,7 @@ description: Donner à un groupe ou à une personne d'autres réglages qu'aux au
 
 Ce que vous réglez dans **Application** vaut pour tout le monde. L'onglet **Targeting** donne d'autres valeurs à certaines personnes : une qualité vidéo plus basse pour un groupe, un réglage déverrouillé pour un ami.
 
-## Lequel l'emporte
+## Lequel l'emporte {#which-one-wins}
 
 Le plus précis :
 

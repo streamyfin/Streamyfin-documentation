@@ -45,6 +45,16 @@ const config: Config = {
     locales,
   },
 
+  plugins: [
+    // Lets a page import a file of reference/ as text
+    () => ({
+      name: 'yaml-as-text',
+      configureWebpack: () => ({
+        module: {rules: [{test: /\.yml$/, type: 'asset/source'}]},
+      }),
+    }),
+  ],
+
   themes: [
     [
       '@easyops-cn/docusaurus-search-local',

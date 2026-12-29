@@ -43,7 +43,7 @@ The plugin has two rows that Jellyfin does not have. Add **An endpoint**, then t
 - `/streamyfin/v1/my-media` shows the libraries that the person can open.
 - `/streamyfin/v1/for-you` suggests movies and shows close to what the person watched lately. If you have [Streamystats](./integrations.md#streamystats), use its suggestions instead: they look at everything the person has watched.
 
-"For you" starts from the last 12 things watched. To change that, open **Yaml Editor** and add `seeds` to the row:
+"For you" starts from the last 12 things watched. To change that, open [**Yaml Editor**](/plugin/yaml-reference.mdx) and add `seeds` to the row:
 
 ```yaml
 - title: For you

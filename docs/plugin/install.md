@@ -33,7 +33,7 @@ Jellyfin looks for updates when it starts and once a day, and installs them by i
 Before an update:
 
 - Back up your Jellyfin server, as before any update.
-- In the plugin, open **Other** and choose **Download a backup**. The file has all the settings of the plugin, its groups, and what you chose for one user. It also contains your Seerr key: keep it in a safe place.
+- In the plugin, open **Other** and choose **Download a backup**: [the backup of Jellyfin takes nothing from the plugin](./backup.md). The file also contains your Seerr key: keep it in a safe place.
 - Read the [notes of the new version](https://github.com/streamyfin/jellyfin-plugin-streamyfin/releases).
 
 ## Try a test version

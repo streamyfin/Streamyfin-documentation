@@ -43,7 +43,7 @@ Le plugin a deux rangées que Jellyfin n'a pas. Ajoutez **An endpoint**, puis ta
 - `/streamyfin/v1/my-media` montre les médiathèques que la personne peut ouvrir.
 - `/streamyfin/v1/for-you` suggère des films et des séries proches de ce que la personne a regardé récemment. Si vous avez [Streamystats](./integrations.md#streamystats), prenez plutôt ses suggestions : elles tiennent compte de tout ce que la personne a regardé.
 
-« For you » part des 12 derniers titres regardés. Pour changer ce nombre, ouvrez **Yaml Editor** et ajoutez `seeds` à la rangée :
+« For you » part des 12 derniers titres regardés. Pour changer ce nombre, ouvrez [**Yaml Editor**](/plugin/yaml-reference.mdx) et ajoutez `seeds` à la rangée :
 
 ```yaml
 - title: For you

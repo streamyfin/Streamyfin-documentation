@@ -58,4 +58,6 @@ Each device receives its messages in its own language. The plugin is translated 
 - They turned this event off, or paused everything. [Targeting](./targeting.md#their-notifications) shows what one person turned off.
 - The server cannot reach the internet. The messages go through Expo, then through Apple or Google: see [Notifications and your privacy](../app/privacy.md#notifications).
 
+If none of this explains it, [the log of the server says what left](./troubleshooting.md#a-notification-does-not-arrive).
+
 To send your own messages, see [Send your own notifications](./send-notifications.md).

@@ -52,10 +52,12 @@ Chaque appareil reçoit ses messages dans sa propre langue. Le plugin est tradui
 3. Écrivez la vôtre, et gardez les marques entre accolades, comme `{0}` : le plugin y met le nom du film ou de la personne.
 4. Choisissez **Save changes**.
 
-## Quand rien n'arrive
+## Quand rien n'arrive {#when-nothing-arrives}
 
 - La personne n'a jamais ouvert l'application sur un téléphone ou une tablette, ou son téléphone bloque ses notifications.
 - Elle a désactivé cet événement, ou tout mis en pause. [Targeting](./targeting.md#their-notifications) montre ce qu'une personne a désactivé.
 - Le serveur n'a pas accès à internet. Les messages passent par Expo, puis par Apple ou Google : voir [Les notifications et votre vie privée](../app/privacy.md#notifications).
+
+Si rien de cela n'explique le problème, [le journal du serveur dit ce qui est parti](./troubleshooting.md#a-notification-does-not-arrive).
 
 Pour envoyer vos propres messages, voir [Envoyer vos propres notifications](./send-notifications.md).
