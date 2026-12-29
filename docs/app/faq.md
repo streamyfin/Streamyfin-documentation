@@ -29,7 +29,7 @@ Yes, on a phone or a tablet, once the video is downloaded. See [Download and wat
 
 ## Can I watch live TV?
 
-Yes, if your server has channels. The app cannot schedule a recording. See [Live TV](./live-tv.md).
+Yes, if your server has channels, but many of them do not play for now. The next version of the app fixes this. The app cannot schedule a recording. See [Live TV](./live-tv.md).
 
 ## Why is a library missing?
 

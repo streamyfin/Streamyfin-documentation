@@ -29,7 +29,7 @@ Oui, sur un téléphone ou une tablette, une fois la vidéo téléchargée. Voye
 
 ## Puis-je regarder la TV en direct ?
 
-Oui, si votre serveur a des chaînes. L'application ne sait pas programmer un enregistrement. Voyez [TV en direct](./live-tv.md).
+Oui, si votre serveur a des chaînes, mais beaucoup ne se lisent pas pour l'instant. La prochaine version de l'application corrige cela. L'application ne sait pas programmer un enregistrement. Voyez [TV en direct](./live-tv.md).
 
 ## Pourquoi manque-t-il une bibliothèque ?
 
