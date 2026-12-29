@@ -3,6 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import locales from './locales.json';
 import versions from './pinned-versions.json';
+import frenchSpaces from './src/remark/french-spaces';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -63,6 +64,7 @@ const config: Config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
+          remarkPlugins: [frenchSpaces],
           editUrl:
             'https://github.com/streamyfin/streamyfin-documentation/blob/main/',
           editLocalizedFiles: true,
