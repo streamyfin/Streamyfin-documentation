@@ -40,6 +40,6 @@ The TV apps have no page for these add-ons. The rows of Streamystats and the **W
 
 ## When it does not work
 
-- **Search** finds nothing any more: the search engine you chose does not answer. Turn off **Enable Marlin search**, or **Use for search** in **Streamystats**, to go back to the search of Jellyfin. Songs, albums and artists always use the search of Jellyfin.
+- **Search** finds nothing any more: the search engine you chose does not answer. To go back to the search of Jellyfin, turn off **Enable Marlin search**, or turn off **Use for search** in **Streamystats** and tap **Save**. Songs, albums and artists always use the search of Jellyfin.
 - The person who runs the server has just changed something: tap **Refresh settings from server** at the bottom of **Plugins**.
 - The service is behind a login page: see [A server behind a login gateway](./behind-a-gateway.md#seerr-streamystats-and-marlin).

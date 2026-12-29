@@ -14,7 +14,7 @@ Otherwise, on a phone or a tablet:
 1. Open **Settings**, then **Plugins**, then **Seerr**.
 2. Enter the **Server URL** that the person who runs the server gave you.
 3. If the app asks for a password, enter the one of your Jellyfin account. It does not ask when the server has Quick Connect.
-4. Tap **Login**.
+4. Tap **Login**. With a Seerr older than 3.4, this first try can fail, and the app then asks for the password: enter it and tap **Login** again.
 
 The page then shows how many requests you have made and your limits, if you have any.
 
