@@ -83,6 +83,9 @@ test('readSources refuses an app-version that is not a version, or with a ref', 
     readSources(fixture('app-version: main\ncheck: [code]')),
   ).toThrow(/main/);
   expect(() =>
+    readSources(fixture('app-version: [v1.1.0]\ncheck: [code]')),
+  ).toThrow(/app-version/);
+  expect(() =>
     readSources(fixture('ref: develop\napp-version: v1.1.0\ncheck: [code]')),
   ).toThrow(/develop/);
 });
