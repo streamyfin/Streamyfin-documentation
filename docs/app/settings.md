@@ -10,7 +10,7 @@ Each entry here ends with three things: the value on a new install, the devices 
 
 The key is for administrators. With the [Streamyfin plugin](../plugin/index.md), the person who runs the server can choose the value of a setting for everyone, or lock it. A locked line says **Disabled by admin**.
 
-To go back to the original values, use **Reset the settings on this page**, at the bottom of a page, or **Reset all settings**, at the bottom of **Settings**. Each setting takes the value your server gives, or the one of the app when it gives none. The addresses and keys you typed for Seerr, Streamystats, Marlin and OpenSubtitles go too: the app asks first, and you may have to sign in to Seerr again. What your administrator locked, the crash reports setting, your accounts, custom headers, local network and downloads stay as they are.
+To go back to the original values, or to the ones your administrator suggests, use **Reset the settings on this page**, at the bottom of a page, or **Reset all settings**, at the bottom of **Settings**. Each setting takes the value your server gives, or the one of the app when it gives none. The addresses and keys you typed for Seerr, Streamystats, Marlin and OpenSubtitles go too: the app asks first, and you may have to sign in to Seerr again. What your administrator locked, the crash reports setting, your accounts, custom headers, local network and downloads stay as they are.
 
 ## Playback
 
