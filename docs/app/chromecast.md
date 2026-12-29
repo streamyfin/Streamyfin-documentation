@@ -23,10 +23,10 @@ Open the song that is playing and tap the cast button there. The queue goes with
 - Where you stop is not saved. A video starts where you left it, but what you watch on the Chromecast does not count: **Continue watching** stays as it was.
 - The next episode does not start by itself, and there is no button to skip intros or credits.
 - The quality goes up to 16 Mb/s.
-- Your server converts most files for the Chromecast. Only MP4 files in H.264, with sound in AAC, MP3, Opus or Vorbis, are sent as they are. Converted sound is in stereo.
+- Your server converts most files for the Chromecast. Only MP4 files in H.264, with sound in AAC, MP3, Opus or Vorbis, can be sent as they are. A lower quality, or subtitles that are images, as on a Blu-ray, can make your server convert these too. Converted sound is in stereo.
 - A video that you have downloaded cannot be sent from the phone. The Chromecast always reads it from your server.
 
-If your Chromecast can play H.265, turn on **Enable H265 for Chromecast** in **Settings**, then **Playback & controls**. MP4 files in H.265, with the same kinds of sound, are then sent as they are too, so your server has less to convert.
+If your Chromecast can play H.265, turn on **Enable H265 for Chromecast** in **Settings**, then **Playback & controls**. MP4 files in H.265, with the same kinds of sound, can then be sent as they are too, so your server has less to convert.
 
 ## When it does not work
 
