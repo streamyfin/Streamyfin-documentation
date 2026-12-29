@@ -182,7 +182,7 @@ Par défaut : 140 Mb/s. Téléphone et TV. Clé : `autoBitrateInNetworkMin`
 
 ### Adapter pendant la lecture {#autoBitrateAdapt}
 
-Permet à Auto de baisser la qualité quand la vidéo se bloque, puis de la remonter dès que la connexion le permet.
+Permet à Auto de baisser la qualité quand la vidéo se bloque, puis de la remonter dès que la connexion le permet. Cela ne marche que dans le lecteur natif.
 
 Par défaut : activé. Téléphone et TV. Clé : `autoBitrateAdapt`
 

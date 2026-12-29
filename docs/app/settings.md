@@ -182,7 +182,7 @@ Default: 140 Mb/s. Phone and TV. Key: `autoBitrateInNetworkMin`
 
 ### Adapt during playback {#autoBitrateAdapt}
 
-Lets Auto lower the quality when the video stalls, and raise it again once the connection allows.
+Lets Auto lower the quality when the video stalls, and raise it again once the connection allows. This only works in the native player.
 
 Default: on. Phone and TV. Key: `autoBitrateAdapt`
 
