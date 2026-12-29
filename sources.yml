@@ -208,7 +208,8 @@ app/tv:
     - utils/tvDiscovery/sync.ts
     - translations/en.json#home.settings.security
     - translations/en.json#home.settings.video_player
-  check: [code]
+  # Tried on Android TV, not on Apple TV.
+  check: [code, build]
 
 plugin/index:
   plugin: [README.md]
