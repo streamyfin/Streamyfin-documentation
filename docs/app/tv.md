@@ -7,18 +7,27 @@ The apps for Apple TV and Android TV have their own screens, made for a remote. 
 
 ## Find something to watch
 
-The tabs are at the top of the screen. **Settings** is one of them.
+The tabs are at the top of the screen: **Home**, **Search**, **Favorites**, **Library** and **Settings**. **Watchlists** joins them if [Streamystats](./integrations.md) is set up.
 
 **Home** starts with a large carousel of what you are watching and what comes next. Press and hold the center button on a poster to mark it as watched or not watched.
 
+In a library, the buttons at the top open the filters and the sort order. **A–Z** goes to a letter when the list is sorted by name. In a library of movies or videos, **Play all** and **Shuffle** play what is listed. In a library of TV shows, **Upcoming** lists the episodes about to air.
+
 The page of a movie or a show plays its theme music, if the server has it.
 
-To change this, open **Settings**. Under **Appearance**:
+### Change what you see
+
+Open **Settings**. In **Home**:
 
 - **Hero carousel** shows or hides the carousel.
-- **Dynamic home backdrop** changes the background with the poster you are on.
-- **Theme music** turns the music on or off.
+- **Dynamic home backdrop** changes the background with the poster you are on. It only shows without the carousel.
+- **Upcoming episodes on home** adds a row with the episodes about to air.
+
+In **Interface**:
+
 - **Display size** makes texts and posters smaller or larger.
+- **Theme music** turns the music on or off.
+- **Hide libraries** removes a library from **Home** and **Library**.
 
 ## Control the video
 
@@ -28,16 +37,19 @@ To change this, open **Settings**. Under **Appearance**:
 | Left or right, controls shown | Goes from one button to the next. On the progress bar, moves through the video |
 | Up or down | Shows the controls |
 | Play/pause | Pauses or resumes, even with the controls hidden |
-| Back | Hides the controls. Press it again to leave the video: the app asks first |
+| Back | Hides the controls. With the controls hidden, leaves the video |
+
+To be asked before the video stops, turn on **Confirm before stopping playback** in **Settings**, then **Playback**.
 
 The quality, the audio and the subtitles are in the controls. You can also choose them before you play, on the page of the movie or the episode.
 
 ## Choose the player
 
-In **Settings**, under **Video player**:
+In **Settings**, then **Video player**:
 
-- On Android TV, you can choose between two engines. **MPV** is the default and shows every subtitle style, but it converts HDR to SDR. **ExoPlayer** plays HDR, but ignores the advanced styles of ASS subtitles.
-- **Native player (experimental)** gives the player other controls. On Apple TV, it needs tvOS 26 and is on at first. On Android TV, it is off at first.
+- On Android TV, **Playback engine** gives you two choices. **MPV** is the default and shows every subtitle style, but it converts HDR to SDR. **ExoPlayer** plays HDR, but ignores the advanced styles of ASS subtitles.
+- On Android TV, **Native player (experimental)** gives the player other controls. It is off at first. With it on, **Match display refresh rate** sets the TV to a rate that suits the video.
+- On Apple TV, **Native player** is on at first. It needs tvOS 26: before that, the app uses the previous player.
 
 If something goes wrong during playback, changing one of these is a good first step.
 
@@ -52,9 +64,11 @@ The list is updated when you open **Home** in Streamyfin.
 
 ## Share the TV
 
-- **Switch user on this server**, in **Settings**, changes account without signing in again. It works once [another account is saved](./sign-in-on-tv.md#use-several-accounts-on-the-tv) on the TV. If that account is protected, the app asks for its PIN or password.
-- **Inactivity timeout**, under **Security**, signs you out when nobody has used the remote for the time you choose. It is off at first. With **Native player (experimental)** on, the time also runs while a video plays, so choose **4 hours** to finish a movie. With that player off, a video that is playing does not count.
+Open **Settings**, then **Account**, the first line:
+
+- **Switch user** changes account without signing in again. It works once [another account is saved](./sign-in-on-tv.md#use-several-accounts-on-the-tv) on the TV. If that account is protected, the app asks for its PIN or password.
+- **Inactivity timeout** signs you out when nobody has used the remote for the time you choose. It is off at first. A video that is playing does not count, a paused one does.
 
 ## What the TV apps do not have
 
-[Downloads](./downloads.md), [casting](./chromecast.md) and music are only in the apps for phones and tablets.
+[Downloads](./downloads.md), [casting](./chromecast.md), music and audiobooks are only in the apps for phones and tablets.
