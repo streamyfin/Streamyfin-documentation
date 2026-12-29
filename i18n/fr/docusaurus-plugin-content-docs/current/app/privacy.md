@@ -19,7 +19,7 @@ Ils ne reçoivent quelque chose que si leur adresse est dans l'application. Vous
 
 ## Les autres services
 
-Les interrupteurs cités ici sont dans **Paramètres**, puis **Extensions**. Sur une TV, ils sont dans **Paramètres**, sous **Extensions**.
+Les interrupteurs cités ici sont dans **Paramètres**, puis **Extensions**. Sur une TV, ils sont dans **Réglages**, sous **Extensions**.
 
 ### Rapports de plantage
 
