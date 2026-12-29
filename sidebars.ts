@@ -48,7 +48,12 @@ const sidebars: SidebarsConfig = {
       ],
     },
   ],
-  plugin: ['plugin/index'],
+  plugin: [
+    'plugin/index',
+    'plugin/install',
+    'plugin/app-settings',
+    'plugin/targeting',
+  ],
   contribute: [
     'contribute/index',
     'contribute/app',
