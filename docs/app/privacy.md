@@ -51,9 +51,9 @@ To stop, refuse notifications for Streamyfin in the settings of your phone. When
 
 ### OpenSubtitles
 
-This concerns you only if you entered [your own API key](./settings.md#openSubtitlesApiKey). When your server cannot find subtitles, the app asks OpenSubtitles directly. It sends your key, the language, and the IMDb number of the title, or its name and its year.
+This concerns you only if the app has [an API key](./settings.md#openSubtitlesApiKey): the one you entered, or one that the person who runs the server gives to everyone with the plugin. When your server cannot find subtitles, the app asks OpenSubtitles directly. It sends the key, the language, and the IMDb number of the title, or its name and its year. For an episode, it also sends the season and episode numbers.
 
-Turn off **Search OpenSubtitles** to stop it. Your key stays in the app.
+Turn off **Search OpenSubtitles** to stop it. The key stays in the app.
 
 ### Chromecast
 

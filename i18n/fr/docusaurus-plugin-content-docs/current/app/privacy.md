@@ -51,9 +51,9 @@ Pour arrêter, refusez les notifications de Streamyfin dans les réglages de vot
 
 ### OpenSubtitles
 
-Cela ne vous concerne que si vous avez saisi [votre propre clé API](./settings.md#openSubtitlesApiKey). Quand votre serveur ne trouve pas de sous-titres, l'application interroge OpenSubtitles directement. Elle envoie votre clé, la langue, et le numéro IMDb du titre, ou son nom et son année.
+Cela ne vous concerne que si l'application a [une clé API](./settings.md#openSubtitlesApiKey) : celle que vous avez saisie, ou celle que la personne qui gère le serveur donne à tout le monde avec le plugin. Quand votre serveur ne trouve pas de sous-titres, l'application interroge OpenSubtitles directement. Elle envoie la clé, la langue, et le numéro IMDb du titre, ou son nom et son année. Pour un épisode, elle envoie aussi les numéros de saison et d'épisode.
 
-Désactivez **Rechercher sur OpenSubtitles** pour l'arrêter. Votre clé reste dans l'application.
+Désactivez **Rechercher sur OpenSubtitles** pour l'arrêter. La clé reste dans l'application.
 
 ### Chromecast
 
