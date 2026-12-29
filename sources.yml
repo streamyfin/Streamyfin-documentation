@@ -182,16 +182,30 @@ app/downloads:
   # The offline position was replayed on the API of Jellyfin 10.11 and 12.4.
   check: [code, build]
 app/chromecast:
+  app-version: v0.56.0
   app:
+    - README.md
     - app.config.ts
-    - app/(auth)/now-playing.tsx
-    - components/Chromecast.tsx
+    - app/(auth)/(tabs)/(home)/_layout.tsx
     - components/PlayButton.tsx
-    - components/settings/ChromecastSettings.tsx
-    - hooks/useMusicCast.ts
-    - utils/profiles/chromecast.ts
-    - utils/profiles/chromecasth265.ts
-  check: [code, people]
+    - components/cast/OutputButton.tsx
+    - components/cast/OutputPickerActions.tsx
+    - components/cast/RemotePlayerController.tsx
+    - components/settings/CastReceiverSettings.tsx
+    - components/settings/RemotePlaybackQualitySettings.tsx
+    - constants/Cast.ts
+    - services/audio/castOutput.ts
+    - utils/audiobooks/books.ts
+    - utils/cast/playTarget.ts
+    - utils/cast/receiverCapabilities.ts
+    - utils/cast/remoteQuality.ts
+    - utils/remotePlayer/buildRemotePlayerConfig.ts
+    - utils/remotePlayer/playOnRemote.ts
+    - translations/en.json#cast
+    - translations/en.json#home.settings.remote_quality
+    - translations/en.json#home.settings.cast_receiver
+  # The formats come from the receiver, streamyfin/streamyfin-cast v0.1.1.
+  check: [code]
 app/tv:
   app:
     - app/(auth)/(tabs)/_layout.tsx
