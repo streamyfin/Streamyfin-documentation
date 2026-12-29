@@ -158,29 +158,38 @@ app/skip-segments:
   # iPhone and iPad were not checked: Android phone only.
   check: [code, build]
 app/downloads:
+  app-version: v0.56.0
   app:
     - app/(auth)/(tabs)/(home)/downloads/index.tsx
     - components/BitrateSelector.tsx
     - components/DownloadItem.tsx
     - components/downloads/DownloadCard.tsx
+    - components/downloads/DownloadDecisionSummary.tsx
+    - components/home/Home.tsx
     - components/PlayButton.tsx
     - components/series/SeasonPicker.tsx
     - components/settings/StorageSettings.tsx
+    - constants/Downloads.ts
     - hooks/useItemActionSheet.ts
+    - hooks/useOfflineProgressSync.ts
     - hooks/useTwoWaySync.ts
+    - modules/background-downloader/android/src/main/java/expo/modules/backgrounddownloader/DownloadJobService.kt
     - providers/Downloads/additionalDownloads.ts
+    - providers/Downloads/downloadErrors.ts
     - providers/Downloads/downloadRequest.ts
     - providers/Downloads/hooks/useDownloadEventHandlers.ts
     - providers/Downloads/hooks/useDownloadOperations.ts
     - providers/Downloads/hooks/useDownloadReconciliation.ts
+    - providers/Downloads/notifications.ts
     - utils/jellyfin/media/getStreamUrl.ts
     - utils/profiles/download.ts
+    - utils/profiles/subtitles.ts
     - translations/en.json#home.downloads
     - translations/en.json#home.settings.storage
     - translations/en.json#item_card.download
-  # iPhone and iPad were not checked: Android phone only.
   # The offline position was replayed on the API of Jellyfin 10.11 and 12.4.
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/chromecast:
   app-version: v0.56.0
   app:
