@@ -10,7 +10,7 @@ Each entry here ends with three things: the value on a new install, the devices 
 
 The key is for administrators. With the [Streamyfin plugin](../plugin/index.md), the person who runs the server can choose the value of a setting for everyone, or lock it. A locked line says **Disabled by admin**.
 
-To go back to the original values, use **Reset the settings on this page**, at the bottom of a page, or **Reset all settings**, at the bottom of **Settings**. The second one asks first, because it also clears the addresses and keys of Seerr, Streamystats, Marlin and OpenSubtitles. What your administrator locked, your accounts and your downloads stay as they are.
+To go back to the original values, or to the ones your administrator suggests, use **Reset the settings on this page**, at the bottom of a page, or **Reset all settings**, at the bottom of **Settings**. Each setting takes the value your server gives, or the one of the app when it gives none. The addresses and keys you typed for Seerr, Streamystats, Marlin and OpenSubtitles go too: the app asks first, and you may have to sign in to Seerr again. What your administrator locked, the crash reports setting, your accounts, custom headers, local network and downloads stay as they are.
 
 ## Playback
 
@@ -24,7 +24,7 @@ Default: on. Phone and TV. Key: `autoPlayNextEpisode`
 
 ### Ask "Are you still watching?" {#stillWatchingPreset}
 
-After a while without a sign from you, asks if you are still there instead of starting the next episode. **Short** asks after 1 hour and 2 episodes, **Default** after 1 hour 30 and 3 episodes, **Long** after 2 hours 30 and 5 episodes, **Very long** after 4 hours and 8 episodes. **Disabled** never asks. On a TV, the setting only works with the native player.
+When episodes have followed one another by themselves for a while, asks if you are still there instead of starting the next one. **Short** asks once you have watched for 1 hour and 2 episodes have started by themselves, **Default** 1 hour 30 and 3 episodes, **Long** 2 hours 30 and 5 episodes, **Very long** 4 hours and 8 episodes. The count starts over when you start a video yourself. With the Classic player, the same time without touching the screen is enough, whatever the number of episodes. **Disabled** never asks. On a TV, the setting only works with the native player.
 
 Default: Default. Phone and TV. Key: `stillWatchingPreset`
 
@@ -66,7 +66,7 @@ Default: Follow device orientation. Phone only. Key: `defaultVideoOrientation`
 
 ### Don't wait for this device {#syncPlayIgnoreWait}
 
-In a SyncPlay group, the others start and resume without waiting for this device. The line only appears when your account can use SyncPlay.
+In a SyncPlay group, the others start and resume without waiting for this device. On an Apple TV, the line only appears from tvOS 26, which SyncPlay needs.
 
 Default: off. Phone and TV. Key: `syncPlayIgnoreWait`
 
@@ -182,7 +182,7 @@ Default: 140 Mb/s. Phone and TV. Key: `autoBitrateInNetworkMin`
 
 ### Adapt during playback {#autoBitrateAdapt}
 
-Lets Auto lower the quality when the video stalls, and raise it again once the connection allows.
+Lets Auto lower the quality when the video stalls, and raise it again once the connection allows. This only works in the native player.
 
 Default: on. Phone and TV. Key: `autoBitrateAdapt`
 
