@@ -3,6 +3,7 @@ import {reader, type RepoName} from '../scripts/lib/repos';
 import {
   developWarnings,
   missing,
+  pageVersion,
   readSources,
   readVersions,
 } from '../scripts/lib/sources';
@@ -11,25 +12,39 @@ import {
 const TIMEOUT = 120_000;
 const repos: RepoName[] = ['app', 'plugin'];
 
-function entries(repo: RepoName, ref?: 'develop'): string[] {
-  const pages = Object.values(readSources()).filter((page) => page.ref === ref);
-  return [...new Set(pages.flatMap((page) => page[repo] ?? []))];
-}
+const sources = Object.entries(readSources());
+const entries = (repo: RepoName) => [
+  ...new Set(
+    sources.flatMap(([, page]) => (page.ref ? (page[repo] ?? []) : [])),
+  ),
+];
 
 test.each(repos)(
-  'every source of the %s exists at the pinned tag',
+  'every source of the %s exists at the version its page describes',
   (repo) => {
-    const tag = readVersions()[repo];
-    expect(missing(reader(repo), tag, entries(repo))).toEqual([]);
+    const gone = sources
+      .filter(([, page]) => !page.ref)
+      .flatMap(([id, page]) =>
+        missing(reader(repo), pageVersion(page, repo), page[repo] ?? []).map(
+          (entry) => `${id}: ${entry}`,
+        ),
+      );
+    expect(gone).toEqual([]);
   },
   TIMEOUT,
 );
+
+test('app-version is gone once pinned-versions.json is at that version', () => {
+  const {app} = readVersions();
+  const done = sources.filter(([, page]) => page['app-version'] === app);
+  expect(done.map(([id]) => id)).toEqual([]);
+});
 
 // The state of develop must not block a documentation change or a deployment
 test.each(repos)(
   'a source of the %s that left develop is only a warning',
   (repo) => {
-    for (const warning of developWarnings(repo, entries(repo, 'develop'))) {
+    for (const warning of developWarnings(repo, entries(repo))) {
       console.warn(warning);
     }
   },

@@ -3,6 +3,9 @@
 # plugin: files of streamyfin/jellyfin-plugin-streamyfin, at the tag in pinned-versions.json.
 #   A path may end with #a.b.c to cite one part of a JSON file.
 # ref: develop, for the pages that follow that branch instead of the tag.
+# app-version: the tag of the app that the page describes, when it is already
+#   written for a newer one than pinned-versions.json. Removed once that file is
+#   at the same version.
 # check: how the page was checked before it was merged.
 #   code     the sources were read
 #   build    done on the published app, or on this site for its own pages
@@ -12,7 +15,7 @@
 #   people   confirmed by a maintainer, the code does not say
 
 app/index:
-  app: [README.md, app.json, LICENSE.txt, utils/jellyfin/checkServer.ts]
+  app: [README.md, app.json, LICENSE.txt, utils/jellyfin/checkServer.ts, components/library/Libraries.tsx]
   check: [code, stores]
 app/install:
   app: [README.md, app.json, eas.json, .github/workflows/release.yml]
@@ -20,14 +23,17 @@ app/install:
 app/connect:
   app:
     - app/login.tsx
-    - app/(auth)/(tabs)/(home)/settings.tsx
-    - app/(auth)/(tabs)/(home)/settings/network/page.tsx
+    - components/more/MoreMenu.tsx
+    - components/settings/SettingsHero.tsx
+    - components/settings/AccountPage.tsx
+    - components/settings/ConnectionPages.tsx
     - components/login/Login.tsx
     - components/login/QuickConnectCodeModal.tsx
     - components/PreviousServersList.tsx
     - components/AccountsSheet.tsx
     - components/SaveAccountModal.tsx
     - hooks/useJellyfinDiscovery.tsx
+    - hooks/useLoginLink.ts
     - providers/JellyfinProvider.tsx
     - providers/ServerUrlProvider.tsx
     - providers/WifiSsidProvider.tsx
@@ -41,95 +47,114 @@ app/connect:
     - translations/en.json#pin
     - translations/en.json#home.settings.network
     - translations/en.json#home.settings.quick_connect
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet, and the pictures show 0.55.2.
+  check: [code]
 app/sign-in-on-tv:
   app:
     - components/login/TVLogin.tsx
     - components/login/TVQRCodeDisplay.tsx
     - components/companion/CompanionLoginScreen.tsx
-    - app/(auth)/(tabs)/(home)/companion-login.tsx
-    - app/(auth)/(tabs)/(home)/settings.tsx
-    - app/(auth)/(tabs)/(home)/settings.tv.tsx
+    - components/settings/AccountPage.tsx
+    - components/tv/settings/TVAccountPage.tsx
+    - components/tv/settings/TVSettingsHome.tsx
     - constants/QuickConnect.ts
     - utils/quickConnectPairing.ts
     - translations/en.json#companion_login
     - translations/en.json#pairing
-  # Apple TV was not checked: Android TV only.
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet, and the picture shows 0.55.2.
+  check: [code]
 app/behind-a-gateway:
   app:
     - docs/custom-headers.md
-    - components/PlayButton.tsx
+    - components/login/Login.tsx
     - components/PreviousServersList.tsx
     - components/settings/CustomHeadersSettings.tsx
     - components/settings/CustomHeaderSelector.tsx
-    - components/tv/settings/TVCustomHeadersSection.tsx
+    - components/settings/ConnectionPages.tsx
+    - components/tv/settings/TVConnectionPages.tsx
+    - components/tv/settings/TVHeaderRows.tsx
     - utils/customHeaders/normalize.ts
     - utils/customHeaders/presets.ts
     - utils/customHeaders/resolve.ts
     - translations/en.json#custom_headers
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet, and the picture shows 0.55.2.
+  check: [code]
 app/home-and-libraries:
   app:
     - app/(auth)/(tabs)/_layout.tsx
     - app/(auth)/(tabs)/(home)/_layout.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/streamystats/page.tsx
+    - app/(auth)/(tabs)/(libraries)/_layout.tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/[libraryId].tsx
+    - app/(auth)/(tabs)/(search)/index.tsx
+    - components/filters/SortButton.tsx
+    - components/home/Favorites.tsx
     - components/home/Home.tsx
     - components/home/HomeHeroCarousel.tsx
+    - components/library/AlphabetRail.tsx
     - components/library/Libraries.tsx
-    - components/settings/AppearanceSettings.tsx
-    - app/(auth)/(tabs)/(libraries)/_layout.tsx
-    - app/(auth)/(tabs)/(libraries)/[libraryId].tsx
-    - app/(auth)/(tabs)/(search)/index.tsx
-    - app/(auth)/(tabs)/(favorites)/index.tsx
-    - app/(auth)/(tabs)/(watchlists)/index.tsx
-    - app/(auth)/(tabs)/(custom-links)/index.tsx
+    - components/library/LibraryPlayButtons.tsx
+    - components/more/CustomLinksGroup.tsx
+    - components/more/MoreMenu.tsx
+    - hooks/useTabBarLibrarySheet.ts
+    - utils/jellyfin/serverVersion.ts
+    - utils/library/libraryItemsQuery.ts
+    - utils/library/libraryTabs.ts
+    - utils/settings/layout.ts
+    - utils/settings/registry.ts
+    - utils/tvTabs.ts
     - translations/en.json#tabs
     - translations/en.json#search
     - translations/en.json#library
     - translations/en.json#favorites
     - translations/en.json#watchlists
     - translations/en.json#custom_links
-    - translations/en.json#home.settings.appearance
-    - translations/en.json#home.settings.plugins.streamystats
-  # iPhone and iPad were not checked: Android phone only.
-  check: [code, build]
+    - translations/en.json#home.sessions
+    - translations/en.json#more
+    - translations/en.json#upcoming
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/player:
   app:
-    - app/(auth)/player/direct-player.tsx
-    - components/BitrateSelector.tsx
     - components/PlaybackSpeedSelector.tsx
-    - components/video-player/controls/BottomControls.tsx
     - components/video-player/controls/Controls.tsx
     - components/video-player/controls/GestureOverlay.tsx
     - components/video-player/controls/HeaderControls.tsx
     - components/video-player/controls/TechnicalInfoOverlay.tsx
     - components/video-player/controls/dropdown/DropdownView.tsx
-    - modules/mpv-player/ios/NativePlayer/Views/TechnicalInfoOverlay.swift
-    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/CenterControls.kt
-    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/TechnicalInfoOverlay.kt
-    - utils/jellyfin/playMethod.ts
-    - modules/mpv-player/ios/NativePlayer/Views/PlayerControlsRootView.swift
-    - modules/mpv-player/ios/NativePlayer/Views/PlayerTopBar.swift
+    - constants/Bitrate.ts
+    - constants/Playback.ts
+    - constants/StillWatching.ts
     - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/GesturePlane.kt
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/PlayerMenus.kt
     - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/PlayerTopBar.kt
-    - components/settings/GestureControls.tsx
-    - components/settings/MediaToggles.tsx
-    - components/settings/VideoPlayerSelector.tsx
-    - components/settings/PlaybackControlsSettings.tsx
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/ui/TechnicalInfoOverlay.kt
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/PiPController.kt
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/playback/PlaybackService.kt
+    - modules/mpv-player/ios/ExternalDisplay/ExternalDisplayCoordinator.swift
+    - modules/mpv-player/ios/NativePlayer/Views/PlayerControlsRootView.swift
+    - modules/mpv-player/ios/NativePlayer/Views/PlayerMenus.swift
+    - modules/mpv-player/ios/NativePlayer/Views/PlayerTopBar.swift
+    - modules/mpv-player/ios/NativePlayer/Views/TechnicalInfoOverlay.swift
+    - utils/adaptiveAuto.ts
     - utils/atoms/settings.ts
+    - utils/bitrate.ts
+    - utils/jellyfin/playMethod.ts
+    - utils/nativePlayer/buildNativePlayerConfig.ts
+    - utils/playerGestures.ts
+    - utils/settings/layout.ts
     - translations/en.json#player
     - translations/en.json#chapters
     - translations/en.json#home.settings.gesture_controls
+    - translations/en.json#home.settings.quality
     - translations/en.json#home.settings.video_player
-  # iPhone and iPad were not checked: Android phone only.
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet, and the pictures show 0.55.2.
+  check: [code]
 app/subtitles-and-audio:
   app:
+    - app/(auth)/player/direct-player.tsx
     - components/MediaSourceButton.tsx
-    - components/settings/SubtitleToggles.tsx
-    - components/settings/PluginSettings.tsx
     - components/settings/SubtitlePreview.tsx
+    - components/video-player/controls/dropdown/DropdownView.tsx
     - components/video-player/controls/hooks/useAutoSubtitlesOnMute.ts
     - hooks/useRemoteSubtitles.ts
     - utils/autoSubtitleOnMute.ts
@@ -138,184 +163,304 @@ app/subtitles-and-audio:
     - utils/jellyfin/subtitleSearchAccess.ts
     - utils/opensubtitles/api.ts
     - utils/seriesTrackMemory.ts
+    - utils/settings/layout.ts
     - translations/en.json#home.settings.subtitles
-    - translations/en.json#home.settings.plugins
     - translations/en.json#home.settings.audio
-  # iPhone and iPad were not checked: Android phone only.
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/skip-segments:
   app:
-    - app/(auth)/(tabs)/(home)/settings/segment-skip/page.tsx
     - components/video-player/controls/Controls.tsx
     - components/video-player/controls/Controls.tv.tsx
     - components/video-player/controls/SkipSegmentOverlay.tsx
     - hooks/useMediaSegments.ts
     - hooks/useSegmentSkipper.ts
     - utils/segments.ts
-  # iPhone and iPad were not checked: Android phone only.
-  check: [code, build]
+    - utils/settings/layout.ts
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/downloads:
   app:
     - app/(auth)/(tabs)/(home)/downloads/index.tsx
     - components/BitrateSelector.tsx
     - components/DownloadItem.tsx
     - components/downloads/DownloadCard.tsx
+    - components/downloads/DownloadDecisionSummary.tsx
+    - components/home/Home.tsx
     - components/PlayButton.tsx
     - components/series/SeasonPicker.tsx
     - components/settings/StorageSettings.tsx
+    - constants/Downloads.ts
     - hooks/useItemActionSheet.ts
+    - hooks/useOfflineProgressSync.ts
     - hooks/useTwoWaySync.ts
+    - modules/background-downloader/android/src/main/java/expo/modules/backgrounddownloader/DownloadJobService.kt
     - providers/Downloads/additionalDownloads.ts
+    - providers/Downloads/downloadErrors.ts
     - providers/Downloads/downloadRequest.ts
     - providers/Downloads/hooks/useDownloadEventHandlers.ts
     - providers/Downloads/hooks/useDownloadOperations.ts
     - providers/Downloads/hooks/useDownloadReconciliation.ts
+    - providers/Downloads/notifications.ts
     - utils/jellyfin/media/getStreamUrl.ts
     - utils/profiles/download.ts
+    - utils/profiles/subtitles.ts
     - translations/en.json#home.downloads
     - translations/en.json#home.settings.storage
     - translations/en.json#item_card.download
-  # iPhone and iPad were not checked: Android phone only.
   # The offline position was replayed on the API of Jellyfin 10.11 and 12.4.
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/chromecast:
   app:
+    - README.md
     - app.config.ts
-    - app/(auth)/now-playing.tsx
-    - components/Chromecast.tsx
+    - app/(auth)/(tabs)/(home)/_layout.tsx
     - components/PlayButton.tsx
-    - components/settings/ChromecastSettings.tsx
-    - hooks/useMusicCast.ts
-    - utils/profiles/chromecast.ts
-    - utils/profiles/chromecasth265.ts
-  check: [code, people]
+    - components/cast/OutputButton.tsx
+    - components/cast/OutputPickerActions.tsx
+    - components/cast/RemotePlayerController.tsx
+    - components/settings/CastReceiverSettings.tsx
+    - components/settings/RemotePlaybackQualitySettings.tsx
+    - constants/Cast.ts
+    - services/audio/castOutput.ts
+    - utils/audiobooks/books.ts
+    - utils/cast/playTarget.ts
+    - utils/cast/receiverCapabilities.ts
+    - utils/cast/remoteQuality.ts
+    - utils/remotePlayer/buildRemotePlayerConfig.ts
+    - utils/remotePlayer/playOnRemote.ts
+    - translations/en.json#cast
+    - translations/en.json#home.settings.remote_quality
+    - translations/en.json#home.settings.cast_receiver
+  # The formats come from the receiver, streamyfin/streamyfin-cast v0.1.1.
+  check: [code]
 app/tv:
   app:
     - app/(auth)/(tabs)/_layout.tsx
-    - app/(auth)/(tabs)/(home)/settings.tv.tsx
     - components/home/Home.tv.tsx
     - components/home/TVHeroCarousel.tsx
     - components/library/TVLibraries.tsx
+    - components/library/TVLibraryContent.tsx
     - components/video-player/controls/Controls.tv.tsx
     - components/video-player/controls/hooks/useRemoteControl.ts
     - docs/tv-discovery.md
     - hooks/usePlayMedia.ts
     - hooks/useTVItemActionModal.ts
     - hooks/useTVThemeMusic.ts
+    - modules/mpv-player/android/src/main/java/expo/modules/mpvplayer/nativeplayer/TvRemoteKeyHandler.kt
+    - modules/mpv-player/ios/NativePlayer/NativePlayerViewController.swift
     - providers/InactivityProvider.tsx
     - providers/NativePlayerProvider.tsx
-    - utils/atoms/settings.ts
+    - utils/settings/layout.ts
+    - utils/settings/registry.ts
     - utils/tvDiscovery/sync.ts
-    - translations/en.json#home.settings.security
-    - translations/en.json#home.settings.video_player
-  # Tried on Android TV, not on Apple TV.
-  check: [code, build]
+    - utils/tvTabs.ts
+    - translations/en.json#library
+    - translations/en.json#upcoming
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/music:
   app:
-    - app/(auth)/(tabs)/(libraries)/music/[libraryId]/_layout.tsx
-    - app/(auth)/(tabs)/(libraries)/music/[libraryId]/playlists.tsx
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/album/[albumId].tsx
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/artist/[artistId].tsx
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/music/playlist/[playlistId].tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/music/[libraryId]/_layout.tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/music/[libraryId]/playlists.tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/music/[libraryId]/songs.tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/music/[libraryId]/suggestions.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/music/album/[albumId].tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/music/artist/[artistId].tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/music/playlist/[playlistId].tsx
     - app/(auth)/(tabs)/(search)/index.tsx
-    - app/(auth)/now-playing.tsx
-    - app/(auth)/(tabs)/(home)/settings/music/page.tsx
-    - components/common/TouchableItemRouter.tsx
     - components/library/TVLibraries.tsx
+    - components/music/CoverPageTop.tsx
     - components/music/MiniPlayerBar.tsx
+    - components/music/MusicFolderContents.tsx
+    - components/music/MusicPlayAllHeader.tsx
     - components/music/MusicTrackItem.tsx
+    - components/music/PlaylistOptionsSheet.tsx
     - components/music/TrackOptionsSheet.tsx
+    - components/settings/MusicCacheSettings.tsx
+    - constants/Audiobooks.ts
+    - hooks/usePlaylistsView.ts
     - providers/AudioStorage/index.ts
     - providers/MusicPlayerProvider.tsx
+    - utils/audioPlayer/audioPlayerCapabilities.ts
+    - utils/audioPlayer/audioPlayerList.ts
+    - utils/audioPlayer/audioPlayerMenu.ts
+    - utils/itemNavigation.ts
+    - utils/miniPlayer/miniPlayerSource.ts
     - translations/en.json#music
+    - translations/en.json#audiobooks.sleep
     - translations/en.json#home.settings.music
     - translations/en.json#home.settings.storage
   check: [code, build]
 app/live-tv:
   app:
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/_layout.tsx
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/channels.tsx
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/guide.tsx
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/programs.tsx
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/livetv/recordings.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/livetv/_layout.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/livetv/channels.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/livetv/guide.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/livetv/programs.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/livetv/recordings.tsx
     - components/livetv/LiveTVGuideRow.tsx
     - components/livetv/TVChannelsGrid.tsx
     - components/livetv/TVLiveTVGuide.tsx
     - components/livetv/TVLiveTVPage.tsx
+    - hooks/usePlayMedia.ts
     - utils/jellyfin/media/getStreamUrl.ts
     - translations/en.json#live_tv
-  # The warning goes away once the app sends the ID of the open stream (streamyfin/streamyfin#2365).
   check: [code, build]
 app/seerr:
   app:
-    - app/(auth)/(tabs)/(home,libraries,search,favorites,watchlists)/seerr/page.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/seerr/page.tsx
+    - components/seerr/AwaitTitleButton.tsx
     - components/seerr/RequestModal.tsx
     - components/seerr/SeerrAutoLogin.tsx
     - components/seerr/discover/RecentRequestsSlide.tsx
+    - components/seerr/tv/TVSeerrPage.tsx
+    - components/series/SeasonPicker.tsx
     - components/series/SeerrSeasons.tsx
+    - components/series/TVSeriesPage.tsx
     - components/settings/Seerr.tsx
+    - components/settings/notifications/NotificationsSettings.tsx
     - hooks/useSeerr.ts
     - hooks/useSeerrRequestOffer.ts
+    - hooks/useSeerrSeriesRequest.ts
+    - utils/awaitedTitles.ts
     - utils/seerr/requestCard.ts
     - utils/seerrQuickConnect.ts
     - translations/en.json#seerr
     - translations/en.json#home.settings.plugins.seerr
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/integrations:
   app:
     - README.md
     - app/(auth)/(tabs)/_layout.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/page.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/streamystats/page.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/marlin-search/page.tsx
     - app/(auth)/(tabs)/(search)/index.tsx
     - components/home/StreamystatsPromotedWatchlists.tsx
     - components/home/StreamystatsRecommendations.tsx
-    - components/settings/KefinTweaks.tsx
-    - components/settings/PluginSettings.tsx
+    - components/more/MoreMenu.tsx
+    - components/settings/ConnectionPages.tsx
+    - hooks/useIntegrationSettings.ts
     - utils/atoms/filters.ts
+    - utils/settings/layout.ts
+    - utils/settings/registry.ts
     - translations/en.json#home.settings.plugins
     - translations/en.json#watchlists
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/settings:
   app:
     - utils/atoms/settings.ts
-    - app/(auth)/(tabs)/(home)/settings.tsx
-    - app/(auth)/(tabs)/(home)/settings.tv.tsx
-    - app/(auth)/(tabs)/(home)/settings/music/page.tsx
-    - app/(auth)/(tabs)/(home)/settings/playback-controls/page.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/streamystats/page.tsx
-    - app/(auth)/(tabs)/(home)/settings/plugins/marlin-search/page.tsx
+    - utils/settings/layout.ts
+    - utils/settings/registry.ts
+    - utils/settings/rowModel.ts
+    - utils/settings/reset.ts
+    - utils/bitrate.ts
+    - utils/music/normalization.ts
+    - utils/stillWatching.ts
+    - constants/Audiobooks.ts
+    - constants/Bitrate.ts
+    - constants/Music.ts
+    - constants/Playback.ts
+    - constants/StillWatching.ts
+    - app/(auth)/(tabs)/_layout.tsx
     - app/(auth)/(tabs)/(libraries)/_layout.tsx
-    - components/home/HomeHeroCarousel.tsx
-    - components/settings/AppearanceSettings.tsx
-    - components/settings/AppLanguageSelector.tsx
-    - components/settings/ChromecastSettings.tsx
-    - components/settings/GestureControls.tsx
-    - components/settings/MediaToggles.tsx
-    - components/settings/MpvBufferSettings.tsx
-    - components/settings/MpvVoSettings.tsx
-    - components/settings/PlaybackControlsSettings.tsx
-    - components/settings/PluginSettings.tsx
+    - components/PlaybackSpeedSelector.tsx
+    - components/more/MoreMenu.tsx
+    - components/settings/CastReceiverSettings.tsx
+    - components/settings/RemotePlaybackQualitySettings.tsx
+    - components/settings/ResetSettings.tsx
     - components/settings/Seerr.tsx
-    - components/settings/SubtitleToggles.tsx
-    - components/settings/VideoPlayerSelector.tsx
+    - components/settings/SettingsHome.tsx
+    - components/tv/settings/TVSettingsHome.tsx
+    - utils/tvTabs.ts
     - translations/en.json#home.settings
-  check: [code, build]
+    - translations/en.json#audiobooks.settings
+    - translations/en.json#syncplay
+  check: [code]
+app/audiobooks:
+  app:
+    - app/(auth)/(tabs)/(libraries,pinned)/audiobooks/[libraryId]/authors.tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/audiobooks/[libraryId]/books.tsx
+    - app/(auth)/(tabs)/(libraries,pinned)/audiobooks/[libraryId]/listen.tsx
+    - app/(auth)/(tabs)/(home,libraries,search,more,pinned,tv-favorites,tv-watchlists)/audiobooks/book/[bookId].tsx
+    - app/(auth)/(tabs)/(search)/index.tsx
+    - constants/Audiobooks.ts
+    - hooks/useAudiobookLibrary.ts
+    - hooks/useAudiobookOptions.ts
+    - utils/audioPlayer/audioPlayerMenu.ts
+    - utils/audioPlayer/buildAudioPlayerConfig.ts
+    - utils/audiobooks/books.ts
+    - utils/audiobooks/progress.ts
+    - utils/audiobooks/storage.ts
+    - utils/audiobooks/sync.ts
+    - utils/itemNavigation.ts
+    - translations/en.json#audiobooks
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
+app/syncplay:
+  app:
+    - app/(auth)/(tabs)/(home)/_layout.tsx
+    - components/ItemContent.tsx
+    - components/ItemContent.tv.tsx
+    - components/series/SeasonPicker.tsx
+    - components/syncplay/SyncPlayButton.tsx
+    - components/syncplay/SyncPlayControls.tsx
+    - components/syncplay/SyncPlayPanel.tsx
+    - components/syncplay/SyncPlayQueueButton.tsx
+    - components/syncplay/TVSyncPlaySheet.tsx
+    - components/syncplay/useSyncPlayPanel.ts
+    - constants/SyncPlay.ts
+    - hooks/usePlayMedia.ts
+    - providers/SyncPlayProvider.tsx
+    - utils/syncplay/README.md
+    - utils/syncplay/availability.ts
+    - translations/en.json#syncplay
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
+app/notifications:
+  app:
+    - app/_layout.tsx
+    - components/settings/SettingsHome.tsx
+    - components/settings/notifications/NotificationPauseRow.tsx
+    - components/settings/notifications/NotificationPermissionBanner.tsx
+    - components/settings/notifications/NotificationsSettings.tsx
+    - constants/Notifications.ts
+    - hooks/useMyNotifications.ts
+    - hooks/useNotificationActions.ts
+    - hooks/useNotificationRegistration.ts
+    - utils/notificationActions.ts
+    - utils/notificationChannels.ts
+    - utils/notificationRoute.ts
+    - translations/en.json#home.settings.notifications
+  plugin:
+    - NOTIFICATIONS.md
+    - Jellyfin.Plugin.Streamyfin/Api/MyNotifications.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Notifications/NotificationSubject.cs
+    - Jellyfin.Plugin.Streamyfin/Configuration/Notifications/PersonalRule.cs
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/troubleshooting:
   app:
     - .github/ISSUE_TEMPLATE/config.yml
     - .github/ISSUE_TEMPLATE/issue_report.yml
-    - app/(auth)/(tabs)/(home)/settings/logs/page.tsx
-    - components/settings/UserInfo.tsx
+    - app/(auth)/(tabs)/(more)/settings/logs/viewer/index.tsx
+    - components/settings/AccountPage.tsx
+    - components/settings/AdvancedPages.tsx
+    - components/settings/SettingsHero.tsx
+    - components/tv/settings/TVLogsViewer.tsx
     - constants/Logs.ts
     - hooks/useNativePlayerLogBridge.ts
+    - modules/mpv-player/ios/MpvTlsOptions.swift
+    - utils/redactCredentials.ts
+    - utils/settings/layout.ts
     - utils/log.tsx
     - utils/logStorage.ts
     - translations/en.json#home.settings.logs
     - translations/en.json#home.settings.user_info
     - translations/en.json#server
-  check: [code, build]
+  # Nothing was tried in the published 0.56.0 yet.
+  check: [code]
 app/privacy:
   app:
     - SECURITY.md
@@ -325,16 +470,21 @@ app/privacy:
     - components/PlayButton.tsx
     - components/companion/CompanionLoginScreen.tsx
     - components/series/SeriesActions.tsx
-    - components/settings/PluginSettings.tsx
+    - components/more/CustomLinksGroup.tsx
+    - hooks/useNotificationRegistration.ts
+    - hooks/usePushRegistration.ts
     - hooks/useRemoteSubtitles.ts
     - hooks/useSeerr.ts
     - hooks/useWikidataAwards.ts
     - providers/JellyfinProvider.tsx
     - providers/WifiSsidProvider.tsx
+    - utils/jellyfin/endSession.ts
     - utils/log.tsx
     - utils/opensubtitles/api.ts
     - utils/redactCredentials.ts
+    - utils/seerr/images.ts
     - utils/sentry.ts
+    - utils/settings/layout.ts
     - utils/streamystats/api.ts
     - translations/en.json#home.settings.plugins
   plugin:
@@ -348,6 +498,8 @@ app/faq:
     - README.md
     - app/_layout.tsx
     - components/settings/AppLanguageSelector.tsx
+    - components/settings/notifications/NotificationsSettings.tsx
+    - utils/settings/layout.ts
     - utils/jellyfin/checkServer.ts
   plugin: [NOTIFICATIONS.md]
   check: [code]

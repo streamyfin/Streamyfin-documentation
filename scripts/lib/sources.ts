@@ -6,12 +6,14 @@ import {parse} from 'yaml';
 import {fetchRef, reader, type Reader, type RepoName} from './repos';
 
 const CHECKS = ['code', 'build', 'tv', 'server', 'stores', 'people'] as const;
-const FIELDS = ['ref', 'app', 'plugin', 'check'];
+const FIELDS = ['ref', 'app-version', 'app', 'plugin', 'check'];
 
 export type Check = (typeof CHECKS)[number];
 export type PageSources = {
   /** Set on pages that follow the branch instead of the pinned tag. */
   ref?: 'develop';
+  /** Set on pages written for a newer app than the pinned one. */
+  'app-version'?: string;
   app?: string[];
   plugin?: string[];
   check: Check[];
@@ -26,9 +28,18 @@ function validate(page: string, entry: Record<string, unknown>): PageSources {
   for (const field of Object.keys(entry ?? {})) {
     if (!FIELDS.includes(field)) fail(`unknown field "${field}"`);
   }
-  const {ref, check} = entry ?? {};
+  const {ref, check, 'app-version': version} = entry ?? {};
   if (ref !== undefined && ref !== 'develop') {
     fail(`ref can only be "develop", not "${ref}"`);
+  }
+  if (version !== undefined && ref) {
+    fail(`a page that follows ${ref} has no app-version`);
+  }
+  if (
+    version !== undefined &&
+    !(typeof version === 'string' && /^v\d+\.\d+\.\d+$/.test(version))
+  ) {
+    fail(`app-version must be a tag of the app, not "${version}"`);
   }
   for (const repo of ['app', 'plugin']) {
     const paths = entry?.[repo];
@@ -155,6 +166,18 @@ export function developWarnings(
   }
 }
 
-export function readVersions(): {app: string; plugin: string} {
+type Versions = Record<RepoName, string>;
+
+export function readVersions(): Versions {
   return JSON.parse(readFileSync(join(root, 'pinned-versions.json'), 'utf8'));
+}
+
+/** The version of a repository that a page describes. */
+export function pageVersion(
+  page: PageSources,
+  repo: RepoName,
+  pinned: Versions = readVersions(),
+): string {
+  if (page.ref) return page.ref;
+  return (repo === 'app' && page['app-version']) || pinned[repo];
 }

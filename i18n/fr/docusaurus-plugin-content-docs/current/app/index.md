@@ -3,7 +3,7 @@ title: Qu'est-ce que Streamyfin ?
 description: Ce que fait Streamyfin, ce qu'il faut pour l'utiliser et sur quels appareils il fonctionne.
 ---
 
-Streamyfin est une application qui lit ce qui se trouve sur votre serveur [Jellyfin](https://jellyfin.org) : films, séries et musique. Elle ne fournit aucun contenu, et elle est faite par des bénévoles, à part du projet Jellyfin.
+Streamyfin est une application qui lit ce qui se trouve sur votre serveur [Jellyfin](https://jellyfin.org) : films, séries, musique et livres audio. Elle ne fournit aucun contenu, et elle est faite par des bénévoles, à part du projet Jellyfin.
 
 ## Ce qu'il vous faut
 
@@ -19,7 +19,7 @@ Si vous gérez le serveur, vous pouvez aussi régler l'application pour tout le 
 - Apple TV
 - Android TV
 
-Les applications pour TV ont leurs propres écrans, pensés pour une télécommande, et n'ont pas toutes les fonctions des versions pour téléphone.
+Les applications pour TV ont leurs propres écrans, pensés pour une télécommande, et n'ont pas toutes les fonctions des versions pour téléphone : la musique, les livres audio et les téléchargements sont pour les téléphones et les tablettes.
 
 ## Gratuite et open source
 

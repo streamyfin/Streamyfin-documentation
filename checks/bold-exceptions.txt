@@ -5,9 +5,9 @@ Natif # The same in French
 Chromecast # Choice of the play button, written in components/PlayButton.tsx and not in the catalogue
 Device # The other choice of the same menu
 Enable H265 for Chromecast # Written in components/settings/ChromecastSettings.tsx and not in the catalogue
-Seerr # Name of the service, written in components/settings/PluginSettings.tsx and not in the catalogue
+Seerr # Name of the service, written in utils/settings/layout.ts and not in the catalogue
 Streamystats # Same
-Marlin Search # Same
+Marlin # Same
 Watchlist # Choice of the library filter, written in utils/atoms/filters.ts and not in the catalogue
 guide # Tab of Live TV on a phone: the name of the route, app/.../livetv/_layout.tsx gives it no title
 channels # Same

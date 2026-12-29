@@ -6,6 +6,7 @@ import type {Reader} from '../scripts/lib/repos';
 import {
   listPages,
   missing,
+  pageVersion,
   readPage,
   readSources,
   sidebarIds,
@@ -62,6 +63,31 @@ test('readSources refuses a branch other than develop', () => {
   expect(() => readSources(fixture('ref: main\ncheck: [code]'))).toThrow(
     /main/,
   );
+});
+
+test('a page can be ahead of the pinned version of the app', () => {
+  const pinned = {app: 'v1.0.0', plugin: '2.0.0.0'};
+  const page = readSources(
+    fixture('app-version: v1.1.0\ncheck: [code]'),
+  )['app/page'];
+  expect(pageVersion(page, 'app', pinned)).toBe('v1.1.0');
+  expect(pageVersion(page, 'plugin', pinned)).toBe('2.0.0.0');
+  expect(pageVersion({check: ['code']}, 'app', pinned)).toBe('v1.0.0');
+  expect(pageVersion({ref: 'develop', check: ['code']}, 'app', pinned)).toBe(
+    'develop',
+  );
+});
+
+test('readSources refuses an app-version that is not a version, or with a ref', () => {
+  expect(() =>
+    readSources(fixture('app-version: main\ncheck: [code]')),
+  ).toThrow(/main/);
+  expect(() =>
+    readSources(fixture('app-version: [v1.1.0]\ncheck: [code]')),
+  ).toThrow(/app-version/);
+  expect(() =>
+    readSources(fixture('ref: develop\napp-version: v1.1.0\ncheck: [code]')),
+  ).toThrow(/develop/);
 });
 
 test('readSources refuses a source that is not in a list', () => {

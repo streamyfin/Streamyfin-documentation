@@ -2,7 +2,12 @@ import {expect, test} from 'bun:test';
 import {join} from 'node:path';
 import {boldTexts, readExceptions, uiStrings} from '../scripts/lib/bold';
 import {reader} from '../scripts/lib/repos';
-import {listPages, readPage, readVersions} from '../scripts/lib/sources';
+import {
+  listPages,
+  pageVersion,
+  readPage,
+  readSources,
+} from '../scripts/lib/sources';
 
 // The first run downloads the app
 const TIMEOUT = 120_000;
@@ -58,18 +63,23 @@ test('a non-breaking space in the catalogue or the page makes no difference', ()
 test.each(pages)(
   'every bold text of an app page is a text of the app: $catalogue',
   ({catalogue, dir}) => {
-    const read = (file: string) =>
-      uiStrings(reader('app')(readVersions().app, `translations/${file}`)!);
+    const read = (version: string, file: string) =>
+      uiStrings(reader('app')(version, `translations/${file}`)!);
     // The app shows English where a translation is missing
-    const known = new Set([...read(catalogue), ...read('en.json')]);
+    const texts = (version: string) =>
+      new Set([...read(version, catalogue), ...read(version, 'en.json')]);
+    const sources = readSources();
     const allowed = readExceptions();
+    const known: Record<string, Set<string>> = {};
     const unknown = listPages(dir)
       .filter((page) => page.startsWith('app/'))
-      .flatMap((page) =>
-        boldTexts(readPage(page, dir))
-          .filter((text) => !known.has(text) && !allowed.has(text))
-          .map((text) => `${page}: ${text}`),
-      );
+      .flatMap((page) => {
+        const version = pageVersion(sources[page], 'app');
+        known[version] ??= texts(version);
+        return boldTexts(readPage(page, dir))
+          .filter((text) => !known[version].has(text) && !allowed.has(text))
+          .map((text) => `${page}: ${text}`);
+      });
     expect(unknown).toEqual([]);
   },
   TIMEOUT,

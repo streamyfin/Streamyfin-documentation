@@ -1,36 +1,52 @@
 ---
 title: Cast to a TV
-description: Send a movie, an episode or music from your phone to a Chromecast, and know what works and what does not.
+description: Send a movie, an episode or music from your phone to a Chromecast, control it from the phone, and know what works and what does not.
 ---
 
-From a phone or a tablet, Streamyfin can play a movie, an episode or music on a Chromecast, or on a TV with Google Cast built in. If your TV runs Apple TV or Android TV, [the app for TVs](./tv.md) does more.
+From a phone or a tablet, Streamyfin can play a movie, an episode or music on a Chromecast, or on a TV with Google Cast built in. Your phone becomes the remote. If your TV runs Apple TV or Android TV, [the app for TVs](./tv.md) does more.
 
 ## Cast a video
 
 1. Connect your phone to the same network as the Chromecast.
-2. Tap the cast button at the top of **Home**, or of the page of a movie or an episode, and choose your device.
-3. Open the page of what you want to watch. Choose the quality, the audio and the subtitles now: to change the quality or the audio later, you have to start again.
-4. Tap the play button, then **Chromecast**. **Device** plays on your phone instead.
+2. Tap the cast button at the top of **Home**, or of the page of a movie, a show or an episode. In **Play on**, choose your TV.
+3. Open the page of what you want to watch. The play button now shows the name of the TV: tap it. To play on your phone instead, hold it.
 
-While it plays, the cast button opens the controls.
+If the video already plays on your phone, tap the cast button in the player and choose the TV. The TV goes on at the same second.
+
+## Control the TV from your phone
+
+The remote opens when the video starts. You can pause, move in the video, choose the audio, the subtitles, the quality or another episode, and skip an intro or the credits when your server marks them.
+
+You can close the remote or lock your phone: the TV goes on. To open the remote again, tap the cast button, then **Remote**. The same place has:
+
+- the volume of the TV,
+- **Change**, to move to another TV or back to your phone. In the list, the line of your phone says **Continue here**,
+- **Stop playback**.
 
 ## Cast music
 
-Open the song that is playing and tap the cast button there. The queue goes with it, but only its first 100 songs. If yours comes later in the queue, the 100th song plays instead.
+Tap the cast button in the music player, or at the top of an album, an artist or a playlist. The queue goes with the song.
+
+The TV takes 100 songs at a time. With a longer queue, open the app now and then so that it can send the rest.
 
 ## What to expect
 
-- Where you stop is not saved. A video starts where you left it, but what you watch on the Chromecast does not count: **Continue watching** stays as it was.
-- The next episode does not start by itself, and there is no button to skip intros or credits.
-- The quality goes up to 16 Mb/s.
-- Your server converts most files for the Chromecast. Only MP4 files in H.264, with sound in AAC, MP3, Opus or Vorbis, can be sent as they are. A lower quality, or subtitles that are images, as on a Blu-ray, can make your server convert these too. Converted sound is in stereo.
-- A video that you have downloaded cannot be sent from the phone. The Chromecast always reads it from your server.
+- Where you stop is saved, as on your phone. You find the video in **Continue watching** on all your devices.
+- The next episode starts by itself if [**Auto-play next episode**](./settings.md#autoPlayNextEpisode) is on.
+- The quality is **Auto**: it follows the speed that your phone measures with your server. On a Chromecast stick, it stays at 7 Mb/s or less, because the stick freezes on heavier videos. To choose it yourself, for every Chromecast or for a single one, open **Settings**, **Quality**, then [**Remote playback quality**](./settings.md#remotePlaybackQuality). The quality chosen on the page of a movie is for your phone only.
+- Streamyfin asks the Chromecast what it can play. Your server converts the rest, and always converts or repackages an MKV file. The sound is in stereo, except Dolby Digital when your device accepts it.
+- A video that you have downloaded plays on your phone. To cast it, open its page while you are connected to your server.
+- You cannot cast while you are in a [SyncPlay group](./syncplay.md).
+- An audiobook in M4B plays on your phone, not on the TV.
+- On an iPhone or iPad, **AirPlay…** in the same list sends only the sound of a video. For the picture, use the screen mirroring of the device.
 
-If your Chromecast can play H.265, turn on **Enable H265 for Chromecast** in **Settings**, then **Playback & controls**. MP4 files in H.265, with the same kinds of sound, can then be sent as they are too, so your server has less to convert.
+## Try the beta of the receiver
+
+What runs on the TV is a small Streamyfin app, the receiver. Its beta version adds changes to the queue on the TV, the playback speed of audiobooks and a sleep timer that goes on without the phone. It gets every change first and can break. To use it, open **Settings**, **Quality**, then choose **Beta** in [**Cast receiver**](./settings.md#castReceiverChannel).
 
 ## When it does not work
 
-- No device appears. The cast button only finds Google Cast devices, not other Jellyfin apps. Check that the phone and the Chromecast are on the same network, and not on a guest network. On an iPhone, the app also needs access to the local network, in the settings of the iPhone.
-- The video does not start. The Chromecast fetches it from your server by itself, so it has to reach the address you use in the app. An address that only works on your phone, through a VPN for example, does not work, and neither does [a login gateway](./behind-a-gateway.md).
-- "Chromecast could not play this stream". If you have turned on **Enable H265 for Chromecast**, turn it off, then try a lower quality.
-- There is a picture but no sound. This is [a known problem](https://github.com/streamyfin/streamyfin/issues/1085) with files whose sound is in AAC 5.1.
+- No device appears. The list only has Google Cast devices, not other Jellyfin apps. Check that the phone and the Chromecast are on the same network, and not on a guest network. On an iPhone, the app also needs access to the local network, in the settings of the iPhone. On Android, casting needs Google Play services.
+- "The Chromecast did not start playing". The Chromecast fetches the video from your server by itself, so it has to reach the address you use in the app. An address that only works on your phone, through a VPN for example, does not work, and neither does [a login gateway](./behind-a-gateway.md).
+- "Chromecast could not play this stream". Choose a lower **Remote playback quality**.
+- Nothing plays, and you run the server. If you limited the allowed origins (CORS) in Jellyfin, add `https://streamyfin.github.io`, where the receiver is hosted. By default, Jellyfin accepts every origin.

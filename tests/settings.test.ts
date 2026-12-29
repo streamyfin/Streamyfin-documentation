@@ -7,7 +7,7 @@ import {
   readExcluded,
   settingsKeys,
 } from '../scripts/lib/settings';
-import {readPage, readVersions} from '../scripts/lib/sources';
+import {pageVersion, readPage, readSources} from '../scripts/lib/sources';
 
 // The first run downloads the app
 const TIMEOUT = 120_000;
@@ -71,7 +71,8 @@ test('an excluded key needs a reason', () => {
 test.each(pages)(
   'the page documents every setting of the app, and invents none: $locale',
   ({dir}) => {
-    const source = reader('app')(readVersions().app, 'utils/atoms/settings.ts');
+    const version = pageVersion(readSources()['app/settings'], 'app');
+    const source = reader('app')(version, 'utils/atoms/settings.ts');
     const all = settingsKeys(source!);
     const excluded = Object.keys(readExcluded());
     expect(excluded.filter((key) => !all.includes(key))).toEqual([]);

@@ -9,7 +9,10 @@ import {
 
 export type Impact = {page: string; changed: string[]};
 
-/** The pages whose sources differ between two versions of a repository. */
+/**
+ * The pages whose sources differ between two versions of a repository. A page
+ * with its own app-version is compared from there.
+ */
 export function impact(
   read: Reader,
   from: string,
@@ -19,12 +22,15 @@ export function impact(
 ): Impact[] {
   return Object.entries(sources)
     .filter(([, page]) => page.ref !== 'develop')
-    .map(([page, {[repo]: entries = []}]) => ({
-      page,
-      changed: entries.filter(
-        (entry) => readEntry(read, from, entry) !== readEntry(read, to, entry),
-      ),
-    }))
+    .map(([id, page]) => {
+      const own = (repo === 'app' && page['app-version']) || from;
+      return {
+        page: id,
+        changed: (page[repo] ?? []).filter(
+          (entry) => readEntry(read, own, entry) !== readEntry(read, to, entry),
+        ),
+      };
+    })
     .filter(({changed}) => changed.length > 0);
 }
 

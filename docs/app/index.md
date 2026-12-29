@@ -3,7 +3,7 @@ title: What Streamyfin is
 description: What Streamyfin does, what you need to use it, and which devices it runs on.
 ---
 
-Streamyfin is an app that plays what is on your [Jellyfin](https://jellyfin.org) server: movies, shows and music. It comes with no content of its own, and it is made by volunteers, separately from the Jellyfin project.
+Streamyfin is an app that plays what is on your [Jellyfin](https://jellyfin.org) server: movies, shows, music and audiobooks. It comes with no content of its own, and it is made by volunteers, separately from the Jellyfin project.
 
 ## What you need
 
@@ -19,7 +19,7 @@ If you run the server, you can also set up the app for everyone with [the Stream
 - Apple TV
 - Android TV
 
-The TV apps have their own screens, made for a remote, and not every feature of the phone apps.
+The TV apps have their own screens, made for a remote, and not every feature of the phone apps: music, audiobooks and downloads are for phones and tablets.
 
 ## Free and open source
 
