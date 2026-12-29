@@ -19,7 +19,7 @@ The home screen shows, from top to bottom:
 
 Pull the screen down to refresh it. The person who runs the server can replace these rows with others, with [the Streamyfin plugin](../plugin/index.md).
 
-At the top of the screen, the arrow opens [your downloads](./downloads.md). On the other side, one button [plays on another device](./chromecast.md), and the **SyncPlay** button starts or joins a group that watches together. The SyncPlay button only appears if the server lets your account use it.
+At the top of the screen, the arrow opens [your downloads](./downloads.md). On the other side, one button [plays on another device](./chromecast.md), and the **SyncPlay** button starts or joins a group that watches together. The person who runs the server decides which accounts can use SyncPlay.
 
 ### Change what it shows
 
