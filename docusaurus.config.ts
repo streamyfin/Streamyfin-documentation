@@ -11,7 +11,7 @@ const appVersion = versions.app.replace(/^v/, '');
 
 const config: Config = {
   title: 'Streamyfin',
-  tagline: 'Your Jellyfin library, beautifully at home on every screen',
+  tagline: 'A free and open source Jellyfin client',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
