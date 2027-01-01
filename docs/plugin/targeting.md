@@ -42,8 +42,6 @@ A group or a user can also receive other notifications than everyone. Under **Wh
 
 An event marked **names somebody else** contains the name of another account, and sometimes the address it came from. By default, only administrators receive it.
 
-**Failed sign in**, **Scheduled task failed** and **Plugin changed** must also be on for everyone, in **Notifications**. While they are off there, **Send it to them** sends nothing.
-
 For one user, the page also shows what they turned off themselves in the app. You cannot change that for them.
 
 ## Undo

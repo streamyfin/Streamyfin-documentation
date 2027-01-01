@@ -36,6 +36,6 @@ Ouvrez le tableau de bord de Jellyfin. **Streamyfin** est dans le menu de gauche
 | **Other** | L'onglet qui s'ouvre en premier, et [la sauvegarde](./backup.md) |
 | **Yaml Editor** | [Toute la configuration sous forme de texte](/plugin/yaml-reference.mdx) (en anglais) |
 
-Ces pages sont en anglais seulement, quelle que soit la langue de votre tableau de bord.
+Depuis la version 0.72, ces pages suivent la langue de votre tableau de bord. Ce guide donne leurs noms en anglais.
 
 Si quelque chose ne marche pas, voir [Quand le plugin pose problème](./troubleshooting.md).

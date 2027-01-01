@@ -50,7 +50,7 @@ Chaque appareil reçoit ses messages dans sa propre langue. Le plugin est tradui
 
 1. Sous **Wording**, choisissez la phrase dans la liste, puis **Write it differently**.
 2. Entrez le code d'une langue, comme `fr`, ou laissez vide pour toutes.
-3. Écrivez la vôtre dans une autre fenêtre, puis collez-la à la place de l'ancienne : dans la version 0.71, le champ perd le curseur après chaque lettre. Gardez les marques entre accolades, comme `{0}` : le plugin y met le nom du film ou de la personne.
+3. Écrivez la vôtre à la place de l'ancienne. Gardez les marques entre accolades, comme `{0}` : le plugin y met le nom du film ou de la personne.
 4. Choisissez **Save changes**.
 
 ## Quand rien n'arrive {#when-nothing-arrives}

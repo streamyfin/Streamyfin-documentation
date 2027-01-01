@@ -36,6 +36,6 @@ Open the Jellyfin dashboard. **Streamyfin** is in the menu on the left, under **
 | **Other** | The tab that opens first, and [the backup](./backup.md) |
 | **Yaml Editor** | [The whole configuration as text](/plugin/yaml-reference.mdx) |
 
-These pages are in English only, whatever the language of your dashboard.
+Since version 0.72, these pages follow the language of your dashboard. This guide gives their names in English.
 
 If something does not work, see [When the plugin misbehaves](./troubleshooting.md).
