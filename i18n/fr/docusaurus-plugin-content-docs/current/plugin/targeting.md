@@ -42,7 +42,7 @@ Un groupe ou un utilisateur peut aussi recevoir d'autres notifications que les a
 
 Un événement marqué **names somebody else** contient le nom d'un autre compte, et parfois l'adresse d'où il venait. Au départ, seuls les administrateurs le reçoivent.
 
-**Failed sign in**, **Scheduled task failed** et **Plugin changed** doivent aussi être activés pour tous, dans **Notifications**. Tant qu'ils y sont désactivés, **Send it to them** n'envoie rien.
+Avant la version 0.72, **Failed sign in**, **Scheduled task failed** et **Plugin changed** doivent aussi être activés pour tous, dans **Notifications**. Sinon, **Send it to them** n'envoie rien.
 
 Pour un utilisateur, la page montre aussi ce qu'il a coupé lui-même dans l'application. Vous ne pouvez pas le changer à sa place.
 
