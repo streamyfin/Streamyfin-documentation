@@ -50,7 +50,7 @@ Each device receives its messages in its own language. The plugin is translated 
 
 1. Under **Wording**, choose the sentence in the list, then **Write it differently**.
 2. Enter the code of a language, such as `fr`, or leave it empty for all of them.
-3. Write yours over the old one. Keep the marks in braces, such as `{0}`: the plugin puts the name of the movie or the person there.
+3. Write yours over the old one. Before version 0.72, the field loses the cursor after each letter: write the sentence in another window, then paste it. Keep the marks in braces, such as `{0}`: the plugin puts the name of the movie or the person there.
 4. Choose **Save changes**.
 
 ## When nothing arrives
